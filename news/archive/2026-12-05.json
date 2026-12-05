@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "date": "2026-12-05",
-  "generated_at": "2026-12-05T13:45:57Z",
+  "generated_at": "2026-12-05T14:31:38Z",
   "count": 23,
   "articles": [
     {
@@ -53,20 +53,6 @@
       "tags": [
         "retro",
         "gaming"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "FreeBSD Removes i386. Will Anyone Notice?",
-      "summary": "I already kicked FreeBSD out of my OS zoo when they announced that. For OpenBSD i386 is a second class citizen for already quite a while (only gets the most important bug fixes).",
-      "url": "https://hackaday.com/2026/12/05/freebsd-removes-i386-will-anyone-notice",
-      "source": "Hackaday",
-      "published_at": "2026-12-05T12:00:17+00:00",
-      "category": "hardware",
-      "tags": [
-        "hardware",
-        "maker",
-        "freebsd"
       ],
       "article_type": "news"
     },
@@ -135,6 +121,20 @@
         "ai-coding"
       ],
       "article_type": "release"
+    },
+    {
+      "title": "FreeBSD Removes i386. Will Anyone Notice?",
+      "summary": "I already kicked FreeBSD out of my OS zoo when they announced that. For OpenBSD i386 is a second class citizen for already quite a while (only gets the most important bug fixes).",
+      "url": "https://hackaday.com/2026/12/05/freebsd-removes-i386-will-anyone-notice",
+      "source": "Hackaday",
+      "published_at": "2026-12-05T12:00:17+00:00",
+      "category": "hardware",
+      "tags": [
+        "hardware",
+        "maker",
+        "freebsd"
+      ],
+      "article_type": "news"
     },
     {
       "title": "Pixelated 128: An exhaustive look at Google’s Pixel Tag",
