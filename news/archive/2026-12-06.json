@@ -1,0 +1,179 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T07:00:22Z",
+  "count": 13,
+  "articles": [
+    {
+      "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
+      "summary": "Chinese AI developers are increasingly targeting Google’s new Gemini 4 Carbon and Gemini 4 Neon models for distillation after OpenAI and Anthropic tightened safeguards on their latest models, The Information reports.",
+      "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models",
+      "source": "The Decoder",
+      "published_at": "2026-12-05T16:07:52+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database.",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent",
+      "source": "Simon Willison",
+      "published_at": "2026-12-05T23:57:34+00:00",
+      "category": "agent_tools",
+      "tags": [
+        "ai",
+        "developer-tools"
+      ],
+      "article_type": "technical_article"
+    },
+    {
+      "title": "Fixing a Memory Bug in Linux, for Faster Networking",
+      "summary": "If you are using an older version of Linux and find yourself with this bug there is a quick fix. TCP connects are only throttled in non-root cgroups, so you can simply move the process to the root cgroup!",
+      "url": "https://hackaday.com/2026/12/05/fixing-a-memory-bug-in-linux-for-faster-networking",
+      "source": "Hackaday",
+      "published_at": "2026-12-06T06:00:00+00:00",
+      "category": "hardware",
+      "tags": [
+        "hardware",
+        "maker"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "datasette-llm 0.2a0",
+      "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available.",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm",
+      "source": "Simon Willison",
+      "published_at": "2026-12-05T23:12:52+00:00",
+      "category": "agent_tools",
+      "tags": [
+        "ai",
+        "developer-tools",
+        "models"
+      ],
+      "article_type": "technical_article"
+    },
+    {
+      "title": "Flying an RC Plane Controlled by an Old Smartphone Mainboard",
+      "summary": "Recently [Mountain DS Lab] finally got a chance to fly an RC plane controlled by the old smartphone mainboard that he had previously cobbled together with a regular flight controller solution.",
+      "url": "https://hackaday.com/2026/12/05/flying-an-rc-plane-controlled-by-an-old-smartphone-mainboard",
+      "source": "Hackaday",
+      "published_at": "2026-12-06T03:00:00+00:00",
+      "category": "hardware",
+      "tags": [
+        "hardware",
+        "maker"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Google rolling out Android 18 Beta 1 for Pixel",
+      "summary": "This release is coming much earlier, with Android 17 Beta 1 dropping this February. Given the Android Canary channel, the next major version of Google’s OS is debuting as a Beta today.",
+      "url": "https://9to5google.com/2026/12/04/android-18-beta-1-pixel",
+      "source": "9to5Google",
+      "published_at": "2026-12-04T20:00:02+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "VKD3D-Proton version 3.2 out now, should enable more new games to \"just work\"",
+      "summary": "VKD3D-Proton, Proton's Direct3D 12 implementation for running Windows games on SteamOS / Linux, has a fancy new release available. With this release, some major back-end work happened so it might seem a bit small on the surface, but digging into the details it's clear this is an important release for Linux gaming.",
+      "url": "https://www.gamingonlinux.com/2026/12/vkd3d-proton-version-3-2-out-now-should-enable-more-new-games-to-just-work",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-04T15:26:45+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games",
+        "proton"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Friday’s best Android app deals and freebies: Knight Bewitched, Northgard, Don’t Starve, more",
+      "summary": "Today’s best Google Play app and game deals are ready, including Knight Bewitched: DX Edition, RPG Absinthia, Northgard, Don’t Starve: Shipwrecked, Front Armies [RTS], and more.",
+      "url": "https://9to5toys.com/2026/12/04/todays-highlight-google-play-deals-58",
+      "source": "9to5Google",
+      "published_at": "2026-12-04T18:55:02+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Here's what was announced during Devolver Direct 2026",
+      "summary": "Devolver Digital went all Charlie and the Chocolate Factory on us for their December 3rd, 2026 Devolver Direct. Five golden ticket winners get a tour of Volvy's Game Factory, and we get a look at six games Devolver are publishing.",
+      "url": "https://www.gamingonlinux.com/2026/12/heres-what-was-announced-during-devolver-direct-2026",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-04T10:44:37+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "YouTube finally starts rolling out for Android Auto",
+      "summary": "As part of the aforementioned major in-car updates Google unveiled back in May alongside background play features for Google built-in, YouTube is finally arriving on Android Auto, albeit in a much more limited capacity right now.",
+      "url": "https://9to5google.com/2026/12/04/youtube-finally-begins-rolling-out-for-android-auto",
+      "source": "9to5Google",
+      "published_at": "2026-12-04T14:50:25+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Bazzite Linux gets a quick 'Fortnite Update' release to support Easy Anti-Cheat V2",
+      "summary": "Bazzite Linux, the popular choice for many different PC gaming handhelds and media PCs has a new release out, improving the Fortnite Beta on Linux .",
+      "url": "https://www.gamingonlinux.com/2026/12/bazzite-linux-gets-a-quick-fortnite-update-release-to-support-easy-anti-cheat-v2",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-04T10:28:35+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Dispatch is now confirmed to be getting a second season",
+      "summary": "AdHoc Studio have confirmed that Season 2 of Dispatch is coming, but it's in the early stages right now. So don't expect it any time soon.",
+      "url": "https://www.gamingonlinux.com/2026/12/dispatch-is-now-confirmed-to-be-getting-a-second-season",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-04T09:18:08+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Omarchy 4.6 Released WIth More AI Integration, New Apps & Gaming Optimizations",
+      "summary": "Omarchy 4.6 stable released today as the newest release of this Arch Linux distribution focused on local AI integration and a performant, modern experience from AI development to gaming.",
+      "url": "https://www.phoronix.com/news/Omarchy-4.6",
+      "source": "Phoronix",
+      "published_at": "2026-12-05T12:57:21-05:00",
+      "category": "linux",
+      "tags": [
+        "linux",
+        "open-source"
+      ],
+      "article_type": "news"
+    }
+  ]
+}

@@ -1,28 +1,15 @@
 {
   "schema_version": 2,
-  "date": "2026-12-05",
-  "generated_at": "2026-12-05T14:31:38Z",
-  "count": 23,
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T07:00:22Z",
+  "count": 13,
   "articles": [
     {
-      "title": "Heroic Games Launcher 3.0 Beta 2 is another feature-filled update",
-      "summary": "Ready for some more testing? The popular store and game manager Heroic Games Launcher 3.0 has Beta 2 now available. Read the full article on GamingOnLinux .",
-      "url": "https://www.gamingonlinux.com/2026/12/heroic-games-launcher-3-0-beta-2-is-another-feature-filled-update",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-05T09:56:44+00:00",
-      "category": "linux",
-      "tags": [
-        "linux-gaming",
-        "games"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
-      "summary": "Chinese AI company MiniMax has released M4, a new model for text and images that matches Kimi K3.1 Pro on the Artificial Analysis Intelligence Index at less than half the cost per task.",
-      "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half",
+      "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
+      "summary": "Chinese AI developers are increasingly targeting Google’s new Gemini 4 Carbon and Gemini 4 Neon models for distillation after OpenAI and Anthropic tightened safeguards on their latest models, The Information reports.",
+      "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models",
       "source": "The Decoder",
-      "published_at": "2026-12-05T13:10:04+00:00",
+      "published_at": "2026-12-05T16:07:52+00:00",
       "category": "ai",
       "tags": [
         "ai",
@@ -31,117 +18,64 @@
       "article_type": "news"
     },
     {
-      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
-      "summary": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy.",
-      "url": "https://simonwillison.net/2026/Dec/4/talk-python",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database.",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent",
       "source": "Simon Willison",
-      "published_at": "2026-12-04T23:54:46+00:00",
+      "published_at": "2026-12-05T23:57:34+00:00",
       "category": "agent_tools",
       "tags": [
         "ai",
         "developer-tools"
       ],
-      "article_type": "release"
+      "article_type": "technical_article"
     },
     {
-      "title": "ArcStation v3 Firmware Released",
-      "summary": "The ArcStation optical drive emulator for the original PlayStation just got another firmware overhaul with some new features. The most noticeable is the new user interface, with features like a favorites and recents menu, as well as support for the PLayStation Mouse and GunCun.",
-      "url": "https://retrorgb.com/arcstation-v3-firmware-released.html",
-      "source": "RetroRGB",
-      "published_at": "2026-12-04T14:35:49+00:00",
-      "category": "retro_gaming",
-      "tags": [
-        "retro",
-        "gaming"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Android 18 preps upgrades for Pixel lock screen shortcuts, notification badges, not live yet [Gallery]",
-      "summary": "The first is an expansion of lock screen shortcuts , which will soon support shortcuts for any app, including the deep-link shortcuts you can also use in the Pixel Launcher.",
-      "url": "https://9to5google.com/2026/12/04/android-18-pixel-lock-screen-shortcut-notification-badge-prep",
-      "source": "9to5Google",
-      "published_at": "2026-12-04T22:55:00+00:00",
-      "category": "android",
-      "tags": [
-        "android",
-        "google"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "watchOS 27.2 adds new Apple Watch trick that’s very convenient",
-      "summary": "watchOS 27.2 debuted earlier this fall with a variety of Siri AI upgrades for Apple Watch, but it also introduced a convenient new trick for switching quickly between apps.",
-      "url": "https://9to5mac.com/2026/12/04/watchos-27-2-adds-new-apple-watch-trick-thats-very-convenient",
-      "source": "9to5Mac",
-      "published_at": "2026-12-04T19:36:24+00:00",
-      "category": "hardware",
-      "tags": [
-        "apple",
-        "devices"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Epic Games Launcher Preview for Linux adds in GE-Proton 11-14",
-      "summary": "Until now since the initial preview release , Epic Games Launcher used GE-Proton 10-34 from March 2026, with GE-Proton 11-14 released only a few weeks ago.",
-      "url": "https://www.gamingonlinux.com/2026/12/epic-games-launcher-preview-for-linux-adds-in-ge-proton-11-14",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-05T09:13:10+00:00",
-      "category": "linux",
-      "tags": [
-        "linux-gaming",
-        "games",
-        "proton"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
-      "summary": "Alibaba's Qwen3.8-27B has drawn nearly 19,000 likes since its August release, and three of Hugging Face's five most-liked models now come from China, according to its fall State of Open Source report .",
-      "url": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model",
-      "source": "The Decoder",
-      "published_at": "2026-12-04T17:12:56+00:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "models"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Claude Code v2.1.337",
-      "summary": "Added overflowY=\"scroll\" for a mod's pane, unbound chords in ui.key , a spinner for a running Progress , and clickable file paths in a mod's Markdown.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
-      "source": "Claude Code",
-      "published_at": "2026-12-04T19:25:32+00:00",
-      "category": "agent_tools",
-      "tags": [
-        "claude-code",
-        "ai-coding"
-      ],
-      "article_type": "release"
-    },
-    {
-      "title": "FreeBSD Removes i386. Will Anyone Notice?",
-      "summary": "I already kicked FreeBSD out of my OS zoo when they announced that. For OpenBSD i386 is a second class citizen for already quite a while (only gets the most important bug fixes).",
-      "url": "https://hackaday.com/2026/12/05/freebsd-removes-i386-will-anyone-notice",
+      "title": "Fixing a Memory Bug in Linux, for Faster Networking",
+      "summary": "If you are using an older version of Linux and find yourself with this bug there is a quick fix. TCP connects are only throttled in non-root cgroups, so you can simply move the process to the root cgroup!",
+      "url": "https://hackaday.com/2026/12/05/fixing-a-memory-bug-in-linux-for-faster-networking",
       "source": "Hackaday",
-      "published_at": "2026-12-05T12:00:17+00:00",
+      "published_at": "2026-12-06T06:00:00+00:00",
       "category": "hardware",
       "tags": [
         "hardware",
-        "maker",
-        "freebsd"
+        "maker"
       ],
       "article_type": "news"
     },
     {
-      "title": "Pixelated 128: An exhaustive look at Google’s Pixel Tag",
-      "summary": "Welcome to Pixelated episode 128. This week, with Damien back from his Spanish getaway, he joins Abner and Will to take an exhaustive look at Google’s new tracker, the Pixel Tag.",
-      "url": "https://9to5google.com/2026/12/04/pixelated-128-an-exhaustive-look-at-googles-pixel-tag",
+      "title": "datasette-llm 0.2a0",
+      "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available.",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm",
+      "source": "Simon Willison",
+      "published_at": "2026-12-05T23:12:52+00:00",
+      "category": "agent_tools",
+      "tags": [
+        "ai",
+        "developer-tools",
+        "models"
+      ],
+      "article_type": "technical_article"
+    },
+    {
+      "title": "Flying an RC Plane Controlled by an Old Smartphone Mainboard",
+      "summary": "Recently [Mountain DS Lab] finally got a chance to fly an RC plane controlled by the old smartphone mainboard that he had previously cobbled together with a regular flight controller solution.",
+      "url": "https://hackaday.com/2026/12/05/flying-an-rc-plane-controlled-by-an-old-smartphone-mainboard",
+      "source": "Hackaday",
+      "published_at": "2026-12-06T03:00:00+00:00",
+      "category": "hardware",
+      "tags": [
+        "hardware",
+        "maker"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Google rolling out Android 18 Beta 1 for Pixel",
+      "summary": "This release is coming much earlier, with Android 17 Beta 1 dropping this February. Given the Android Canary channel, the next major version of Google’s OS is debuting as a Beta today.",
+      "url": "https://9to5google.com/2026/12/04/android-18-beta-1-pixel",
       "source": "9to5Google",
-      "published_at": "2026-12-04T22:30:00+00:00",
+      "published_at": "2026-12-04T20:00:02+00:00",
       "category": "android",
       "tags": [
         "android",
@@ -150,24 +84,11 @@
       "article_type": "news"
     },
     {
-      "title": "iOS 27.3: New features, release date, more",
-      "summary": "When it debuted, the iPhone Duo included a more robust version of StandBy with new clock faces and expanded customization options. iOS 27.3 brings the iPhone Duo’s StandBy experience to all iPhone models.",
-      "url": "https://9to5mac.com/2026/12/04/ios-27-3-new-features-release-date-more",
-      "source": "9to5Mac",
-      "published_at": "2026-12-04T18:36:59+00:00",
-      "category": "ios",
-      "tags": [
-        "apple",
-        "devices"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Proton Experimental brings fixes for Gray Zone Warfare, Warcraft III: Reforged and more",
-      "summary": "We also just recently had Proton 11.0-3 , which Proton Experimental includes all changes from. And, additionally, DXVK 3.2 and VKD3D-Proton 3.2 were also put up to bring even more improvements to game performance.",
-      "url": "https://www.gamingonlinux.com/2026/12/proton-experimental-brings-fixes-for-gray-zone-warfare-warcraft-iii-reforged-and-more",
+      "title": "VKD3D-Proton version 3.2 out now, should enable more new games to \"just work\"",
+      "summary": "VKD3D-Proton, Proton's Direct3D 12 implementation for running Windows games on SteamOS / Linux, has a fancy new release available. With this release, some major back-end work happened so it might seem a bit small on the surface, but digging into the details it's clear this is an important release for Linux gaming.",
+      "url": "https://www.gamingonlinux.com/2026/12/vkd3d-proton-version-3-2-out-now-should-enable-more-new-games-to-just-work",
       "source": "GamingOnLinux",
-      "published_at": "2026-12-05T08:55:47+00:00",
+      "published_at": "2026-12-04T15:26:45+00:00",
       "category": "linux",
       "tags": [
         "linux-gaming",
@@ -177,24 +98,11 @@
       "article_type": "news"
     },
     {
-      "title": "Expanding AI access for California’s public servants",
-      "summary": "California is where OpenAI was founded and where we’re headquartered today. We’re proud to support the public servants who serve our neighbors in city halls, county offices, and state agencies across California.",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "source": "OpenAI News",
-      "published_at": "2026-12-04T16:00:00+00:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "models"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "How to install the Android 18 Beta on Google Pixel",
-      "summary": "Following its promised (and extended) five years of OS updates, Google’s Pixel 6 series will not be eligible for Android 18. Still, over a dozen Google Pixel devices can install the preview version, including the latest Pixel 11 series.",
-      "url": "https://9to5google.com/2026/12/04/how-to-install-android-18-beta-google-pixel",
+      "title": "Friday’s best Android app deals and freebies: Knight Bewitched, Northgard, Don’t Starve, more",
+      "summary": "Today’s best Google Play app and game deals are ready, including Knight Bewitched: DX Edition, RPG Absinthia, Northgard, Don’t Starve: Shipwrecked, Front Armies [RTS], and more.",
+      "url": "https://9to5toys.com/2026/12/04/todays-highlight-google-play-deals-58",
       "source": "9to5Google",
-      "published_at": "2026-12-04T21:50:00+00:00",
+      "published_at": "2026-12-04T18:55:02+00:00",
       "category": "android",
       "tags": [
         "android",
@@ -203,11 +111,11 @@
       "article_type": "news"
     },
     {
-      "title": "We're on the road to Wine 12.0 with a first release candidate",
-      "summary": "The Wine feature freeze has arrived, as work towards Wine 12.0 ramps up with a first release candidate available for testing. Read the full article on GamingOnLinux .",
-      "url": "https://www.gamingonlinux.com/2026/12/were-on-the-road-to-wine-12-0-with-a-first-release-candidate",
+      "title": "Here's what was announced during Devolver Direct 2026",
+      "summary": "Devolver Digital went all Charlie and the Chocolate Factory on us for their December 3rd, 2026 Devolver Direct. Five golden ticket winners get a tour of Volvy's Game Factory, and we get a look at six games Devolver are publishing.",
+      "url": "https://www.gamingonlinux.com/2026/12/heres-what-was-announced-during-devolver-direct-2026",
       "source": "GamingOnLinux",
-      "published_at": "2026-12-05T08:50:14+00:00",
+      "published_at": "2026-12-04T10:44:37+00:00",
       "category": "linux",
       "tags": [
         "linux-gaming",
@@ -216,93 +124,54 @@
       "article_type": "news"
     },
     {
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "summary": "Allen Chen, an engineer on Sierra’s AI Acceleration team, and his colleagues used Codex ⁠ both to build Pinecone and to handle employees’ tasks within it.",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "source": "OpenAI News",
-      "published_at": "2026-12-04T00:00:00+00:00",
-      "category": "ai",
+      "title": "YouTube finally starts rolling out for Android Auto",
+      "summary": "As part of the aforementioned major in-car updates Google unveiled back in May alongside background play features for Google built-in, YouTube is finally arriving on Android Auto, albeit in a much more limited capacity right now.",
+      "url": "https://9to5google.com/2026/12/04/youtube-finally-begins-rolling-out-for-android-auto",
+      "source": "9to5Google",
+      "published_at": "2026-12-04T14:50:25+00:00",
+      "category": "android",
       "tags": [
-        "ai",
-        "models"
+        "android",
+        "google"
       ],
       "article_type": "news"
     },
     {
-      "title": "This Week in Open Source for December 4, 2026",
-      "summary": "by Daryl Ducharme , Open Source Programs Office A look around the world of open source Faster code generation changes who gets to build—and who ends up holding the bag when things break.",
-      "url": "https://opensource.googleblog.com/2026/12/this-week-in-open-source-for-december-4.html",
-      "source": "Google Open Source",
-      "published_at": "2026-12-04T19:30:00+00:00",
-      "category": "open_source",
+      "title": "Bazzite Linux gets a quick 'Fortnite Update' release to support Easy Anti-Cheat V2",
+      "summary": "Bazzite Linux, the popular choice for many different PC gaming handhelds and media PCs has a new release out, improving the Fortnite Beta on Linux .",
+      "url": "https://www.gamingonlinux.com/2026/12/bazzite-linux-gets-a-quick-fortnite-update-release-to-support-easy-anti-cheat-v2",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-04T10:28:35+00:00",
+      "category": "linux",
       "tags": [
-        "google",
-        "open-source"
+        "linux-gaming",
+        "games"
       ],
       "article_type": "news"
     },
     {
-      "title": "Jon Prosser Pushes for Year-Long Delay in iOS 26 Leaks Case",
-      "summary": "Apple sued Prosser and Ramacciotti in July 2025 , accusing them of misappropriating trade secrets tied to then-unreleased iOS 26 software, including the Liquid Glass redesign, by accessing a development iPhone belonging to Apple engineer Ethan Lipnik.",
-      "url": "https://www.macrumors.com/2026/12/04/jon-prosser-year-long-delay-ios-26-leaks-case",
-      "source": "MacRumors",
-      "published_at": "2026-12-04T12:26:06+00:00",
-      "category": "ios",
+      "title": "Dispatch is now confirmed to be getting a second season",
+      "summary": "AdHoc Studio have confirmed that Season 2 of Dispatch is coming, but it's in the early stages right now. So don't expect it any time soon.",
+      "url": "https://www.gamingonlinux.com/2026/12/dispatch-is-now-confirmed-to-be-getting-a-second-season",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-04T09:18:08+00:00",
+      "category": "linux",
       "tags": [
-        "apple",
-        "devices"
+        "linux-gaming",
+        "games"
       ],
       "article_type": "news"
     },
     {
-      "title": "FEX 2612 Brings More JIT Improvements For Running x86_64 Games/Apps On ARM64 Linux",
-      "summary": "FEX 2612 released on Friday as the newest monthly feature release for this open-source emulator software used by the Steam Frame and elsewhere for running x86_64 games and applications in AArch64 (ARM64) Linux environments.",
-      "url": "https://www.phoronix.com/news/FEX-2612-Released",
+      "title": "Omarchy 4.6 Released WIth More AI Integration, New Apps & Gaming Optimizations",
+      "summary": "Omarchy 4.6 stable released today as the newest release of this Arch Linux distribution focused on local AI integration and a performant, modern experience from AI development to gaming.",
+      "url": "https://www.phoronix.com/news/Omarchy-4.6",
       "source": "Phoronix",
-      "published_at": "2026-12-05T06:09:11-05:00",
+      "published_at": "2026-12-05T12:57:21-05:00",
       "category": "linux",
       "tags": [
         "linux",
         "open-source"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "NVIDIA 621.73.03 Linux Driver Released For Testing Latest Vulkan Capabilities",
-      "summary": "While the current, latest NVIDIA driver series on Linux is the NVIDIA 620 release branch, a NVIDIA 621.73.03 driver surfaced today in their Vulkan beta channel for helping to test their latest Vulkan API capabilities.",
-      "url": "https://www.phoronix.com/news/NVIDIA-621.73.03-Linux-Driver",
-      "source": "Phoronix",
-      "published_at": "2026-12-04T20:38:50-05:00",
-      "category": "linux",
-      "tags": [
-        "linux",
-        "open-source"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "systemd 263-rc2 Comes With A Useful Change For Thunderbolt/USB4 Peripherals",
-      "summary": "Following the release of systemd 263-rc1 in late November that brought initial support for Rust programs, the new experimental pseudo TTY broker, the systemd-manifest tool, and more, out today is systemd 263-rc2.",
-      "url": "https://www.phoronix.com/news/systemd-263-rc2",
-      "source": "Phoronix",
-      "published_at": "2026-12-04T14:55:22-05:00",
-      "category": "linux",
-      "tags": [
-        "linux",
-        "open-source"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "TideMail is a terminal email client that doesn’t feel like one",
-      "summary": "Most of us wouldn’t choose to read our email in a terminal but TideMail , a new open source mail client, makes a solid case for doing it.",
-      "url": "https://www.omgubuntu.co.uk/2026/12/tidemail-terminal-email-client",
-      "source": "OMG! Ubuntu",
-      "published_at": "2026-12-04T18:13:14+00:00",
-      "category": "linux",
-      "tags": [
-        "ubuntu",
-        "desktop"
       ],
       "article_type": "news"
     }
