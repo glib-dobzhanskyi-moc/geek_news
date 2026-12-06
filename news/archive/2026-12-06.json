@@ -1,15 +1,15 @@
 {
   "schema_version": 2,
   "date": "2026-12-06",
-  "generated_at": "2026-12-06T13:57:14Z",
-  "count": 14,
+  "generated_at": "2026-12-06T14:32:15Z",
+  "count": 15,
   "articles": [
     {
-      "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
-      "summary": "Chinese AI developers are increasingly targeting Google’s new Gemini 4 Carbon and Gemini 4 Neon models for distillation after OpenAI and Anthropic tightened safeguards on their latest models, The Information reports.",
-      "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models",
+      "title": "Less news coverage pushed Claude users to seek more voting guidance",
+      "summary": "About 10 percent of US conversations on Claude.ai touched on politics on Election Day, the highest share Anthropic had seen during a US election. The less news coverage a race or ballot measure received, the more often people asked Claude for help deciding how to vote.",
+      "url": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance",
       "source": "The Decoder",
-      "published_at": "2026-12-05T16:07:52+00:00",
+      "published_at": "2026-12-06T14:01:43+00:00",
       "category": "ai",
       "tags": [
         "ai",
@@ -31,6 +31,19 @@
       "article_type": "technical_article"
     },
     {
+      "title": "Apple Watch SE 3 vs Series 12: Which should you buy this holiday season?",
+      "summary": "The holiday shopping season is here, and Apple Watch is always a popular gift. Apple’s lineup includes the affordable Apple Watch SE 3 and the more advanced Apple Watch Series 12.",
+      "url": "https://9to5mac.com/2026/12/06/apple-watch-se-3-vs-series-12-which-should-you-buy-this-holiday-season",
+      "source": "9to5Mac",
+      "published_at": "2026-12-06T14:17:15+00:00",
+      "category": "hardware",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
       "title": "Stop Motion and Modern 3D Printing",
       "summary": "Modern CGI and green screens have led most movie studios to abandon traditional filmmaking methods. However, certain mediums persist during the takeover of 3D animation, with some modern touches.",
       "url": "https://hackaday.com/2026/12/06/stop-motion-and-modern-3d-printing",
@@ -44,15 +57,15 @@
       "article_type": "news"
     },
     {
-      "title": "Indie App Spotlight: ‘Streamlined’ adds the missing widgets you’d like to see on iPhone",
-      "summary": "Welcome to Indie App Spotlight . This is a weekly 9to5Mac series where we showcase the latest apps in the indie app world. If you’re a developer and would like your app featured, get in contact .",
-      "url": "https://9to5mac.com/2026/12/05/indie-app-spotlight-streamlined-adds-the-missing-widgets-youd-like-to-see-on-iphone",
-      "source": "9to5Mac",
-      "published_at": "2026-12-05T20:30:00+00:00",
-      "category": "hardware",
+      "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
+      "summary": "Chinese AI developers are increasingly targeting Google’s new Gemini 4 Carbon and Gemini 4 Neon models for distillation after OpenAI and Anthropic tightened safeguards on their latest models, The Information reports.",
+      "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models",
+      "source": "The Decoder",
+      "published_at": "2026-12-05T16:07:52+00:00",
+      "category": "ai",
       "tags": [
-        "apple",
-        "devices"
+        "ai",
+        "models"
       ],
       "article_type": "news"
     },
