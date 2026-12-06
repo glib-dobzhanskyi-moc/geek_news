@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "date": "2026-12-06",
-  "generated_at": "2026-12-06T07:00:22Z",
-  "count": 13,
+  "generated_at": "2026-12-06T13:57:14Z",
+  "count": 14,
   "articles": [
     {
       "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
@@ -31,15 +31,28 @@
       "article_type": "technical_article"
     },
     {
-      "title": "Fixing a Memory Bug in Linux, for Faster Networking",
-      "summary": "If you are using an older version of Linux and find yourself with this bug there is a quick fix. TCP connects are only throttled in non-root cgroups, so you can simply move the process to the root cgroup!",
-      "url": "https://hackaday.com/2026/12/05/fixing-a-memory-bug-in-linux-for-faster-networking",
+      "title": "Stop Motion and Modern 3D Printing",
+      "summary": "Modern CGI and green screens have led most movie studios to abandon traditional filmmaking methods. However, certain mediums persist during the takeover of 3D animation, with some modern touches.",
+      "url": "https://hackaday.com/2026/12/06/stop-motion-and-modern-3d-printing",
       "source": "Hackaday",
-      "published_at": "2026-12-06T06:00:00+00:00",
+      "published_at": "2026-12-06T12:00:00+00:00",
       "category": "hardware",
       "tags": [
         "hardware",
         "maker"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Indie App Spotlight: ‘Streamlined’ adds the missing widgets you’d like to see on iPhone",
+      "summary": "Welcome to Indie App Spotlight . This is a weekly 9to5Mac series where we showcase the latest apps in the indie app world. If you’re a developer and would like your app featured, get in contact .",
+      "url": "https://9to5mac.com/2026/12/05/indie-app-spotlight-streamlined-adds-the-missing-widgets-youd-like-to-see-on-iphone",
+      "source": "9to5Mac",
+      "published_at": "2026-12-05T20:30:00+00:00",
+      "category": "hardware",
+      "tags": [
+        "apple",
+        "devices"
       ],
       "article_type": "news"
     },
@@ -56,19 +69,6 @@
         "models"
       ],
       "article_type": "technical_article"
-    },
-    {
-      "title": "Flying an RC Plane Controlled by an Old Smartphone Mainboard",
-      "summary": "Recently [Mountain DS Lab] finally got a chance to fly an RC plane controlled by the old smartphone mainboard that he had previously cobbled together with a regular flight controller solution.",
-      "url": "https://hackaday.com/2026/12/05/flying-an-rc-plane-controlled-by-an-old-smartphone-mainboard",
-      "source": "Hackaday",
-      "published_at": "2026-12-06T03:00:00+00:00",
-      "category": "hardware",
-      "tags": [
-        "hardware",
-        "maker"
-      ],
-      "article_type": "news"
     },
     {
       "title": "Google rolling out Android 18 Beta 1 for Pixel",
@@ -159,6 +159,19 @@
       "tags": [
         "linux-gaming",
         "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Linux 7.4-rc6 Bringing Workaround For Micron 2100 and UMIS AM6B0 SSDs",
+      "summary": "The Linux 7.4-rc6 kernel release due out later today is heavy on NVMe fixes...In the AI era and with quirky hardware still coming to market.",
+      "url": "https://www.phoronix.com/news/Linux-7.4-rc6-NVMe-Fixes",
+      "source": "Phoronix",
+      "published_at": "2026-12-06T06:28:10-05:00",
+      "category": "linux",
+      "tags": [
+        "linux",
+        "open-source"
       ],
       "article_type": "news"
     },
