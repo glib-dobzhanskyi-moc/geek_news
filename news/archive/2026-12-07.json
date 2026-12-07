@@ -1,9 +1,35 @@
 {
   "schema_version": 2,
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T07:37:50Z",
-  "count": 15,
+  "generated_at": "2026-12-07T16:18:55Z",
+  "count": 19,
   "articles": [
+    {
+      "title": "KILLDOZER SIMULATOR, a crazy destruction roguelite - review",
+      "summary": "KILLDOZER SIMULATOR is one for fans of chaos and total destruction. Here's my thoughts on the top-down roguelite. Disclosure: a key was provided to GamingOnLinux.",
+      "url": "https://www.gamingonlinux.com/2026/12/killdozer-simulator-a-crazy-destruction-roguelite-review",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-07T15:01:08+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Cohere updates its open-source transcription model, launches a nano version",
+      "summary": "On Monday, Canadian AI company Cohere launched a new version of its transcription model called Transcribe 2 with a lower word error rate than its previous version.",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-07T14:00:00+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
     {
       "title": "LLM UI Smells & How to Avoid Them",
       "summary": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc .",
@@ -19,41 +45,80 @@
       "article_type": "technical_article"
     },
     {
-      "title": "SDR Software Running On A Microcontroller",
-      "summary": "As microcontrollers start to blur the distinction between an embedded processor and an application processor, it’s inevitable that over time we’ll see applications running on them that might once have required a more substantial computer.",
-      "url": "https://hackaday.com/2026/12/06/sdr-software-running-on-a-microcontroller",
-      "source": "Hackaday",
-      "published_at": "2026-12-07T06:00:00+00:00",
-      "category": "hardware",
-      "tags": [
-        "hardware",
-        "maker"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Making Thermal Optics from Sulfur in the Home Lab",
-      "summary": "Because your laser cutter is near-IR and trivial to handle. Thermal optics are in the medium and far IR bands, and simple metal reflectors do not work there.",
-      "url": "https://hackaday.com/2026/12/06/making-thermal-optics-from-sulfur-in-the-home-lab",
-      "source": "Hackaday",
-      "published_at": "2026-12-07T03:00:00+00:00",
-      "category": "hardware",
-      "tags": [
-        "hardware",
-        "maker"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Craig Federighi Has 'Pushed Back' on 'Fundamentally Rebuilding iOS'",
-      "summary": "Apple this year began discussing \"how it would address the emerging world of AI agents,\" according to Bloomberg's Mark Gurman. In his Power On newsletter today, however, Gurman said Apple's software engineering chief Craig Federighi has \"pushed back internally on the idea of fundamentally rebuilding iOS\".",
-      "url": "https://www.macrumors.com/2026/12/06/apple-not-fundamentally-rebuilding-ios",
+      "title": "iPhone 20 Pro Rumored to Get Major Durability Improvements",
+      "summary": "In a post on Weibo shared on December 6, the leaker known as \" Fixed Focus Digital \" claimed that preliminary data points to an increase in rigidity of over 30% for the \"iPhone 20 Pro\" models, alongside an 80% improvement in the impact resistance of core components.",
+      "url": "https://www.macrumors.com/2026/12/07/iphone-20-pro-durability-improvements",
       "source": "MacRumors",
-      "published_at": "2026-12-07T01:20:18+00:00",
-      "category": "ios",
+      "published_at": "2026-12-07T15:43:01+00:00",
+      "category": "hardware",
       "tags": [
         "apple",
         "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Android Auto redesign nears release: supports up to six widgets, quick settings, more [Gallery]",
+      "summary": "Google’s promised Android Auto redesign is nearly ready for release, with recent updates building out the remaining features behind the scenes, and also offering some context on features such as widgets, quick settings, and light theme.",
+      "url": "https://9to5google.com/2026/12/07/android-auto-redesign-release-date-nears-preview",
+      "source": "9to5Google",
+      "published_at": "2026-12-07T15:20:00+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "The ace fast-paced roguelike Enter the Chronosphere hits 1.0 on January 20",
+      "summary": "Nothing moves until you move in the action-focused roguelike Enter the Chronosphere, with a release date announced for January 20th. Read the full article on GamingOnLinux .",
+      "url": "https://www.gamingonlinux.com/2026/12/the-ace-fast-paced-roguelike-enter-the-chronosphere-hits-1-0-on-january-20",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-07T11:15:51+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "100 Years Of Public Research At CSIRO",
+      "summary": "The agency turns 100 this year, which makes it a good moment to look at how a government research body ended up with a hand in so much of the modern world.",
+      "url": "https://hackaday.com/2026/12/07/100-years-of-public-research-at-csiro",
+      "source": "Hackaday",
+      "published_at": "2026-12-07T15:00:36+00:00",
+      "category": "hardware",
+      "tags": [
+        "hardware",
+        "maker"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Google Photos Recap 2026 rolling out on Android & iOS",
+      "summary": "The 2026 Google Photos Recap is rolling out globally over the next few days with the latest version of the Android and iOS apps. You can find the Recap in the Memories carousel or the Collections tab.",
+      "url": "https://9to5google.com/2026/12/07/google-photos-recap-2026",
+      "source": "9to5Google",
+      "published_at": "2026-12-07T14:00:00+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Get some really great games in the Award Nomination Bundle 2026",
+      "summary": "They may not have won the awards they wanted, but the games included in the Award Nomination Humble Bundle 2026 all look great. Read the full article on GamingOnLinux .",
+      "url": "https://www.gamingonlinux.com/2026/12/get-some-really-great-games-in-the-award-nomination-bundle-2026",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-07T10:23:44+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
       ],
       "article_type": "news"
     },
@@ -70,6 +135,19 @@
         "models"
       ],
       "article_type": "research"
+    },
+    {
+      "title": "Here's everything from the Wholesome Snack 2026 event",
+      "summary": "Wholesome Snack 2026 aired recently showing off plenty of warm and cosy casual games - here's all that was shown off during the event. Read the full article on GamingOnLinux .",
+      "url": "https://www.gamingonlinux.com/2026/12/heres-everything-from-the-wholesome-snack-2026-event",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-07T09:41:41+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
     },
     {
       "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
@@ -111,67 +189,55 @@
       "article_type": "research"
     },
     {
-      "title": "Galaxy S27 prices allegedly leak with more expensive Ultra and a pricey Pro",
-      "summary": "Both the Galaxy S27 and Galaxy S27+ (256GB) are apparently unchanged from the Galaxy S26’s current prices in Greece , starting at €1,149 and €1,399, respectively.",
-      "url": "https://9to5google.com/2026/12/04/samsung-galaxy-s27-price-leak",
-      "source": "9to5Google",
-      "published_at": "2026-12-04T14:45:00+00:00",
-      "category": "android",
+      "title": "Craig Federighi Has 'Pushed Back' on 'Fundamentally Rebuilding iOS'",
+      "summary": "Apple this year began discussing \"how it would address the emerging world of AI agents,\" according to Bloomberg's Mark Gurman. In his Power On newsletter today, however, Gurman said Apple's software engineering chief Craig Federighi has \"pushed back internally on the idea of fundamentally rebuilding iOS\".",
+      "url": "https://www.macrumors.com/2026/12/06/apple-not-fundamentally-rebuilding-ios",
+      "source": "MacRumors",
+      "published_at": "2026-12-07T01:20:18+00:00",
+      "category": "ios",
       "tags": [
-        "android",
-        "google"
+        "apple",
+        "devices"
       ],
       "article_type": "news"
     },
     {
-      "title": "Marvel's Iron Man from Motive Studio and Electronic Arts set for a 2027 release",
-      "summary": "With a new trailer and a PC release confirmed, Marvel's Iron Man from Motive Studio and Electronic Arts is now set for a 2027 release.",
-      "url": "https://www.gamingonlinux.com/2026/12/marvels-iron-man-from-motive-studio-and-electronic-arts-set-for-a-2027-release",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-04T09:00:25+00:00",
+      "title": "LLVM Changes Arrow Lake & Panther Lake To Using Lunar Lake Scheduling Model",
+      "summary": "The LLVM compiler stack has changed its Intel Arrow Lake, Panther Lake, and Wildcat Lake targeted code to use the Lunar Lake scheduling model rather than the old Alder Lake model.",
+      "url": "https://www.phoronix.com/news/LLVM-Model-Arrow-Panther-Lake",
+      "source": "Phoronix",
+      "published_at": "2026-12-07T09:00:44-05:00",
       "category": "linux",
       "tags": [
-        "linux-gaming",
-        "games"
+        "linux",
+        "open-source",
+        "models"
       ],
       "article_type": "news"
     },
     {
-      "title": "Microsoft / Activision acquire Methodical Games to build the next Halo",
-      "summary": "While it's a long time away so we don't know if it will see a PC release (one can hope), Methodical Games have been chosen to build the next Halo game.",
-      "url": "https://www.gamingonlinux.com/2026/12/microsoft-activision-acquire-methodical-games-to-build-the-next-halo",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-04T08:48:10+00:00",
+      "title": "Faster MD RAID6 Is On The Way For Linux x86_64 Systems",
+      "summary": "A small set of patches to the Linux MD RAID6 code is set o provide some modest performance boosts for Linux x86_64 RAID6 setups thanks to reworking some of the hand-written Assembly code.",
+      "url": "https://www.phoronix.com/news/Linux-MD-RAID6-Faster-x86_64",
+      "source": "Phoronix",
+      "published_at": "2026-12-07T08:20:00-05:00",
       "category": "linux",
       "tags": [
-        "linux-gaming",
-        "games"
+        "linux",
+        "open-source"
       ],
       "article_type": "news"
     },
     {
-      "title": "Alien Trilogy: Definitive Edition announced by Atari and Nightdive",
-      "summary": "Now this you can inject right into my veins - Alien Trilogy: Definitive Edition is coming from Atari and Nightdive Studios. Read the full article on GamingOnLinux .",
-      "url": "https://www.gamingonlinux.com/2026/12/alien-trilogy-definitive-edition-announced-by-atari-and-nightdive",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-04T08:30:22+00:00",
+      "title": "Ubuntu for robotics demo part 1: installing and running a robot with ROS & snaps",
+      "summary": "In this first part, we install the necessary drivers and software to run the two arms. Using the power of our ROS snaps, we demonstrate how to set up a full working system using Ubuntu and ROS.",
+      "url": "https://ubuntu.com//blog/ubuntu-for-robotics-demo-part-1-installing-and-running-a-robot-with-ros-snaps",
+      "source": "Ubuntu Blog",
+      "published_at": "2026-12-07T09:00:00+00:00",
       "category": "linux",
       "tags": [
-        "linux-gaming",
-        "games"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Palworld Side by Side update launches December 15",
-      "summary": "Palworld: Side by Side, the version 1.1 update for the open-world survival crafting and monster-collecting game Palworld, will launch on December 15, 2026. Read the full article on GamingOnLinux .",
-      "url": "https://www.gamingonlinux.com/2026/12/palworld-side-by-side-update-launches-december-15",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-04T08:19:08+00:00",
-      "category": "linux",
-      "tags": [
-        "linux-gaming",
-        "games"
+        "ubuntu",
+        "linux"
       ],
       "article_type": "news"
     },
@@ -181,19 +247,6 @@
       "url": "https://www.omgubuntu.co.uk/2026/12/deadbeef-1104-update-album-artwork",
       "source": "OMG! Ubuntu",
       "published_at": "2026-12-06T22:57:23+00:00",
-      "category": "linux",
-      "tags": [
-        "ubuntu",
-        "desktop"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Purism’s next Linux phone gets a major CPU upgrade",
-      "summary": "Purism has announced a major hardware change for its upcoming Librem 5 v2 Linux smartphone. The crowdfunding campaign for the Librem 5 v2 launched in November with a spec sheet built around a SpacemiT K1 RISC-V processor.",
-      "url": "https://www.omgubuntu.co.uk/2026/12/purism-librem-5-v2-spacemit-k3-upgrade",
-      "source": "OMG! Ubuntu",
-      "published_at": "2026-12-06T16:59:23+00:00",
       "category": "linux",
       "tags": [
         "ubuntu",
