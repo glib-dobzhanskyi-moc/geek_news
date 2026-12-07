@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T16:18:55Z",
-  "count": 19,
+  "generated_at": "2026-12-07T17:17:31Z",
+  "count": 25,
   "articles": [
     {
       "title": "KILLDOZER SIMULATOR, a crazy destruction roguelite - review",
@@ -10,6 +10,98 @@
       "url": "https://www.gamingonlinux.com/2026/12/killdozer-simulator-a-crazy-destruction-roguelite-review",
       "source": "GamingOnLinux",
       "published_at": "2026-12-07T15:01:08+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index.",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+      "source": "GitHub AI",
+      "published_at": "2026-12-07T16:54:29+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "developer-tools"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "LLM UI Smells & How to Avoid Them",
+      "summary": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc .",
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells",
+      "source": "Simon Willison",
+      "published_at": "2026-12-07T05:33:18+00:00",
+      "category": "agent_tools",
+      "tags": [
+        "ai",
+        "developer-tools",
+        "models"
+      ],
+      "article_type": "technical_article"
+    },
+    {
+      "title": "Analogue DAC Support For Pocket, New Stock Coming",
+      "summary": "Much to the shock of absolutely everyone, Analogue has just released a firmware update for their Pocket handheld that enables support for their analog video-outputting DAC.",
+      "url": "https://retrorgb.com/analogue-dac-support-for-pocket-new-stock-coming.html",
+      "source": "RetroRGB",
+      "published_at": "2026-12-07T16:47:14+00:00",
+      "category": "retro_gaming",
+      "tags": [
+        "retro",
+        "gaming"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Pixel Tag review: Better than you thought, quite good in fact [Video]",
+      "summary": "Here’s the good news: the Pixel Tag is not bad at all. In fact, they are reasonably good unless you have already committed to AirTags or Samsung SmartTags.",
+      "url": "https://9to5google.com/2026/12/07/pixel-tag-review",
+      "source": "9to5Google",
+      "published_at": "2026-12-07T17:00:00+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Google Photos Recap 2026 rolling out on Android & iOS",
+      "summary": "The 2026 Google Photos Recap is rolling out globally over the next few days with the latest version of the Android and iOS apps. You can find the Recap in the Memories carousel or the Collections tab.",
+      "url": "https://9to5google.com/2026/12/07/google-photos-recap-2026",
+      "source": "9to5Mac",
+      "published_at": "2026-12-07T16:42:30+00:00",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Apple Investigating Display Flickering Sensitivity on New MacBook Pro",
+      "summary": "Last month, we reported that some owners of Apple's new MacBook Pro with the PROLED XDR display said they were experiencing eye strain, headaches, and/or dizziness when using the laptop, and the company is apparently investigating the issue.",
+      "url": "https://www.macrumors.com/2026/12/07/apple-investigating-macbook-proled-pwm-sensitivity",
+      "source": "MacRumors",
+      "published_at": "2026-12-07T16:22:58+00:00",
+      "category": "hardware",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "The ace fast-paced roguelike Enter the Chronosphere hits 1.0 on January 20",
+      "summary": "Nothing moves until you move in the action-focused roguelike Enter the Chronosphere, with a release date announced for January 20th. Read the full article on GamingOnLinux .",
+      "url": "https://www.gamingonlinux.com/2026/12/the-ace-fast-paced-roguelike-enter-the-chronosphere-hits-1-0-on-january-20",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-07T11:15:51+00:00",
       "category": "linux",
       "tags": [
         "linux-gaming",
@@ -31,29 +123,15 @@
       "article_type": "news"
     },
     {
-      "title": "LLM UI Smells & How to Avoid Them",
-      "summary": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc .",
-      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells",
-      "source": "Simon Willison",
-      "published_at": "2026-12-07T05:33:18+00:00",
-      "category": "agent_tools",
+      "title": "Mega EverDrive Pro Firmware v26.1206",
+      "summary": "Krikzz has been releasing some firmware updates for the Mega EverDrive Pro: A ROM Cart that allows you to play Genesis/Mega Drive, Master System, Sega CD and even 32x (with the 32x hardware) games on original hardware.",
+      "url": "https://retrorgb.com/mega-everdrive-pro-firmware-v26-1206.html",
+      "source": "RetroRGB",
+      "published_at": "2026-12-07T16:31:29+00:00",
+      "category": "retro_gaming",
       "tags": [
-        "ai",
-        "developer-tools",
-        "models"
-      ],
-      "article_type": "technical_article"
-    },
-    {
-      "title": "iPhone 20 Pro Rumored to Get Major Durability Improvements",
-      "summary": "In a post on Weibo shared on December 6, the leaker known as \" Fixed Focus Digital \" claimed that preliminary data points to an increase in rigidity of over 30% for the \"iPhone 20 Pro\" models, alongside an 80% improvement in the impact resistance of core components.",
-      "url": "https://www.macrumors.com/2026/12/07/iphone-20-pro-durability-improvements",
-      "source": "MacRumors",
-      "published_at": "2026-12-07T15:43:01+00:00",
-      "category": "hardware",
-      "tags": [
-        "apple",
-        "devices"
+        "retro",
+        "gaming"
       ],
       "article_type": "news"
     },
@@ -71,41 +149,28 @@
       "article_type": "news"
     },
     {
-      "title": "The ace fast-paced roguelike Enter the Chronosphere hits 1.0 on January 20",
-      "summary": "Nothing moves until you move in the action-focused roguelike Enter the Chronosphere, with a release date announced for January 20th. Read the full article on GamingOnLinux .",
-      "url": "https://www.gamingonlinux.com/2026/12/the-ace-fast-paced-roguelike-enter-the-chronosphere-hits-1-0-on-january-20",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-07T11:15:51+00:00",
-      "category": "linux",
+      "title": "iOS 27.3 upgrades dark mode with new feature I’ve been really loving",
+      "summary": "Adaptive Dark Mode is new to Safari across iOS 27.3, macOS 27.3, and iPadOS 27.3. And you’ll be prompted to turn it on the first time you visit a non-supported site while dark mode is enabled.",
+      "url": "https://9to5mac.com/2026/12/07/ios-27-3-upgrades-dark-mode-with-new-feature-ive-been-really-loving",
+      "source": "9to5Mac",
+      "published_at": "2026-12-07T16:31:20+00:00",
+      "category": "ios",
       "tags": [
-        "linux-gaming",
-        "games"
+        "apple",
+        "devices"
       ],
       "article_type": "news"
     },
     {
-      "title": "100 Years Of Public Research At CSIRO",
-      "summary": "The agency turns 100 this year, which makes it a good moment to look at how a government research body ended up with a hand in so much of the modern world.",
-      "url": "https://hackaday.com/2026/12/07/100-years-of-public-research-at-csiro",
-      "source": "Hackaday",
-      "published_at": "2026-12-07T15:00:36+00:00",
+      "title": "iPhone 20 Pro Rumored to Get Major Durability Improvements",
+      "summary": "In a post on Weibo shared on December 6, the leaker known as \" Fixed Focus Digital \" claimed that preliminary data points to an increase in rigidity of over 30% for the \"iPhone 20 Pro\" models, alongside an 80% improvement in the impact resistance of core components.",
+      "url": "https://www.macrumors.com/2026/12/07/iphone-20-pro-durability-improvements",
+      "source": "MacRumors",
+      "published_at": "2026-12-07T15:43:01+00:00",
       "category": "hardware",
       "tags": [
-        "hardware",
-        "maker"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Google Photos Recap 2026 rolling out on Android & iOS",
-      "summary": "The 2026 Google Photos Recap is rolling out globally over the next few days with the latest version of the Android and iOS apps. You can find the Recap in the Memories carousel or the Collections tab.",
-      "url": "https://9to5google.com/2026/12/07/google-photos-recap-2026",
-      "source": "9to5Google",
-      "published_at": "2026-12-07T14:00:00+00:00",
-      "category": "android",
-      "tags": [
-        "android",
-        "google"
+        "apple",
+        "devices"
       ],
       "article_type": "news"
     },
@@ -115,6 +180,19 @@
       "url": "https://www.gamingonlinux.com/2026/12/get-some-really-great-games-in-the-award-nomination-bundle-2026",
       "source": "GamingOnLinux",
       "published_at": "2026-12-07T10:23:44+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Here's everything from the Wholesome Snack 2026 event",
+      "summary": "Wholesome Snack 2026 aired recently showing off plenty of warm and cosy casual games - here's all that was shown off during the event. Read the full article on GamingOnLinux .",
+      "url": "https://www.gamingonlinux.com/2026/12/heres-everything-from-the-wholesome-snack-2026-event",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-07T09:41:41+00:00",
       "category": "linux",
       "tags": [
         "linux-gaming",
@@ -137,17 +215,17 @@
       "article_type": "research"
     },
     {
-      "title": "Here's everything from the Wholesome Snack 2026 event",
-      "summary": "Wholesome Snack 2026 aired recently showing off plenty of warm and cosy casual games - here's all that was shown off during the event. Read the full article on GamingOnLinux .",
-      "url": "https://www.gamingonlinux.com/2026/12/heres-everything-from-the-wholesome-snack-2026-event",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-07T09:41:41+00:00",
-      "category": "linux",
+      "title": "How Porter cut user-perceived ANRs by 56% and memory use by 35% with ProfilingManager",
+      "summary": "With ProfilingManager, Porter moved from weeks of trial and error to data-driven fixes, cutting user-perceived ANRs by 56%, OOM crashes by 72%, and P99 memory footprint by 35%.",
+      "url": "https://developer.android.com/blog/posts/porter-cut-anrs-memory-use-profiling-manager",
+      "source": "Android Developers",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "category": "android",
       "tags": [
-        "linux-gaming",
-        "games"
+        "android",
+        "developers"
       ],
-      "article_type": "news"
+      "article_type": "technical_article"
     },
     {
       "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
