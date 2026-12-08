@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T15:56:53Z",
-  "count": 23,
+  "generated_at": "2026-12-08T16:55:28Z",
+  "count": 24,
   "articles": [
     {
       "title": "DXVK 3.2.1 brings improvements for Dawn of War 4, DayZ, Warhammer 40k: Darktide and more",
@@ -58,28 +58,15 @@
       "article_type": "technical_article"
     },
     {
-      "title": "Apple expands Self Service Repair to Mac peripherals, touchscreen MacBook Pro, more",
-      "summary": "Apple updated its Self Service Repair Store today with parts and tools for multiple products, including peripherals such as the Magic Keyboard and Magic Trackpad, as well as the A20 iPad mini, the MacBook Pro with PROLED XDR Display, and the M6 14-inch MacBook Pro.",
-      "url": "https://9to5mac.com/2026/12/08/apple-expands-self-service-repair-to-mac-peripherals-touchscreen-macbook-pro-more",
+      "title": "iOS 27.3 gives Apple’s Calendar app convenient new advantage",
+      "summary": "Popular apps like Apple Calendar, Notes, Messages, Music, Photos, and more can now be controlled by Siri in a variety of new, powerful ways in iOS 27.3.",
+      "url": "https://9to5mac.com/2026/12/08/ios-27-3-gives-apples-calendar-app-convenient-new-advantage",
       "source": "9to5Mac",
-      "published_at": "2026-12-08T15:44:25+00:00",
-      "category": "hardware",
+      "published_at": "2026-12-08T16:42:50+00:00",
+      "category": "ios",
       "tags": [
         "apple",
         "devices"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Pixel Watch 2 heart rate sensing is breaking for some, right as software support ends",
-      "summary": "It’s not often the solution to something like this is a straightforward upgrade, but that may be the only option for devices affected. Heart rate sensing is one of the main points of the Pixel Watch, or any smartwatch, for that matter.",
-      "url": "https://9to5google.com/2026/12/08/pixel-watch-2-heart-rate-detection-bug",
-      "source": "9to5Google",
-      "published_at": "2026-12-08T15:41:13+00:00",
-      "category": "android",
-      "tags": [
-        "android",
-        "google"
       ],
       "article_type": "news"
     },
@@ -123,12 +110,12 @@
       "article_type": "release"
     },
     {
-      "title": "iOS 27.3 makes Siri better in three ways, here’s what’s new",
-      "summary": "Siri AI launched this fall in iOS 27, but Apple has been working to rapidly improve the assistant and expand it to more users. Here are three ways Siri will get better in iOS 27.3.",
-      "url": "https://9to5mac.com/2026/12/08/ios-27-3-makes-siri-better-in-three-ways-heres-whats-new",
+      "title": "Apple expands Self Service Repair to Mac peripherals, touchscreen MacBook Pro, more",
+      "summary": "Apple updated its Self Service Repair Store today with parts and tools for multiple products, including peripherals such as the Magic Keyboard and Magic Trackpad, as well as the A20 iPad mini, the MacBook Pro with PROLED XDR Display, and the M6 14-inch MacBook Pro.",
+      "url": "https://9to5mac.com/2026/12/08/apple-expands-self-service-repair-to-mac-peripherals-touchscreen-macbook-pro-more",
       "source": "9to5Mac",
-      "published_at": "2026-12-08T14:53:18+00:00",
-      "category": "ios",
+      "published_at": "2026-12-08T15:44:25+00:00",
+      "category": "hardware",
       "tags": [
         "apple",
         "devices"
@@ -136,11 +123,11 @@
       "article_type": "news"
     },
     {
-      "title": "Samsung’s smartphone plans for 2027 include wide Galaxy Z Fold 9 focus, ‘aggressive’ targets",
-      "summary": "New reports out of Korea lay out Samsung’s plans for 2027 around Galaxy smartphones, with “aggressive” targets and a focus on the wide Galaxy Z Fold 9.",
-      "url": "https://9to5google.com/2026/12/08/samsung-galaxy-2027-plans-report",
+      "title": "Pixel Watch 2 heart rate sensing is breaking for some, right as software support ends",
+      "summary": "It’s not often the solution to something like this is a straightforward upgrade, but that may be the only option for devices affected. Heart rate sensing is one of the main points of the Pixel Watch, or any smartwatch, for that matter.",
+      "url": "https://9to5google.com/2026/12/08/pixel-watch-2-heart-rate-detection-bug",
       "source": "9to5Google",
-      "published_at": "2026-12-08T15:20:00+00:00",
+      "published_at": "2026-12-08T15:41:13+00:00",
       "category": "android",
       "tags": [
         "android",
@@ -176,11 +163,24 @@
       "article_type": "technical_article"
     },
     {
-      "title": "Google officially sunsets Pixel 6 and Pixel 6 Pro following final updates",
-      "summary": "The first of Google’s Tensor-powered Pixel phones, Pixel 6 and Pixel 6 Pro were also the first to get an extended 5-year update promise, though that only included security updates at first.",
-      "url": "https://9to5google.com/2026/12/07/google-pixel-6-updates-end",
+      "title": "iOS 27.3 makes Siri better in three ways, here’s what’s new",
+      "summary": "Siri AI launched this fall in iOS 27, but Apple has been working to rapidly improve the assistant and expand it to more users. Here are three ways Siri will get better in iOS 27.3.",
+      "url": "https://9to5mac.com/2026/12/08/ios-27-3-makes-siri-better-in-three-ways-heres-whats-new",
+      "source": "9to5Mac",
+      "published_at": "2026-12-08T14:53:18+00:00",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Samsung’s smartphone plans for 2027 include wide Galaxy Z Fold 9 focus, ‘aggressive’ targets",
+      "summary": "New reports out of Korea lay out Samsung’s plans for 2027 around Galaxy smartphones, with “aggressive” targets and a focus on the wide Galaxy Z Fold 9.",
+      "url": "https://9to5google.com/2026/12/08/samsung-galaxy-2027-plans-report",
       "source": "9to5Google",
-      "published_at": "2026-12-08T04:00:00+00:00",
+      "published_at": "2026-12-08T15:20:00+00:00",
       "category": "android",
       "tags": [
         "android",
@@ -198,6 +198,19 @@
       "tags": [
         "linux-gaming",
         "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Google officially sunsets Pixel 6 and Pixel 6 Pro following final updates",
+      "summary": "The first of Google’s Tensor-powered Pixel phones, Pixel 6 and Pixel 6 Pro were also the first to get an extended 5-year update promise, though that only included security updates at first.",
+      "url": "https://9to5google.com/2026/12/07/google-pixel-6-updates-end",
+      "source": "9to5Google",
+      "published_at": "2026-12-08T04:00:00+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
       ],
       "article_type": "news"
     },
@@ -254,6 +267,32 @@
       "article_type": "research"
     },
     {
+      "title": "Ubuntu 26.10 vs. Windows 11 On HP ZBook Ultra G1a Shows Dominant Strix Halo Performance For Linux",
+      "summary": "Following the Windows 11 testing, Ubuntu 26.10 was tested out-of-the-box on this HP ZBook Ultra G1a with its default Linux 7.3 kernel, Mesa 26.2, and other default components of that current Ubuntu release.",
+      "url": "https://www.phoronix.com/review/windows-linux-zbook-g1a-2026",
+      "source": "Phoronix",
+      "published_at": "2026-12-08T11:27:00-05:00",
+      "category": "linux",
+      "tags": [
+        "linux",
+        "open-source"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Firefox 162 is out, fulfils a 13-year-old feature request",
+      "summary": "Firefox 162 is free, open-source software. Download it from the Mozilla FTP server today, or wait to get from the Firefox website as of 8 December 2026.",
+      "url": "https://www.omgubuntu.co.uk/2026/12/firefox-162-released",
+      "source": "OMG! Ubuntu",
+      "published_at": "2026-12-08T16:03:44+00:00",
+      "category": "linux",
+      "tags": [
+        "ubuntu",
+        "desktop"
+      ],
+      "article_type": "news"
+    },
+    {
       "title": "Anbox Cloud now supports multiple displays",
       "summary": "Developers can choose to configure multiple displays when they provision a virtualized Android instance using either the Anbox Cloud dashboard or the command-line interface (CLI).",
       "url": "https://ubuntu.com//blog/anbox-cloud-now-supports-multiple-displays",
@@ -276,32 +315,6 @@
       "tags": [
         "ubuntu",
         "desktop"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Linux Patches Posted Today For Dozens Of Critical & High Rated Kernel Bugs",
-      "summary": "It looks like it's going to be another busy week in the Linux kernel development space with the seemingly never-ending flow of security bugs discovered via AI/LLMs.",
-      "url": "https://www.phoronix.com/news/Dozens-Critical-Linux-Patches",
-      "source": "Phoronix",
-      "published_at": "2026-12-07T17:00:10-05:00",
-      "category": "linux",
-      "tags": [
-        "linux",
-        "open-source"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "BIG TCP Packets Coming To IP Tunnels In Linux 7.5 For Higher Throughput",
-      "summary": "Building upon Linux's BIG TCP support that allows for larger TSO.GRO packet sizes and can yield some significant performance improvements, BIG TCP packets are next coming to IP tunnel functionality in Linux.",
-      "url": "https://www.phoronix.com/news/IP-Tunnels-BIG-TCP-Packets",
-      "source": "Phoronix",
-      "published_at": "2026-12-07T13:52:00-05:00",
-      "category": "linux",
-      "tags": [
-        "linux",
-        "open-source"
       ],
       "article_type": "news"
     }
