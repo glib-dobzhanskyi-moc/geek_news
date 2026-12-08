@@ -1,15 +1,15 @@
 {
   "schema_version": 2,
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T10:40:10Z",
+  "generated_at": "2026-12-08T15:56:53Z",
   "count": 23,
   "articles": [
     {
-      "title": "After complaints about AI, the Game Director for Suzerain apologises and confirms its use",
-      "summary": "Yesterday, in a Steam post titled \" A Letter from the Game Director \" from Ata Sergey Nowak, the use of generative AI was confirmed.",
-      "url": "https://www.gamingonlinux.com/2026/12/after-complaints-about-ai-the-game-director-for-suzerain-apologises-and-confirms-its-use",
+      "title": "DXVK 3.2.1 brings improvements for Dawn of War 4, DayZ, Warhammer 40k: Darktide and more",
+      "summary": "DXVK is the Vulkan-based translation layer for Direct3D 8/9/10/11 which Valve's Proton uses, and the 3.2.1 release is out now. Bringing with it more quick essential improvements for getting more Windows games running nicely on SteamOS / Linux.",
+      "url": "https://www.gamingonlinux.com/2026/12/dxvk-3-2-1-brings-improvements-for-dawn-of-war-4-dayz-warhammer-40k-darktide-and-more",
       "source": "GamingOnLinux",
-      "published_at": "2026-12-08T10:00:30+00:00",
+      "published_at": "2026-12-08T14:07:24+00:00",
       "category": "linux",
       "tags": [
         "linux-gaming",
@@ -31,6 +31,19 @@
       "article_type": "technical_article"
     },
     {
+      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "summary": "Inco’s not alone in exploiting this niche: Canada’s AutoInference came out of stealth just last week with similar ambitions; Asari AI also uses agents to optimize inference for customers; and Fireworks AI and AWS offer automated optimization tools, too.",
+      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-08T11:00:00+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
       "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
       "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM .",
       "url": "https://simonwillison.net/2026/Dec/7/llm",
@@ -45,37 +58,11 @@
       "article_type": "technical_article"
     },
     {
-      "title": "Drone Tracks Scents With Silk Moth Antenna Detector",
-      "summary": "This follows on previous research by these researchers to use these silk moth antennae with electronics to create bioelectric sensors capable of detecting the bombykol sex pheromone emitted by female silk moths.",
-      "url": "https://hackaday.com/2026/12/08/drone-tracks-scents-with-silk-moth-antenna-detector",
-      "source": "Hackaday",
-      "published_at": "2026-12-08T09:00:46+00:00",
-      "category": "hardware",
-      "tags": [
-        "hardware",
-        "maker"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Google officially sunsets Pixel 6 and Pixel 6 Pro following final updates",
-      "summary": "The first of Google’s Tensor-powered Pixel phones, Pixel 6 and Pixel 6 Pro were also the first to get an extended 5-year update promise, though that only included security updates at first.",
-      "url": "https://9to5google.com/2026/12/07/google-pixel-6-updates-end",
-      "source": "9to5Google",
-      "published_at": "2026-12-08T04:00:00+00:00",
-      "category": "android",
-      "tags": [
-        "android",
-        "google"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "9to5Mac Daily: December 7, 2026 – iPhone accessory and new product rumors",
-      "summary": "Listen to a recap of the top stories of the day from 9to5Mac . 9to5Mac Daily is available on iTunes and Apple’s Podcasts app , Stitcher , TuneIn , Google Play , or through our dedicated RSS feed for Overcast and other podcast players.",
-      "url": "https://9to5mac.com/2026/12/07/daily-december-7-2026",
+      "title": "Apple expands Self Service Repair to Mac peripherals, touchscreen MacBook Pro, more",
+      "summary": "Apple updated its Self Service Repair Store today with parts and tools for multiple products, including peripherals such as the Magic Keyboard and Magic Trackpad, as well as the A20 iPad mini, the MacBook Pro with PROLED XDR Display, and the M6 14-inch MacBook Pro.",
+      "url": "https://9to5mac.com/2026/12/08/apple-expands-self-service-repair-to-mac-peripherals-touchscreen-macbook-pro-more",
       "source": "9to5Mac",
-      "published_at": "2026-12-07T23:03:59+00:00",
+      "published_at": "2026-12-08T15:44:25+00:00",
       "category": "hardware",
       "tags": [
         "apple",
@@ -84,11 +71,37 @@
       "article_type": "news"
     },
     {
-      "title": "UK internet users - get your ID ready for expanded age checks from May 26 2027",
-      "summary": "Here we go (again). If you use the internet in the UK, starting May 26th 2027 you'll have to show some ID to access various websites.",
-      "url": "https://www.gamingonlinux.com/2026/12/uk-internet-users-get-your-id-ready-for-expanded-age-checks-from-may-26-2027",
+      "title": "Pixel Watch 2 heart rate sensing is breaking for some, right as software support ends",
+      "summary": "It’s not often the solution to something like this is a straightforward upgrade, but that may be the only option for devices affected. Heart rate sensing is one of the main points of the Pixel Watch, or any smartwatch, for that matter.",
+      "url": "https://9to5google.com/2026/12/08/pixel-watch-2-heart-rate-detection-bug",
+      "source": "9to5Google",
+      "published_at": "2026-12-08T15:41:13+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Fictional Moon: Heinlein’s Accidental Moon Base",
+      "summary": "While it is pretty clear we are going to get a moon base at some point, we still don’t have one in 2026. That hasn’t stopped people from imagining what it would be like to live and work on the moon.",
+      "url": "https://hackaday.com/2026/12/08/fictional-moon-heinleins-accidental-moon-base",
+      "source": "Hackaday",
+      "published_at": "2026-12-08T15:00:46+00:00",
+      "category": "hardware",
+      "tags": [
+        "hardware",
+        "maker"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Skarven is an upcoming narrative FPS that looks like it has the juice",
+      "summary": "Skarven is a recent standout that needs to be on your radar if you like the sound of a retro-fuelled boomer shooter with a narrative.",
+      "url": "https://www.gamingonlinux.com/2026/12/skarven-is-an-upcoming-narrative-fps-that-looks-like-it-has-the-juice",
       "source": "GamingOnLinux",
-      "published_at": "2026-12-08T09:42:31+00:00",
+      "published_at": "2026-12-08T13:28:54+00:00",
       "category": "linux",
       "tags": [
         "linux-gaming",
@@ -110,11 +123,11 @@
       "article_type": "release"
     },
     {
-      "title": "iOS 27.3 has four exciting new features for iPhone Duo",
-      "summary": "iOS 27.3 is full of new features for iPhone users, such as the redesigned Health app, new Siri AI and Apple Intelligence features, and a revamped StandBy experience.",
-      "url": "https://9to5mac.com/2026/12/07/ios-27-3-has-four-exciting-new-features-for-iphone-duo",
+      "title": "iOS 27.3 makes Siri better in three ways, here’s what’s new",
+      "summary": "Siri AI launched this fall in iOS 27, but Apple has been working to rapidly improve the assistant and expand it to more users. Here are three ways Siri will get better in iOS 27.3.",
+      "url": "https://9to5mac.com/2026/12/08/ios-27-3-makes-siri-better-in-three-ways-heres-whats-new",
       "source": "9to5Mac",
-      "published_at": "2026-12-07T22:36:36+00:00",
+      "published_at": "2026-12-08T14:53:18+00:00",
       "category": "ios",
       "tags": [
         "apple",
@@ -123,16 +136,28 @@
       "article_type": "news"
     },
     {
-      "title": "Valve's Steam antitrust lawsuit heads to trial on May 17, 2027",
-      "summary": "Valve are going to have to go on the defence for this one - a date has been set for the Steam antitrust lawsuit as it heads to a Jury Trial.",
-      "url": "https://www.gamingonlinux.com/2026/12/valves-steam-antitrust-lawsuit-heads-to-trial-on-may-17-2027",
+      "title": "Samsung’s smartphone plans for 2027 include wide Galaxy Z Fold 9 focus, ‘aggressive’ targets",
+      "summary": "New reports out of Korea lay out Samsung’s plans for 2027 around Galaxy smartphones, with “aggressive” targets and a focus on the wide Galaxy Z Fold 9.",
+      "url": "https://9to5google.com/2026/12/08/samsung-galaxy-2027-plans-report",
+      "source": "9to5Google",
+      "published_at": "2026-12-08T15:20:00+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Couchmaster CYPAD review - a cushion turned out to be one of my favourite things of 2026",
+      "summary": "Another \"gamer\" cushion huh? I bet it's just like all the rest you might be thinking but actually, the Couchmaster CYPAD is one of my all-time favourite things.",
+      "url": "https://www.gamingonlinux.com/2026/12/couchmaster-cypad-review-a-cushion-turned-out-to-be-one-of-my-favourite-things-of-2026",
       "source": "GamingOnLinux",
-      "published_at": "2026-12-08T08:36:46+00:00",
+      "published_at": "2026-12-08T12:00:23+00:00",
       "category": "linux",
       "tags": [
         "linux-gaming",
-        "games",
-        "steam"
+        "games"
       ],
       "article_type": "news"
     },
@@ -151,28 +176,28 @@
       "article_type": "technical_article"
     },
     {
-      "title": "Prehistoric deeply simulated dino survival game DinoSystem adds Linux support",
-      "summary": "In the mood for a new Native Linux game that does things a little differently? DinoSystem is an Early Access dino survival sim. Recently, they added a Native Linux build to the game and they're looking for feedback on how it runs.",
-      "url": "https://www.gamingonlinux.com/2026/12/prehistoric-deeply-simulated-dino-survival-game-dinosystem-adds-linux-support",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-08T08:26:14+00:00",
-      "category": "linux",
+      "title": "Google officially sunsets Pixel 6 and Pixel 6 Pro following final updates",
+      "summary": "The first of Google’s Tensor-powered Pixel phones, Pixel 6 and Pixel 6 Pro were also the first to get an extended 5-year update promise, though that only included security updates at first.",
+      "url": "https://9to5google.com/2026/12/07/google-pixel-6-updates-end",
+      "source": "9to5Google",
+      "published_at": "2026-12-08T04:00:00+00:00",
+      "category": "android",
       "tags": [
-        "linux-gaming",
-        "games"
+        "android",
+        "google"
       ],
       "article_type": "news"
     },
     {
-      "title": "iOS 27.3 adds brand new app icon in RC for unreleased Apple app",
-      "summary": "iOS 27.3’s RC (release candidate) debuted today , and Andreas Storm discovered it includes a hidden new app icon for an unreleased ‘Soundscapes’ app. Here’s what we know so far.",
-      "url": "https://9to5mac.com/2026/12/07/ios-27-3-adds-brand-new-app-icon-in-rc-for-unreleased-apple-app",
-      "source": "9to5Mac",
-      "published_at": "2026-12-07T19:38:49+00:00",
-      "category": "ios",
+      "title": "ARC Raiders PvE mode is out now with update 2.9",
+      "summary": "ARC Raiders just had another big update with version 2.9 now live - adding in the much requested PvE mode to the game. While the primary focus of the game is still PvPvE, at least now there's something for more casual players to get involved with.",
+      "url": "https://www.gamingonlinux.com/2026/12/arc-raiders-pve-mode-is-out-now-with-update-2-9",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-08T11:19:39+00:00",
+      "category": "linux",
       "tags": [
-        "apple",
-        "devices"
+        "linux-gaming",
+        "games"
       ],
       "article_type": "news"
     },
@@ -190,20 +215,6 @@
       "article_type": "research"
     },
     {
-      "title": "iOS 27.3 to add ChatGPT, Claude, more to Apple HomeView per leak",
-      "summary": "The iOS 27.3 RC is here , and leaker pdfu discovered that it enables support for third-party AI chatbots like ChatGPT and Claude on Apple’s HomeView—when paired with HomeView 27.3 software.",
-      "url": "https://9to5mac.com/2026/12/07/ios-27-3-to-add-chatgpt-claude-more-to-apple-homeview-per-leak",
-      "source": "9to5Mac",
-      "published_at": "2026-12-07T18:53:19+00:00",
-      "category": "ios",
-      "tags": [
-        "apple",
-        "devices",
-        "models"
-      ],
-      "article_type": "news"
-    },
-    {
       "title": "Answer Set Programs with Intensional Functions and Aggregates",
       "summary": "arXiv:2612.08207v1 Announce Type: new Abstract: We introduce a new framework for Answer Set Programming (ASP) with intensional functions and aggregates that generalizes several existing approaches.",
       "url": "https://arxiv.org/abs/2612.08207",
@@ -215,19 +226,6 @@
         "research"
       ],
       "article_type": "research"
-    },
-    {
-      "title": "macOS Golden Gate 27.3 Release Candidate Now Available for Developers",
-      "summary": "Apple today seeded the release candidate version of macOS Golden Gate 27.3, with the software coming a week after the third beta. The release candidate represents the final version of macOS 27.3 that will launch to the public if no additional bugs are found.",
-      "url": "https://www.macrumors.com/2026/12/07/macos-golden-gate-27-3-rc",
-      "source": "MacRumors",
-      "published_at": "2026-12-07T18:25:22+00:00",
-      "category": "macos",
-      "tags": [
-        "apple",
-        "devices"
-      ],
-      "article_type": "news"
     },
     {
       "title": "The Riemann Proof Atlas: organising a distributed human audit of a Lean 4 development that targets Mathlib's Riemann hypothesis",
@@ -254,6 +252,19 @@
         "research"
       ],
       "article_type": "research"
+    },
+    {
+      "title": "Anbox Cloud now supports multiple displays",
+      "summary": "Developers can choose to configure multiple displays when they provision a virtualized Android instance using either the Anbox Cloud dashboard or the command-line interface (CLI).",
+      "url": "https://ubuntu.com//blog/anbox-cloud-now-supports-multiple-displays",
+      "source": "Ubuntu Blog",
+      "published_at": "2026-12-08T12:36:01+00:00",
+      "category": "linux",
+      "tags": [
+        "ubuntu",
+        "linux"
+      ],
+      "article_type": "news"
     },
     {
       "title": "Raspberry Pi 5 now supports Suspend to RAM",
@@ -291,19 +302,6 @@
       "tags": [
         "linux",
         "open-source"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Purism’s next Linux phone gets a major CPU upgrade",
-      "summary": "Purism has announced a major hardware change for its upcoming Librem 5 v2 Linux smartphone. The crowdfunding campaign for the Librem 5 v2 launched in November with a spec sheet built around a SpacemiT K1 RISC-V processor.",
-      "url": "https://www.omgubuntu.co.uk/2026/12/purism-librem-5-v2-spacemit-k3-upgrade",
-      "source": "OMG! Ubuntu",
-      "published_at": "2026-12-06T16:59:23+00:00",
-      "category": "linux",
-      "tags": [
-        "ubuntu",
-        "desktop"
       ],
       "article_type": "news"
     }
