@@ -1,0 +1,311 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T10:40:10Z",
+  "count": 23,
+  "articles": [
+    {
+      "title": "After complaints about AI, the Game Director for Suzerain apologises and confirms its use",
+      "summary": "Yesterday, in a Steam post titled \" A Letter from the Game Director \" from Ata Sergey Nowak, the use of generative AI was confirmed.",
+      "url": "https://www.gamingonlinux.com/2026/12/after-complaints-about-ai-the-game-director-for-suzerain-apologises-and-confirms-its-use",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-08T10:00:30+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Add semantic search to Jellyfin with the .NET AI stack",
+      "summary": "In this post, you’ll see how to add semantic search to Jellyfin with the .NET AI building blocks, so you can describe what you’re in the mood for and find it, even when none of those words are in the title.",
+      "url": "https://devblogs.microsoft.com/dotnet/jellyfin-semantic-search-dotnet-ai-stack",
+      "source": "dotnet Blog",
+      "published_at": "2026-12-07T18:05:00+00:00",
+      "category": "programming",
+      "tags": [
+        "dotnet",
+        "programming"
+      ],
+      "article_type": "technical_article"
+    },
+    {
+      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM .",
+      "url": "https://simonwillison.net/2026/Dec/7/llm",
+      "source": "Simon Willison",
+      "published_at": "2026-12-07T23:57:32+00:00",
+      "category": "agent_tools",
+      "tags": [
+        "ai",
+        "developer-tools",
+        "models"
+      ],
+      "article_type": "technical_article"
+    },
+    {
+      "title": "Drone Tracks Scents With Silk Moth Antenna Detector",
+      "summary": "This follows on previous research by these researchers to use these silk moth antennae with electronics to create bioelectric sensors capable of detecting the bombykol sex pheromone emitted by female silk moths.",
+      "url": "https://hackaday.com/2026/12/08/drone-tracks-scents-with-silk-moth-antenna-detector",
+      "source": "Hackaday",
+      "published_at": "2026-12-08T09:00:46+00:00",
+      "category": "hardware",
+      "tags": [
+        "hardware",
+        "maker"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Google officially sunsets Pixel 6 and Pixel 6 Pro following final updates",
+      "summary": "The first of Google’s Tensor-powered Pixel phones, Pixel 6 and Pixel 6 Pro were also the first to get an extended 5-year update promise, though that only included security updates at first.",
+      "url": "https://9to5google.com/2026/12/07/google-pixel-6-updates-end",
+      "source": "9to5Google",
+      "published_at": "2026-12-08T04:00:00+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "9to5Mac Daily: December 7, 2026 – iPhone accessory and new product rumors",
+      "summary": "Listen to a recap of the top stories of the day from 9to5Mac . 9to5Mac Daily is available on iTunes and Apple’s Podcasts app , Stitcher , TuneIn , Google Play , or through our dedicated RSS feed for Overcast and other podcast players.",
+      "url": "https://9to5mac.com/2026/12/07/daily-december-7-2026",
+      "source": "9to5Mac",
+      "published_at": "2026-12-07T23:03:59+00:00",
+      "category": "hardware",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "UK internet users - get your ID ready for expanded age checks from May 26 2027",
+      "summary": "Here we go (again). If you use the internet in the UK, starting May 26th 2027 you'll have to show some ID to access various websites.",
+      "url": "https://www.gamingonlinux.com/2026/12/uk-internet-users-get-your-id-ready-for-expanded-age-checks-from-may-26-2027",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-08T09:42:31+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Claude Code v2.1.339",
+      "summary": "Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+      "source": "Claude Code",
+      "published_at": "2026-12-07T21:23:46+00:00",
+      "category": "agent_tools",
+      "tags": [
+        "claude-code",
+        "ai-coding"
+      ],
+      "article_type": "release"
+    },
+    {
+      "title": "iOS 27.3 has four exciting new features for iPhone Duo",
+      "summary": "iOS 27.3 is full of new features for iPhone users, such as the redesigned Health app, new Siri AI and Apple Intelligence features, and a revamped StandBy experience.",
+      "url": "https://9to5mac.com/2026/12/07/ios-27-3-has-four-exciting-new-features-for-iphone-duo",
+      "source": "9to5Mac",
+      "published_at": "2026-12-07T22:36:36+00:00",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Valve's Steam antitrust lawsuit heads to trial on May 17, 2027",
+      "summary": "Valve are going to have to go on the defence for this one - a date has been set for the Steam antitrust lawsuit as it heads to a Jury Trial.",
+      "url": "https://www.gamingonlinux.com/2026/12/valves-steam-antitrust-lawsuit-heads-to-trial-on-may-17-2027",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-08T08:36:46+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games",
+        "steam"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "datasette-llm 0.3a0",
+      "summary": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm .",
+      "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2",
+      "source": "Simon Willison",
+      "published_at": "2026-12-07T07:03:41+00:00",
+      "category": "agent_tools",
+      "tags": [
+        "ai",
+        "developer-tools",
+        "models"
+      ],
+      "article_type": "technical_article"
+    },
+    {
+      "title": "Prehistoric deeply simulated dino survival game DinoSystem adds Linux support",
+      "summary": "In the mood for a new Native Linux game that does things a little differently? DinoSystem is an Early Access dino survival sim. Recently, they added a Native Linux build to the game and they're looking for feedback on how it runs.",
+      "url": "https://www.gamingonlinux.com/2026/12/prehistoric-deeply-simulated-dino-survival-game-dinosystem-adds-linux-support",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-08T08:26:14+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "iOS 27.3 adds brand new app icon in RC for unreleased Apple app",
+      "summary": "iOS 27.3’s RC (release candidate) debuted today , and Andreas Storm discovered it includes a hidden new app icon for an unreleased ‘Soundscapes’ app. Here’s what we know so far.",
+      "url": "https://9to5mac.com/2026/12/07/ios-27-3-adds-brand-new-app-icon-in-rc-for-unreleased-apple-app",
+      "source": "9to5Mac",
+      "published_at": "2026-12-07T19:38:49+00:00",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "State Tokens for Learning Agents: Steering Values After Training",
+      "summary": "State tokens are special tokens whose semantics are propositions about the model's relation to the task - epistemic (ABSTAIN: unanswerable-for-me), evaluative (CARE: another party's welfare is at stake), or parametric (a value dial k) - fixed by constructed supervision: the truth condition is experimenter-controlled, not estimated from text.",
+      "url": "https://arxiv.org/abs/2612.08012",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-08T00:00:00-05:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "article_type": "research"
+    },
+    {
+      "title": "iOS 27.3 to add ChatGPT, Claude, more to Apple HomeView per leak",
+      "summary": "The iOS 27.3 RC is here , and leaker pdfu discovered that it enables support for third-party AI chatbots like ChatGPT and Claude on Apple’s HomeView—when paired with HomeView 27.3 software.",
+      "url": "https://9to5mac.com/2026/12/07/ios-27-3-to-add-chatgpt-claude-more-to-apple-homeview-per-leak",
+      "source": "9to5Mac",
+      "published_at": "2026-12-07T18:53:19+00:00",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "devices",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Answer Set Programs with Intensional Functions and Aggregates",
+      "summary": "arXiv:2612.08207v1 Announce Type: new Abstract: We introduce a new framework for Answer Set Programming (ASP) with intensional functions and aggregates that generalizes several existing approaches.",
+      "url": "https://arxiv.org/abs/2612.08207",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-08T00:00:00-05:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "article_type": "research"
+    },
+    {
+      "title": "macOS Golden Gate 27.3 Release Candidate Now Available for Developers",
+      "summary": "Apple today seeded the release candidate version of macOS Golden Gate 27.3, with the software coming a week after the third beta. The release candidate represents the final version of macOS 27.3 that will launch to the public if no additional bugs are found.",
+      "url": "https://www.macrumors.com/2026/12/07/macos-golden-gate-27-3-rc",
+      "source": "MacRumors",
+      "published_at": "2026-12-07T18:25:22+00:00",
+      "category": "macos",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "The Riemann Proof Atlas: organising a distributed human audit of a Lean 4 development that targets Mathlib's Riemann hypothesis",
+      "summary": "arXiv:2612.08225v1 Announce Type: new Abstract: In November 2026 Levent Alp\\\"oge announced a proof of the Riemann hypothesis found with Claude, with a Lean formalisation of about 17.4 million lines.",
+      "url": "https://arxiv.org/abs/2612.08225",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-08T00:00:00-05:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "article_type": "research"
+    },
+    {
+      "title": "Agent-as-a-Tool for Service Providers: Capability Transfer and Token Savings at Scale",
+      "summary": "As large language model (LLM) powered agents increasingly rely on external tools, should the tools for a dedicated service be exposed directly to the client agent's LLM (Direct Tool Exposure, DTE), or should they be wrapped behind a capable inner agent to which the client delegates tasks (Agent-as-a-Tool, AaT)?",
+      "url": "https://arxiv.org/abs/2612.08227",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-08T00:00:00-05:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "article_type": "research"
+    },
+    {
+      "title": "Raspberry Pi 5 now supports Suspend to RAM",
+      "summary": "Raspberry Pi has announced Suspend to RAM in preview for the Raspberry Pi 5, Compute Module 5 and the 500 and 500+ keyboard devices. This midway point between on and off lets you pick up where you left off much faster.",
+      "url": "https://www.omgubuntu.co.uk/2026/12/raspberry-pi-suspend-to-ram-preview",
+      "source": "OMG! Ubuntu",
+      "published_at": "2026-12-07T23:26:00+00:00",
+      "category": "linux",
+      "tags": [
+        "ubuntu",
+        "desktop"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Linux Patches Posted Today For Dozens Of Critical & High Rated Kernel Bugs",
+      "summary": "It looks like it's going to be another busy week in the Linux kernel development space with the seemingly never-ending flow of security bugs discovered via AI/LLMs.",
+      "url": "https://www.phoronix.com/news/Dozens-Critical-Linux-Patches",
+      "source": "Phoronix",
+      "published_at": "2026-12-07T17:00:10-05:00",
+      "category": "linux",
+      "tags": [
+        "linux",
+        "open-source"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "BIG TCP Packets Coming To IP Tunnels In Linux 7.5 For Higher Throughput",
+      "summary": "Building upon Linux's BIG TCP support that allows for larger TSO.GRO packet sizes and can yield some significant performance improvements, BIG TCP packets are next coming to IP tunnel functionality in Linux.",
+      "url": "https://www.phoronix.com/news/IP-Tunnels-BIG-TCP-Packets",
+      "source": "Phoronix",
+      "published_at": "2026-12-07T13:52:00-05:00",
+      "category": "linux",
+      "tags": [
+        "linux",
+        "open-source"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Purism’s next Linux phone gets a major CPU upgrade",
+      "summary": "Purism has announced a major hardware change for its upcoming Librem 5 v2 Linux smartphone. The crowdfunding campaign for the Librem 5 v2 launched in November with a spec sheet built around a SpacemiT K1 RISC-V processor.",
+      "url": "https://www.omgubuntu.co.uk/2026/12/purism-librem-5-v2-spacemit-k3-upgrade",
+      "source": "OMG! Ubuntu",
+      "published_at": "2026-12-06T16:59:23+00:00",
+      "category": "linux",
+      "tags": [
+        "ubuntu",
+        "desktop"
+      ],
+      "article_type": "news"
+    }
+  ]
+}

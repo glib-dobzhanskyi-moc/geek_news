@@ -1,15 +1,15 @@
 {
   "schema_version": 2,
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T17:17:31Z",
-  "count": 25,
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T10:40:10Z",
+  "count": 23,
   "articles": [
     {
-      "title": "KILLDOZER SIMULATOR, a crazy destruction roguelite - review",
-      "summary": "KILLDOZER SIMULATOR is one for fans of chaos and total destruction. Here's my thoughts on the top-down roguelite. Disclosure: a key was provided to GamingOnLinux.",
-      "url": "https://www.gamingonlinux.com/2026/12/killdozer-simulator-a-crazy-destruction-roguelite-review",
+      "title": "After complaints about AI, the Game Director for Suzerain apologises and confirms its use",
+      "summary": "Yesterday, in a Steam post titled \" A Letter from the Game Director \" from Ata Sergey Nowak, the use of generative AI was confirmed.",
+      "url": "https://www.gamingonlinux.com/2026/12/after-complaints-about-ai-the-game-director-for-suzerain-apologises-and-confirms-its-use",
       "source": "GamingOnLinux",
-      "published_at": "2026-12-07T15:01:08+00:00",
+      "published_at": "2026-12-08T10:00:30+00:00",
       "category": "linux",
       "tags": [
         "linux-gaming",
@@ -18,24 +18,24 @@
       "article_type": "news"
     },
     {
-      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-      "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index.",
-      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
-      "source": "GitHub AI",
-      "published_at": "2026-12-07T16:54:29+00:00",
-      "category": "ai",
+      "title": "Add semantic search to Jellyfin with the .NET AI stack",
+      "summary": "In this post, you’ll see how to add semantic search to Jellyfin with the .NET AI building blocks, so you can describe what you’re in the mood for and find it, even when none of those words are in the title.",
+      "url": "https://devblogs.microsoft.com/dotnet/jellyfin-semantic-search-dotnet-ai-stack",
+      "source": "dotnet Blog",
+      "published_at": "2026-12-07T18:05:00+00:00",
+      "category": "programming",
       "tags": [
-        "ai",
-        "developer-tools"
+        "dotnet",
+        "programming"
       ],
-      "article_type": "news"
+      "article_type": "technical_article"
     },
     {
-      "title": "LLM UI Smells & How to Avoid Them",
-      "summary": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc .",
-      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells",
+      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM .",
+      "url": "https://simonwillison.net/2026/Dec/7/llm",
       "source": "Simon Willison",
-      "published_at": "2026-12-07T05:33:18+00:00",
+      "published_at": "2026-12-07T23:57:32+00:00",
       "category": "agent_tools",
       "tags": [
         "ai",
@@ -45,24 +45,24 @@
       "article_type": "technical_article"
     },
     {
-      "title": "Analogue DAC Support For Pocket, New Stock Coming",
-      "summary": "Much to the shock of absolutely everyone, Analogue has just released a firmware update for their Pocket handheld that enables support for their analog video-outputting DAC.",
-      "url": "https://retrorgb.com/analogue-dac-support-for-pocket-new-stock-coming.html",
-      "source": "RetroRGB",
-      "published_at": "2026-12-07T16:47:14+00:00",
-      "category": "retro_gaming",
+      "title": "Drone Tracks Scents With Silk Moth Antenna Detector",
+      "summary": "This follows on previous research by these researchers to use these silk moth antennae with electronics to create bioelectric sensors capable of detecting the bombykol sex pheromone emitted by female silk moths.",
+      "url": "https://hackaday.com/2026/12/08/drone-tracks-scents-with-silk-moth-antenna-detector",
+      "source": "Hackaday",
+      "published_at": "2026-12-08T09:00:46+00:00",
+      "category": "hardware",
       "tags": [
-        "retro",
-        "gaming"
+        "hardware",
+        "maker"
       ],
       "article_type": "news"
     },
     {
-      "title": "Pixel Tag review: Better than you thought, quite good in fact [Video]",
-      "summary": "Here’s the good news: the Pixel Tag is not bad at all. In fact, they are reasonably good unless you have already committed to AirTags or Samsung SmartTags.",
-      "url": "https://9to5google.com/2026/12/07/pixel-tag-review",
+      "title": "Google officially sunsets Pixel 6 and Pixel 6 Pro following final updates",
+      "summary": "The first of Google’s Tensor-powered Pixel phones, Pixel 6 and Pixel 6 Pro were also the first to get an extended 5-year update promise, though that only included security updates at first.",
+      "url": "https://9to5google.com/2026/12/07/google-pixel-6-updates-end",
       "source": "9to5Google",
-      "published_at": "2026-12-07T17:00:00+00:00",
+      "published_at": "2026-12-08T04:00:00+00:00",
       "category": "android",
       "tags": [
         "android",
@@ -71,24 +71,11 @@
       "article_type": "news"
     },
     {
-      "title": "Google Photos Recap 2026 rolling out on Android & iOS",
-      "summary": "The 2026 Google Photos Recap is rolling out globally over the next few days with the latest version of the Android and iOS apps. You can find the Recap in the Memories carousel or the Collections tab.",
-      "url": "https://9to5google.com/2026/12/07/google-photos-recap-2026",
+      "title": "9to5Mac Daily: December 7, 2026 – iPhone accessory and new product rumors",
+      "summary": "Listen to a recap of the top stories of the day from 9to5Mac . 9to5Mac Daily is available on iTunes and Apple’s Podcasts app , Stitcher , TuneIn , Google Play , or through our dedicated RSS feed for Overcast and other podcast players.",
+      "url": "https://9to5mac.com/2026/12/07/daily-december-7-2026",
       "source": "9to5Mac",
-      "published_at": "2026-12-07T16:42:30+00:00",
-      "category": "ios",
-      "tags": [
-        "apple",
-        "devices"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Apple Investigating Display Flickering Sensitivity on New MacBook Pro",
-      "summary": "Last month, we reported that some owners of Apple's new MacBook Pro with the PROLED XDR display said they were experiencing eye strain, headaches, and/or dizziness when using the laptop, and the company is apparently investigating the issue.",
-      "url": "https://www.macrumors.com/2026/12/07/apple-investigating-macbook-proled-pwm-sensitivity",
-      "source": "MacRumors",
-      "published_at": "2026-12-07T16:22:58+00:00",
+      "published_at": "2026-12-07T23:03:59+00:00",
       "category": "hardware",
       "tags": [
         "apple",
@@ -97,11 +84,11 @@
       "article_type": "news"
     },
     {
-      "title": "The ace fast-paced roguelike Enter the Chronosphere hits 1.0 on January 20",
-      "summary": "Nothing moves until you move in the action-focused roguelike Enter the Chronosphere, with a release date announced for January 20th. Read the full article on GamingOnLinux .",
-      "url": "https://www.gamingonlinux.com/2026/12/the-ace-fast-paced-roguelike-enter-the-chronosphere-hits-1-0-on-january-20",
+      "title": "UK internet users - get your ID ready for expanded age checks from May 26 2027",
+      "summary": "Here we go (again). If you use the internet in the UK, starting May 26th 2027 you'll have to show some ID to access various websites.",
+      "url": "https://www.gamingonlinux.com/2026/12/uk-internet-users-get-your-id-ready-for-expanded-age-checks-from-may-26-2027",
       "source": "GamingOnLinux",
-      "published_at": "2026-12-07T11:15:51+00:00",
+      "published_at": "2026-12-08T09:42:31+00:00",
       "category": "linux",
       "tags": [
         "linux-gaming",
@@ -110,50 +97,24 @@
       "article_type": "news"
     },
     {
-      "title": "Cohere updates its open-source transcription model, launches a nano version",
-      "summary": "On Monday, Canadian AI company Cohere launched a new version of its transcription model called Transcribe 2 with a lower word error rate than its previous version.",
-      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-07T14:00:00+00:00",
-      "category": "ai",
+      "title": "Claude Code v2.1.339",
+      "summary": "Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+      "source": "Claude Code",
+      "published_at": "2026-12-07T21:23:46+00:00",
+      "category": "agent_tools",
       "tags": [
-        "ai",
-        "models"
+        "claude-code",
+        "ai-coding"
       ],
-      "article_type": "news"
+      "article_type": "release"
     },
     {
-      "title": "Mega EverDrive Pro Firmware v26.1206",
-      "summary": "Krikzz has been releasing some firmware updates for the Mega EverDrive Pro: A ROM Cart that allows you to play Genesis/Mega Drive, Master System, Sega CD and even 32x (with the 32x hardware) games on original hardware.",
-      "url": "https://retrorgb.com/mega-everdrive-pro-firmware-v26-1206.html",
-      "source": "RetroRGB",
-      "published_at": "2026-12-07T16:31:29+00:00",
-      "category": "retro_gaming",
-      "tags": [
-        "retro",
-        "gaming"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Android Auto redesign nears release: supports up to six widgets, quick settings, more [Gallery]",
-      "summary": "Google’s promised Android Auto redesign is nearly ready for release, with recent updates building out the remaining features behind the scenes, and also offering some context on features such as widgets, quick settings, and light theme.",
-      "url": "https://9to5google.com/2026/12/07/android-auto-redesign-release-date-nears-preview",
-      "source": "9to5Google",
-      "published_at": "2026-12-07T15:20:00+00:00",
-      "category": "android",
-      "tags": [
-        "android",
-        "google"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "iOS 27.3 upgrades dark mode with new feature I’ve been really loving",
-      "summary": "Adaptive Dark Mode is new to Safari across iOS 27.3, macOS 27.3, and iPadOS 27.3. And you’ll be prompted to turn it on the first time you visit a non-supported site while dark mode is enabled.",
-      "url": "https://9to5mac.com/2026/12/07/ios-27-3-upgrades-dark-mode-with-new-feature-ive-been-really-loving",
+      "title": "iOS 27.3 has four exciting new features for iPhone Duo",
+      "summary": "iOS 27.3 is full of new features for iPhone users, such as the redesigned Health app, new Siri AI and Apple Intelligence features, and a revamped StandBy experience.",
+      "url": "https://9to5mac.com/2026/12/07/ios-27-3-has-four-exciting-new-features-for-iphone-duo",
       "source": "9to5Mac",
-      "published_at": "2026-12-07T16:31:20+00:00",
+      "published_at": "2026-12-07T22:36:36+00:00",
       "category": "ios",
       "tags": [
         "apple",
@@ -162,116 +123,52 @@
       "article_type": "news"
     },
     {
-      "title": "iPhone 20 Pro Rumored to Get Major Durability Improvements",
-      "summary": "In a post on Weibo shared on December 6, the leaker known as \" Fixed Focus Digital \" claimed that preliminary data points to an increase in rigidity of over 30% for the \"iPhone 20 Pro\" models, alongside an 80% improvement in the impact resistance of core components.",
-      "url": "https://www.macrumors.com/2026/12/07/iphone-20-pro-durability-improvements",
-      "source": "MacRumors",
-      "published_at": "2026-12-07T15:43:01+00:00",
-      "category": "hardware",
-      "tags": [
-        "apple",
-        "devices"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Get some really great games in the Award Nomination Bundle 2026",
-      "summary": "They may not have won the awards they wanted, but the games included in the Award Nomination Humble Bundle 2026 all look great. Read the full article on GamingOnLinux .",
-      "url": "https://www.gamingonlinux.com/2026/12/get-some-really-great-games-in-the-award-nomination-bundle-2026",
+      "title": "Valve's Steam antitrust lawsuit heads to trial on May 17, 2027",
+      "summary": "Valve are going to have to go on the defence for this one - a date has been set for the Steam antitrust lawsuit as it heads to a Jury Trial.",
+      "url": "https://www.gamingonlinux.com/2026/12/valves-steam-antitrust-lawsuit-heads-to-trial-on-may-17-2027",
       "source": "GamingOnLinux",
-      "published_at": "2026-12-07T10:23:44+00:00",
+      "published_at": "2026-12-08T08:36:46+00:00",
       "category": "linux",
       "tags": [
         "linux-gaming",
-        "games"
+        "games",
+        "steam"
       ],
       "article_type": "news"
     },
     {
-      "title": "Here's everything from the Wholesome Snack 2026 event",
-      "summary": "Wholesome Snack 2026 aired recently showing off plenty of warm and cosy casual games - here's all that was shown off during the event. Read the full article on GamingOnLinux .",
-      "url": "https://www.gamingonlinux.com/2026/12/heres-everything-from-the-wholesome-snack-2026-event",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-07T09:41:41+00:00",
-      "category": "linux",
-      "tags": [
-        "linux-gaming",
-        "games"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
-      "summary": "Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events rather than explicit declarations.",
-      "url": "https://arxiv.org/abs/2612.06323",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-07T00:00:00-05:00",
-      "category": "ai",
+      "title": "datasette-llm 0.3a0",
+      "summary": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm .",
+      "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2",
+      "source": "Simon Willison",
+      "published_at": "2026-12-07T07:03:41+00:00",
+      "category": "agent_tools",
       "tags": [
         "ai",
-        "research",
+        "developer-tools",
         "models"
-      ],
-      "article_type": "research"
-    },
-    {
-      "title": "How Porter cut user-perceived ANRs by 56% and memory use by 35% with ProfilingManager",
-      "summary": "With ProfilingManager, Porter moved from weeks of trial and error to data-driven fixes, cutting user-perceived ANRs by 56%, OOM crashes by 72%, and P99 memory footprint by 35%.",
-      "url": "https://developer.android.com/blog/posts/porter-cut-anrs-memory-use-profiling-manager",
-      "source": "Android Developers",
-      "published_at": "2026-12-07T00:00:00+00:00",
-      "category": "android",
-      "tags": [
-        "android",
-        "developers"
       ],
       "article_type": "technical_article"
     },
     {
-      "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
-      "summary": "Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wildcatter influence diagram, a classical problem with a known correct answer.",
-      "url": "https://arxiv.org/abs/2612.06327",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-07T00:00:00-05:00",
-      "category": "ai",
+      "title": "Prehistoric deeply simulated dino survival game DinoSystem adds Linux support",
+      "summary": "In the mood for a new Native Linux game that does things a little differently? DinoSystem is an Early Access dino survival sim. Recently, they added a Native Linux build to the game and they're looking for feedback on how it runs.",
+      "url": "https://www.gamingonlinux.com/2026/12/prehistoric-deeply-simulated-dino-survival-game-dinosystem-adds-linux-support",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-08T08:26:14+00:00",
+      "category": "linux",
       "tags": [
-        "ai",
-        "research"
+        "linux-gaming",
+        "games"
       ],
-      "article_type": "research"
+      "article_type": "news"
     },
     {
-      "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
-      "summary": "Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow component, and repeatedly re-evaluate the system.",
-      "url": "https://arxiv.org/abs/2612.06334",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-07T00:00:00-05:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "research"
-      ],
-      "article_type": "research"
-    },
-    {
-      "title": "OwnPI: Your Own Principal Investigator",
-      "summary": "AI research agents increasingly support tasks across the scientific process, yet coordinating these tasks into a sustained research workflow remains challenging. Here, we present a research agent, OwnPI, designed to achieve end-to-end research from an initial question through the preparation of a scientific manuscript and its accompanying materials.",
-      "url": "https://arxiv.org/abs/2612.06341",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-07T00:00:00-05:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "research"
-      ],
-      "article_type": "research"
-    },
-    {
-      "title": "Craig Federighi Has 'Pushed Back' on 'Fundamentally Rebuilding iOS'",
-      "summary": "Apple this year began discussing \"how it would address the emerging world of AI agents,\" according to Bloomberg's Mark Gurman. In his Power On newsletter today, however, Gurman said Apple's software engineering chief Craig Federighi has \"pushed back internally on the idea of fundamentally rebuilding iOS\".",
-      "url": "https://www.macrumors.com/2026/12/06/apple-not-fundamentally-rebuilding-ios",
-      "source": "MacRumors",
-      "published_at": "2026-12-07T01:20:18+00:00",
+      "title": "iOS 27.3 adds brand new app icon in RC for unreleased Apple app",
+      "summary": "iOS 27.3’s RC (release candidate) debuted today , and Andreas Storm discovered it includes a hidden new app icon for an unreleased ‘Soundscapes’ app. Here’s what we know so far.",
+      "url": "https://9to5mac.com/2026/12/07/ios-27-3-adds-brand-new-app-icon-in-rc-for-unreleased-apple-app",
+      "source": "9to5Mac",
+      "published_at": "2026-12-07T19:38:49+00:00",
       "category": "ios",
       "tags": [
         "apple",
@@ -280,25 +177,103 @@
       "article_type": "news"
     },
     {
-      "title": "LLVM Changes Arrow Lake & Panther Lake To Using Lunar Lake Scheduling Model",
-      "summary": "The LLVM compiler stack has changed its Intel Arrow Lake, Panther Lake, and Wildcat Lake targeted code to use the Lunar Lake scheduling model rather than the old Alder Lake model.",
-      "url": "https://www.phoronix.com/news/LLVM-Model-Arrow-Panther-Lake",
-      "source": "Phoronix",
-      "published_at": "2026-12-07T09:00:44-05:00",
-      "category": "linux",
+      "title": "State Tokens for Learning Agents: Steering Values After Training",
+      "summary": "State tokens are special tokens whose semantics are propositions about the model's relation to the task - epistemic (ABSTAIN: unanswerable-for-me), evaluative (CARE: another party's welfare is at stake), or parametric (a value dial k) - fixed by constructed supervision: the truth condition is experimenter-controlled, not estimated from text.",
+      "url": "https://arxiv.org/abs/2612.08012",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-08T00:00:00-05:00",
+      "category": "ai",
       "tags": [
-        "linux",
-        "open-source",
+        "ai",
+        "research"
+      ],
+      "article_type": "research"
+    },
+    {
+      "title": "iOS 27.3 to add ChatGPT, Claude, more to Apple HomeView per leak",
+      "summary": "The iOS 27.3 RC is here , and leaker pdfu discovered that it enables support for third-party AI chatbots like ChatGPT and Claude on Apple’s HomeView—when paired with HomeView 27.3 software.",
+      "url": "https://9to5mac.com/2026/12/07/ios-27-3-to-add-chatgpt-claude-more-to-apple-homeview-per-leak",
+      "source": "9to5Mac",
+      "published_at": "2026-12-07T18:53:19+00:00",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "devices",
         "models"
       ],
       "article_type": "news"
     },
     {
-      "title": "Faster MD RAID6 Is On The Way For Linux x86_64 Systems",
-      "summary": "A small set of patches to the Linux MD RAID6 code is set o provide some modest performance boosts for Linux x86_64 RAID6 setups thanks to reworking some of the hand-written Assembly code.",
-      "url": "https://www.phoronix.com/news/Linux-MD-RAID6-Faster-x86_64",
+      "title": "Answer Set Programs with Intensional Functions and Aggregates",
+      "summary": "arXiv:2612.08207v1 Announce Type: new Abstract: We introduce a new framework for Answer Set Programming (ASP) with intensional functions and aggregates that generalizes several existing approaches.",
+      "url": "https://arxiv.org/abs/2612.08207",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-08T00:00:00-05:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "article_type": "research"
+    },
+    {
+      "title": "macOS Golden Gate 27.3 Release Candidate Now Available for Developers",
+      "summary": "Apple today seeded the release candidate version of macOS Golden Gate 27.3, with the software coming a week after the third beta. The release candidate represents the final version of macOS 27.3 that will launch to the public if no additional bugs are found.",
+      "url": "https://www.macrumors.com/2026/12/07/macos-golden-gate-27-3-rc",
+      "source": "MacRumors",
+      "published_at": "2026-12-07T18:25:22+00:00",
+      "category": "macos",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "The Riemann Proof Atlas: organising a distributed human audit of a Lean 4 development that targets Mathlib's Riemann hypothesis",
+      "summary": "arXiv:2612.08225v1 Announce Type: new Abstract: In November 2026 Levent Alp\\\"oge announced a proof of the Riemann hypothesis found with Claude, with a Lean formalisation of about 17.4 million lines.",
+      "url": "https://arxiv.org/abs/2612.08225",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-08T00:00:00-05:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "article_type": "research"
+    },
+    {
+      "title": "Agent-as-a-Tool for Service Providers: Capability Transfer and Token Savings at Scale",
+      "summary": "As large language model (LLM) powered agents increasingly rely on external tools, should the tools for a dedicated service be exposed directly to the client agent's LLM (Direct Tool Exposure, DTE), or should they be wrapped behind a capable inner agent to which the client delegates tasks (Agent-as-a-Tool, AaT)?",
+      "url": "https://arxiv.org/abs/2612.08227",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-08T00:00:00-05:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "article_type": "research"
+    },
+    {
+      "title": "Raspberry Pi 5 now supports Suspend to RAM",
+      "summary": "Raspberry Pi has announced Suspend to RAM in preview for the Raspberry Pi 5, Compute Module 5 and the 500 and 500+ keyboard devices. This midway point between on and off lets you pick up where you left off much faster.",
+      "url": "https://www.omgubuntu.co.uk/2026/12/raspberry-pi-suspend-to-ram-preview",
+      "source": "OMG! Ubuntu",
+      "published_at": "2026-12-07T23:26:00+00:00",
+      "category": "linux",
+      "tags": [
+        "ubuntu",
+        "desktop"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Linux Patches Posted Today For Dozens Of Critical & High Rated Kernel Bugs",
+      "summary": "It looks like it's going to be another busy week in the Linux kernel development space with the seemingly never-ending flow of security bugs discovered via AI/LLMs.",
+      "url": "https://www.phoronix.com/news/Dozens-Critical-Linux-Patches",
       "source": "Phoronix",
-      "published_at": "2026-12-07T08:20:00-05:00",
+      "published_at": "2026-12-07T17:00:10-05:00",
       "category": "linux",
       "tags": [
         "linux",
@@ -307,24 +282,24 @@
       "article_type": "news"
     },
     {
-      "title": "Ubuntu for robotics demo part 1: installing and running a robot with ROS & snaps",
-      "summary": "In this first part, we install the necessary drivers and software to run the two arms. Using the power of our ROS snaps, we demonstrate how to set up a full working system using Ubuntu and ROS.",
-      "url": "https://ubuntu.com//blog/ubuntu-for-robotics-demo-part-1-installing-and-running-a-robot-with-ros-snaps",
-      "source": "Ubuntu Blog",
-      "published_at": "2026-12-07T09:00:00+00:00",
+      "title": "BIG TCP Packets Coming To IP Tunnels In Linux 7.5 For Higher Throughput",
+      "summary": "Building upon Linux's BIG TCP support that allows for larger TSO.GRO packet sizes and can yield some significant performance improvements, BIG TCP packets are next coming to IP tunnel functionality in Linux.",
+      "url": "https://www.phoronix.com/news/IP-Tunnels-BIG-TCP-Packets",
+      "source": "Phoronix",
+      "published_at": "2026-12-07T13:52:00-05:00",
       "category": "linux",
       "tags": [
-        "ubuntu",
-        "linux"
+        "linux",
+        "open-source"
       ],
       "article_type": "news"
     },
     {
-      "title": "DeaDBeef 1.10.4 adds easy layout undo, cover art editing",
-      "summary": "DeaDBeeF 1.10.4 bolsters handling, re-enabling its MusicBrainz cover art fetcher and adding an option to hide the inline album art in the media library view, show beside folders or tracks or both.",
-      "url": "https://www.omgubuntu.co.uk/2026/12/deadbeef-1104-update-album-artwork",
+      "title": "Purism’s next Linux phone gets a major CPU upgrade",
+      "summary": "Purism has announced a major hardware change for its upcoming Librem 5 v2 Linux smartphone. The crowdfunding campaign for the Librem 5 v2 launched in November with a spec sheet built around a SpacemiT K1 RISC-V processor.",
+      "url": "https://www.omgubuntu.co.uk/2026/12/purism-librem-5-v2-spacemit-k3-upgrade",
       "source": "OMG! Ubuntu",
-      "published_at": "2026-12-06T22:57:23+00:00",
+      "published_at": "2026-12-06T16:59:23+00:00",
       "category": "linux",
       "tags": [
         "ubuntu",
