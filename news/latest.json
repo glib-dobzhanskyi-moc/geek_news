@@ -1,15 +1,15 @@
 {
   "schema_version": 2,
-  "date": "2026-12-08",
-  "generated_at": "2026-12-08T16:55:28Z",
-  "count": 24,
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T10:53:45Z",
+  "count": 25,
   "articles": [
     {
-      "title": "DXVK 3.2.1 brings improvements for Dawn of War 4, DayZ, Warhammer 40k: Darktide and more",
-      "summary": "DXVK is the Vulkan-based translation layer for Direct3D 8/9/10/11 which Valve's Proton uses, and the 3.2.1 release is out now. Bringing with it more quick essential improvements for getting more Windows games running nicely on SteamOS / Linux.",
-      "url": "https://www.gamingonlinux.com/2026/12/dxvk-3-2-1-brings-improvements-for-dawn-of-war-4-dayz-warhammer-40k-darktide-and-more",
+      "title": "Minecraft: Java Edition 26.4 \"Deep Freeze\" is out with Vulkan as the default, lots of new content",
+      "summary": "Minecraft: Java Edition 26.4 known as \"Deep Freeze\" has been released, bringing with it their overhauled modern rendering with Vulkan by default. While OpenGL is there as a fallback, that won't be there forever as they continue to modernise Minecraft.",
+      "url": "https://www.gamingonlinux.com/2026/12/minecraft-java-edition-26-4-deep-freeze-is-out-with-vulkan-as-the-default-lots-of-new-content",
       "source": "GamingOnLinux",
-      "published_at": "2026-12-08T14:07:24+00:00",
+      "published_at": "2026-12-09T10:35:46+00:00",
       "category": "linux",
       "tags": [
         "linux-gaming",
@@ -18,11 +18,11 @@
       "article_type": "news"
     },
     {
-      "title": "Add semantic search to Jellyfin with the .NET AI stack",
-      "summary": "In this post, you’ll see how to add semantic search to Jellyfin with the .NET AI building blocks, so you can describe what you’re in the mood for and find it, even when none of those words are in the title.",
-      "url": "https://devblogs.microsoft.com/dotnet/jellyfin-semantic-search-dotnet-ai-stack",
+      "title": ".NET and .NET Framework December 2026 servicing updates",
+      "summary": "The December 8, 2026 servicing updates for .NET 10 and .NET 11 include security and non-security fixes. This post brings together the security advisories, release notes, and download links for this month’s updates, along with resources for .NET Framework servicing.",
+      "url": "https://devblogs.microsoft.com/dotnet/dotnet-and-dotnet-framework-december-2026-servicing-updates",
       "source": "dotnet Blog",
-      "published_at": "2026-12-07T18:05:00+00:00",
+      "published_at": "2026-12-08T22:35:06+00:00",
       "category": "programming",
       "tags": [
         "dotnet",
@@ -31,11 +31,11 @@
       "article_type": "technical_article"
     },
     {
-      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-      "summary": "Inco’s not alone in exploiting this niche: Canada’s AutoInference came out of stealth just last week with similar ambitions; Asari AI also uses agents to optimize inference for customers; and Fireworks AI and AWS offer automated optimization tools, too.",
-      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-08T11:00:00+00:00",
+      "title": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory",
+      "summary": "As Anthropic restricts the use of Claude for cryptanalysis, Levent Alpöge claims that he and an \"anonymous-for-now colleague\" used Claude to solve several major problems in number theory .",
+      "url": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory",
+      "source": "The Decoder",
+      "published_at": "2026-12-08T21:03:07+00:00",
       "category": "ai",
       "tags": [
         "ai",
@@ -44,64 +44,11 @@
       "article_type": "news"
     },
     {
-      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
-      "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM .",
-      "url": "https://simonwillison.net/2026/Dec/7/llm",
-      "source": "Simon Willison",
-      "published_at": "2026-12-07T23:57:32+00:00",
-      "category": "agent_tools",
-      "tags": [
-        "ai",
-        "developer-tools",
-        "models"
-      ],
-      "article_type": "technical_article"
-    },
-    {
-      "title": "iOS 27.3 gives Apple’s Calendar app convenient new advantage",
-      "summary": "Popular apps like Apple Calendar, Notes, Messages, Music, Photos, and more can now be controlled by Siri in a variety of new, powerful ways in iOS 27.3.",
-      "url": "https://9to5mac.com/2026/12/08/ios-27-3-gives-apples-calendar-app-convenient-new-advantage",
-      "source": "9to5Mac",
-      "published_at": "2026-12-08T16:42:50+00:00",
-      "category": "ios",
-      "tags": [
-        "apple",
-        "devices"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Fictional Moon: Heinlein’s Accidental Moon Base",
-      "summary": "While it is pretty clear we are going to get a moon base at some point, we still don’t have one in 2026. That hasn’t stopped people from imagining what it would be like to live and work on the moon.",
-      "url": "https://hackaday.com/2026/12/08/fictional-moon-heinleins-accidental-moon-base",
-      "source": "Hackaday",
-      "published_at": "2026-12-08T15:00:46+00:00",
-      "category": "hardware",
-      "tags": [
-        "hardware",
-        "maker"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Skarven is an upcoming narrative FPS that looks like it has the juice",
-      "summary": "Skarven is a recent standout that needs to be on your radar if you like the sound of a retro-fuelled boomer shooter with a narrative.",
-      "url": "https://www.gamingonlinux.com/2026/12/skarven-is-an-upcoming-narrative-fps-that-looks-like-it-has-the-juice",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-08T13:28:54+00:00",
-      "category": "linux",
-      "tags": [
-        "linux-gaming",
-        "games"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Claude Code v2.1.339",
-      "summary": "Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+      "title": "Claude Code v2.1.340",
+      "summary": "Added Google sign-in in /login for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
       "source": "Claude Code",
-      "published_at": "2026-12-07T21:23:46+00:00",
+      "published_at": "2026-12-08T22:05:51+00:00",
       "category": "agent_tools",
       "tags": [
         "claude-code",
@@ -110,11 +57,11 @@
       "article_type": "release"
     },
     {
-      "title": "Apple expands Self Service Repair to Mac peripherals, touchscreen MacBook Pro, more",
-      "summary": "Apple updated its Self Service Repair Store today with parts and tools for multiple products, including peripherals such as the Magic Keyboard and Magic Trackpad, as well as the A20 iPad mini, the MacBook Pro with PROLED XDR Display, and the M6 14-inch MacBook Pro.",
-      "url": "https://9to5mac.com/2026/12/08/apple-expands-self-service-repair-to-mac-peripherals-touchscreen-macbook-pro-more",
-      "source": "9to5Mac",
-      "published_at": "2026-12-08T15:44:25+00:00",
+      "title": "Apple Is Still Protecting Jony Ive's All-Glass iPhone Vision",
+      "summary": "Apple has been granted another patent relating to the construction of devices with seamless glass enclosures, suggesting the company is still interested in the idea of developing an all-glass iPhone when existing manufacturing challenges can be overcome.",
+      "url": "https://www.macrumors.com/2026/12/09/apple-jony-ive-all-glass-iphone",
+      "source": "MacRumors",
+      "published_at": "2026-12-09T09:48:09+00:00",
       "category": "hardware",
       "tags": [
         "apple",
@@ -123,51 +70,11 @@
       "article_type": "news"
     },
     {
-      "title": "Pixel Watch 2 heart rate sensing is breaking for some, right as software support ends",
-      "summary": "It’s not often the solution to something like this is a straightforward upgrade, but that may be the only option for devices affected. Heart rate sensing is one of the main points of the Pixel Watch, or any smartwatch, for that matter.",
-      "url": "https://9to5google.com/2026/12/08/pixel-watch-2-heart-rate-detection-bug",
-      "source": "9to5Google",
-      "published_at": "2026-12-08T15:41:13+00:00",
-      "category": "android",
-      "tags": [
-        "android",
-        "google"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Couchmaster CYPAD review - a cushion turned out to be one of my favourite things of 2026",
-      "summary": "Another \"gamer\" cushion huh? I bet it's just like all the rest you might be thinking but actually, the Couchmaster CYPAD is one of my all-time favourite things.",
-      "url": "https://www.gamingonlinux.com/2026/12/couchmaster-cypad-review-a-cushion-turned-out-to-be-one-of-my-favourite-things-of-2026",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-08T12:00:23+00:00",
-      "category": "linux",
-      "tags": [
-        "linux-gaming",
-        "games"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "datasette-llm 0.3a0",
-      "summary": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm .",
-      "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2",
-      "source": "Simon Willison",
-      "published_at": "2026-12-07T07:03:41+00:00",
-      "category": "agent_tools",
-      "tags": [
-        "ai",
-        "developer-tools",
-        "models"
-      ],
-      "article_type": "technical_article"
-    },
-    {
-      "title": "iOS 27.3 makes Siri better in three ways, here’s what’s new",
-      "summary": "Siri AI launched this fall in iOS 27, but Apple has been working to rapidly improve the assistant and expand it to more users. Here are three ways Siri will get better in iOS 27.3.",
-      "url": "https://9to5mac.com/2026/12/08/ios-27-3-makes-siri-better-in-three-ways-heres-whats-new",
+      "title": "iOS 27 makes a great change to Apple Pay on iPhone",
+      "summary": "Apple has redesigned the Apple Pay checkout flow in iOS 27 for apps and websites. The changes make it easier to switch between different payment cards and see key details about the order you’re placing.",
+      "url": "https://9to5mac.com/2026/12/08/ios-27-makes-it-easier-to-switch-between-apple-pay-cards",
       "source": "9to5Mac",
-      "published_at": "2026-12-08T14:53:18+00:00",
+      "published_at": "2026-12-09T01:21:21+00:00",
       "category": "ios",
       "tags": [
         "apple",
@@ -176,11 +83,11 @@
       "article_type": "news"
     },
     {
-      "title": "Samsung’s smartphone plans for 2027 include wide Galaxy Z Fold 9 focus, ‘aggressive’ targets",
-      "summary": "New reports out of Korea lay out Samsung’s plans for 2027 around Galaxy smartphones, with “aggressive” targets and a focus on the wide Galaxy Z Fold 9.",
-      "url": "https://9to5google.com/2026/12/08/samsung-galaxy-2027-plans-report",
+      "title": "Galaxy S26 Ultra gets leather cases from Nomad, and there’s more to come",
+      "summary": "Nomad, maker of our favorite leather Pixel Watch band, just launched its first Android cases in years with new Galaxy S26 Ultra options, and says that this is “only the beginning.”",
+      "url": "https://9to5google.com/2026/12/08/galaxy-s26-ultra-gets-leather-cases-from-nomad-and-theres-more-to-come",
       "source": "9to5Google",
-      "published_at": "2026-12-08T15:20:00+00:00",
+      "published_at": "2026-12-08T20:15:00+00:00",
       "category": "android",
       "tags": [
         "android",
@@ -189,11 +96,11 @@
       "article_type": "news"
     },
     {
-      "title": "ARC Raiders PvE mode is out now with update 2.9",
-      "summary": "ARC Raiders just had another big update with version 2.9 now live - adding in the much requested PvE mode to the game. While the primary focus of the game is still PvPvE, at least now there's something for more casual players to get involved with.",
-      "url": "https://www.gamingonlinux.com/2026/12/arc-raiders-pve-mode-is-out-now-with-update-2-9",
+      "title": "Get into the action with the Indie Metroidvania Mayhem Bundle, featuring Auridia and Islets",
+      "summary": "The Humble Indie Metroidvania Mayhem Bundle is live with a rather nice selection of games that you can once again grab for cheaps. As usual from GamingOnLinux you get all the details you need below to help you decide.",
+      "url": "https://www.gamingonlinux.com/2026/12/get-into-the-action-with-the-indie-metroidvania-mayhem-bundle-featuring-auridia-and-islets",
       "source": "GamingOnLinux",
-      "published_at": "2026-12-08T11:19:39+00:00",
+      "published_at": "2026-12-09T09:01:55+00:00",
       "category": "linux",
       "tags": [
         "linux-gaming",
@@ -202,11 +109,130 @@
       "article_type": "news"
     },
     {
-      "title": "Google officially sunsets Pixel 6 and Pixel 6 Pro following final updates",
-      "summary": "The first of Google’s Tensor-powered Pixel phones, Pixel 6 and Pixel 6 Pro were also the first to get an extended 5-year update promise, though that only included security updates at first.",
-      "url": "https://9to5google.com/2026/12/07/google-pixel-6-updates-end",
+      "title": "9to5Mac Daily: December 8, 2026 – iOS 27.3 RC, HomeView update",
+      "summary": "Listen to a recap of the top stories of the day from 9to5Mac . 9to5Mac Daily is available on iTunes and Apple’s Podcasts app , Stitcher , TuneIn , Google Play , or through our dedicated RSS feed for Overcast and other podcast players.",
+      "url": "https://9to5mac.com/2026/12/08/daily-december-8-2026",
+      "source": "9to5Mac",
+      "published_at": "2026-12-09T01:06:39+00:00",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "The highly rated multiplayer game Super Battle Golf added Linux support",
+      "summary": "Super Battle Golf is a 1-8 player chaotic online multiplayer golf game where everyone plays at the same time. Recently, they added direct Native Linux support.",
+      "url": "https://www.gamingonlinux.com/2026/12/the-highly-rated-multiplayer-game-super-battle-golf-added-linux-support",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-09T08:51:46+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "LLMs are driving Lisp OS experimentation",
+      "summary": "At least six of these are in active development, and we do wonder how much potential there may be for cross-fertilization, between them and also with other more established Lisps and Lisp tools.",
+      "url": "https://www.theregister.com/software/2026/12/08/llms-are-driving-lisp-os-experimentation/5315291",
+      "source": "The Register",
+      "published_at": "2026-12-08T18:30:00+01:00",
+      "category": "functional_programming",
+      "tags": [
+        "software",
+        "technology"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Google takes aim at Photoshop with its new Nano Banana 3 image model",
+      "summary": "According to Google, every image Nano Banana 3 generates or edits carries an invisible SynthID watermark and C2PA Content Credentials so its origin and edit history can be traced.",
+      "url": "https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model",
+      "source": "The Decoder",
+      "published_at": "2026-12-08T19:18:26+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "A Proper ESP32 OS From Scratch",
+      "summary": "It’s an interesting project – even if I’ve just been happy with just RTOS on the esp32 and don’t need more of an os than that..",
+      "url": "https://hackaday.com/2026/12/08/a-proper-esp32-os-from-scratch",
+      "source": "Hackaday",
+      "published_at": "2026-12-09T06:00:21+00:00",
+      "category": "hardware",
+      "tags": [
+        "hardware",
+        "maker"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Firefox expands its free built-in VPN to iOS, no account required",
+      "summary": "Mozilla today announced that it has started rolling out its free built-in VPN to Firefox users on iOS, offering 5GB of free VPN browsing per month without requiring an account.",
+      "url": "https://9to5mac.com/2026/12/08/firefox-expands-its-free-built-in-vpn-to-ios-no-account-required",
+      "source": "9to5Mac",
+      "published_at": "2026-12-08T21:45:48+00:00",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Gemini Notebook for Android gets Neural Expressive redesign & ‘Comics’ generation",
+      "summary": "The Gemini Notebook homepage now makes use of Neural Expressive, just like the Gemini app. They now share icons for search, camera, microphone, share, and more, as well as rounded overflow menus.",
+      "url": "https://9to5google.com/2026/12/08/gemini-notebook-redesign",
       "source": "9to5Google",
-      "published_at": "2026-12-08T04:00:00+00:00",
+      "published_at": "2026-12-08T18:55:49+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Texel Raptor delay the release of Croakwood following Steam Next Fest cancellation",
+      "summary": "Texel Raptor are the development team behind the fantastic theme park building game Parkitect, with Croakwood originally slated to launch into Early Access this winter, Croakwood will instead release a demo in late February 2027, with its Early Access launch planned for after June's Steam Next Fest.",
+      "url": "https://www.gamingonlinux.com/2026/12/texel-raptor-delay-the-release-of-croakwood-following-steam-next-fest-cancellation",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-09T08:35:49+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games",
+        "steam"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "summary": "Nano Banana 3 was built to give people more precision and control, so you can edit and refine your images until they look just right.",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
+      "source": "Google AI Blog",
+      "published_at": "2026-12-08T17:00:00+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Android Auto widgets won’t work for many drivers, requires Android 17 or higher",
+      "summary": "The upcoming Android Auto redesign is clearly right around the corner, but it comes with a huge asterisk. New findings suggest that Android Auto’s new widgets may require Android 17 or higher, ruling out support for many drivers.",
+      "url": "https://9to5google.com/2026/12/08/android-auto-widgets-wont-work-for-many-drivers-requires-android-17-or-higher",
+      "source": "9to5Google",
+      "published_at": "2026-12-08T18:05:00+00:00",
       "category": "android",
       "tags": [
         "android",
@@ -215,11 +241,24 @@
       "article_type": "news"
     },
     {
-      "title": "State Tokens for Learning Agents: Steering Values After Training",
-      "summary": "State tokens are special tokens whose semantics are propositions about the model's relation to the task - epistemic (ABSTAIN: unanswerable-for-me), evaluative (CARE: another party's welfare is at stake), or parametric (a value dial k) - fixed by constructed supervision: the truth condition is experimenter-controlled, not estimated from text.",
-      "url": "https://arxiv.org/abs/2612.08012",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "summary": "Computer coordinates models, including GPT‑6 Astra ⁠ and GPT‑6 Sol ⁠ , to help users complete tasks from writing software to creating documents. Perplexity’s team uses Codex and GPT‑6 models to build its software, while Daybreak helps find security issues across systems.",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "source": "OpenAI News",
+      "published_at": "2026-12-08T08:00:00+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+      "summary": "arXiv:2612.11759v1 Announce Type: new Abstract: Deploying Large Language Models in automated medical screening and recommendation systems requires balanc- ing clinical precision with empathetic, patient-centred communi- cation.",
+      "url": "https://arxiv.org/abs/2612.11759",
       "source": "arXiv cs.AI",
-      "published_at": "2026-12-08T00:00:00-05:00",
+      "published_at": "2026-12-09T00:00:00-05:00",
       "category": "ai",
       "tags": [
         "ai",
@@ -228,11 +267,11 @@
       "article_type": "research"
     },
     {
-      "title": "Answer Set Programs with Intensional Functions and Aggregates",
-      "summary": "arXiv:2612.08207v1 Announce Type: new Abstract: We introduce a new framework for Answer Set Programming (ASP) with intensional functions and aggregates that generalizes several existing approaches.",
-      "url": "https://arxiv.org/abs/2612.08207",
+      "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
+      "summary": "We report an exploratory study of a locally hosted LLM agent (qwen3-6-35b-lm-studio) asked to rewrite a nine-state FSM to close post-route setup timing in a LibreLane/OpenROAD flow on sky130A.",
+      "url": "https://arxiv.org/abs/2612.11765",
       "source": "arXiv cs.AI",
-      "published_at": "2026-12-08T00:00:00-05:00",
+      "published_at": "2026-12-09T00:00:00-05:00",
       "category": "ai",
       "tags": [
         "ai",
@@ -241,37 +280,11 @@
       "article_type": "research"
     },
     {
-      "title": "The Riemann Proof Atlas: organising a distributed human audit of a Lean 4 development that targets Mathlib's Riemann hypothesis",
-      "summary": "arXiv:2612.08225v1 Announce Type: new Abstract: In November 2026 Levent Alp\\\"oge announced a proof of the Riemann hypothesis found with Claude, with a Lean formalisation of about 17.4 million lines.",
-      "url": "https://arxiv.org/abs/2612.08225",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-08T00:00:00-05:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "research"
-      ],
-      "article_type": "research"
-    },
-    {
-      "title": "Agent-as-a-Tool for Service Providers: Capability Transfer and Token Savings at Scale",
-      "summary": "As large language model (LLM) powered agents increasingly rely on external tools, should the tools for a dedicated service be exposed directly to the client agent's LLM (Direct Tool Exposure, DTE), or should they be wrapped behind a capable inner agent to which the client delegates tasks (Agent-as-a-Tool, AaT)?",
-      "url": "https://arxiv.org/abs/2612.08227",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-08T00:00:00-05:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "research"
-      ],
-      "article_type": "research"
-    },
-    {
-      "title": "Ubuntu 26.10 vs. Windows 11 On HP ZBook Ultra G1a Shows Dominant Strix Halo Performance For Linux",
-      "summary": "Following the Windows 11 testing, Ubuntu 26.10 was tested out-of-the-box on this HP ZBook Ultra G1a with its default Linux 7.3 kernel, Mesa 26.2, and other default components of that current Ubuntu release.",
-      "url": "https://www.phoronix.com/review/windows-linux-zbook-g1a-2026",
+      "title": "Linus Torvalds Introduces New Linux Helpers To Avoid Control Speculation Issues",
+      "summary": "After fixing a longstanding ath10k WiFi driver issue, Linus Torvalds this week turned to working on some new Linux core helpers for avoiding control speculation issues with Spectre V1 like scenarios.",
+      "url": "https://www.phoronix.com/news/Linux-ternary-nospec",
       "source": "Phoronix",
-      "published_at": "2026-12-08T11:27:00-05:00",
+      "published_at": "2026-12-08T18:25:20-05:00",
       "category": "linux",
       "tags": [
         "linux",
@@ -280,11 +293,11 @@
       "article_type": "news"
     },
     {
-      "title": "Firefox 162 is out, fulfils a 13-year-old feature request",
-      "summary": "Firefox 162 is free, open-source software. Download it from the Mozilla FTP server today, or wait to get from the Firefox website as of 8 December 2026.",
-      "url": "https://www.omgubuntu.co.uk/2026/12/firefox-162-released",
+      "title": "OpenShot 4.3 released with GPU accelerated video effects",
+      "summary": "A new version of open source video editor OpenShot is out with GPU-accelerated video effects via Vulkan, which should make working with them much faster.",
+      "url": "https://www.omgubuntu.co.uk/2026/12/openshot-4-3-vulkan-gpu-acceleration",
       "source": "OMG! Ubuntu",
-      "published_at": "2026-12-08T16:03:44+00:00",
+      "published_at": "2026-12-08T21:36:38+00:00",
       "category": "linux",
       "tags": [
         "ubuntu",
@@ -293,24 +306,24 @@
       "article_type": "news"
     },
     {
-      "title": "Anbox Cloud now supports multiple displays",
-      "summary": "Developers can choose to configure multiple displays when they provision a virtualized Android instance using either the Anbox Cloud dashboard or the command-line interface (CLI).",
-      "url": "https://ubuntu.com//blog/anbox-cloud-now-supports-multiple-displays",
-      "source": "Ubuntu Blog",
-      "published_at": "2026-12-08T12:36:01+00:00",
+      "title": "TrueNAS 27 Released For Linux 6.18 LTS + OpenZFS 2.4 Powered Network Storage Solution",
+      "summary": "For those making use of TrueNAS as the Linux-based Network Attached Storage (NAS) operating system solution, TrueNAS 27 stable is out today for shipping the latest improvements.",
+      "url": "https://www.phoronix.com/news/TrueNAS-27-Released",
+      "source": "Phoronix",
+      "published_at": "2026-12-08T13:43:55-05:00",
       "category": "linux",
       "tags": [
-        "ubuntu",
-        "linux"
+        "linux",
+        "open-source"
       ],
       "article_type": "news"
     },
     {
-      "title": "Raspberry Pi 5 now supports Suspend to RAM",
-      "summary": "Raspberry Pi has announced Suspend to RAM in preview for the Raspberry Pi 5, Compute Module 5 and the 500 and 500+ keyboard devices. This midway point between on and off lets you pick up where you left off much faster.",
-      "url": "https://www.omgubuntu.co.uk/2026/12/raspberry-pi-suspend-to-ram-preview",
+      "title": "Purism’s next Linux phone gets a major CPU upgrade",
+      "summary": "Purism has announced a major hardware change for its upcoming Librem 5 v2 Linux smartphone. The crowdfunding campaign for the Librem 5 v2 launched in November with a spec sheet built around a SpacemiT K1 RISC-V processor.",
+      "url": "https://www.omgubuntu.co.uk/2026/12/purism-librem-5-v2-spacemit-k3-upgrade",
       "source": "OMG! Ubuntu",
-      "published_at": "2026-12-07T23:26:00+00:00",
+      "published_at": "2026-12-06T16:59:23+00:00",
       "category": "linux",
       "tags": [
         "ubuntu",
