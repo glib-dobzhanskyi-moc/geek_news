@@ -1,0 +1,203 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-12",
+  "generated_at": "2026-12-11T22:08:46Z",
+  "count": 15,
+  "articles": [
+    {
+      "title": "Surface-Mounting a Nuclear Magnetic Resonance Sensing Qubit Sensor",
+      "summary": "Interestingly, another team developed a similar pentacene-hBN quantum sensor, with the paper by [Xuankai Zhou] et al. published in the same journal. Although quantum sensors aren’t commonplace yet, largely due their need for cryogenics and other not human-compatible conditions, they could herald a whole new era of smaller and significantly more precise measurement methods.",
+      "url": "https://hackaday.com/2026/12/11/surface-mounting-a-nuclear-magnetic-resonance-sensing-qubit-sensor",
+      "source": "Hackaday",
+      "published_at": "2026-12-11T16:30:48+00:00",
+      "category": "hardware",
+      "tags": [
+        "hardware",
+        "maker"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Google rolling out Android 17 QPR3 Beta 5.1 for Pixel [U]",
+      "summary": "As always, report issues via the Android Beta Feedback app on Pixel devices. You can access it from the application drawer or Quick Settings to file bugs in Google’s issue tracker.",
+      "url": "https://9to5google.com/2026/12/11/android-17-qpr3-beta-5-1-pixel",
+      "source": "9to5Google",
+      "published_at": "2026-12-11T17:31:00+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Tiny Ants x Big Armies looks absolutely brilliant with the swarm mechanics",
+      "summary": "What is it? A bit of a blend between a blend of cozy colony sim and light strategy. The biggest hook for me was absolutely the trailer when it showed off the hordes of ants you can send around.",
+      "url": "https://www.gamingonlinux.com/2026/12/tiny-ants-x-big-armies-looks-absolutely-brilliant-with-the-swarm-mechanics",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-11T11:14:45+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "New Project Brings Nifty Features to SteamVR Lighthouse Trackers",
+      "summary": "The VR world may have largely moved to camera-based tracking, but the original SteamVR “Lighthouse” base stations are still in widespread use. [YusufOzmen01]’s openhouse driver and firmware brings new features that might be worth a look, especially for power users.",
+      "url": "https://hackaday.com/2026/12/11/new-project-brings-nifty-features-to-steamvr-lighthouse-trackers",
+      "source": "Hackaday",
+      "published_at": "2026-12-11T12:00:48+00:00",
+      "category": "hardware",
+      "tags": [
+        "hardware",
+        "maker"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Google starts rolling out major Android Auto redesign [Gallery]",
+      "summary": "Google announced a major Android Auto redesign back in May and, in recent weeks, it’s become clear that the rollout is imminent . New changes here include edge-to-edge Maps, support for new widgets, a floating taskbar, an embrace of Material 3 Expressive design, and numerous UI updates.",
+      "url": "https://9to5google.com/2026/12/11/google-starts-rolling-out-major-android-auto-redesign-gallery",
+      "source": "9to5Google",
+      "published_at": "2026-12-11T14:03:39+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Three more Final Fantasy games arrive on GOG in the Preservation Program",
+      "summary": "Square Enix just added more Final Fantasy games on GOG and they've teamed up to put them into the GOG Preservation Program. Read the full article on GamingOnLinux .",
+      "url": "https://www.gamingonlinux.com/2026/12/three-more-final-fantasy-games-arrive-on-gog-in-the-preservation-program",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-11T10:51:05+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "YouTube rolls out new app icons on Android and iPhone, including classic favorites",
+      "summary": "YouTube is now rolling out the ability to change your app icon on Android and iPhone, reviving some old favorites – but only if you pay up.",
+      "url": "https://9to5google.com/2026/12/10/youtube-premium-app-icons-rolling-out",
+      "source": "9to5Google",
+      "published_at": "2026-12-10T22:25:00+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "CloverPit VR announced bringing the viral slot machine nightmare to your eyes and hands",
+      "summary": "Oh no, this will be terrible for my free time. Viral slot machine nightmare CloverPit is getting a new CloverPit VR edition. Read the full article on GamingOnLinux .",
+      "url": "https://www.gamingonlinux.com/2026/12/cloverpit-vr-announced-bringing-the-viral-slot-machine-nightmare-to-your-eyes-and-hands",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-11T10:38:49+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
+      "summary": "Anthropic is dropping the waitlist for Claude Duet, its proactive AI work agent, and launching it in more than 150 countries. The app runs on Claude Opus 5.5, includes its own cloud browser, and connects to more than 15,000 integrations.",
+      "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist",
+      "source": "The Decoder",
+      "published_at": "2026-12-10T20:20:21+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Occult roguelike roulette deckbuilder Teufelskreis gets a fresh trailer",
+      "summary": "Shown off recently in the Deutsche Indie Showcase, we get a fresh look at the occult roguelike roulette deckbuilder Teufelskreis. One to watch for sure, looks interesting!",
+      "url": "https://www.gamingonlinux.com/2026/12/occult-roguelike-roulette-deckbuilder-teufelskreis-gets-a-fresh-trailer",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-11T10:12:10+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique",
+      "summary": "Black Forest Labs has built its first language model the same way it builds images—from noise. Flung 8B generates up to 6.5 tokens per pass and loses less quality at high speeds than comparable diffusion models.",
+      "url": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique",
+      "source": "The Decoder",
+      "published_at": "2026-12-10T19:35:48+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation",
+      "summary": "Second, an infringing copy has to be a copy in the first place. Getty itself had accepted a November 2025 finding that the model contains no copies of entire photos or substantial parts of them.",
+      "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy",
+      "source": "The Decoder",
+      "published_at": "2026-12-10T19:01:31+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "summary": "As for creating skills by chatting directly with Gemini in Chrome, Google says you just have to describe what you want them to do. Gemini will then ask clarifying questions along the way to make sure everything works as you intended, Google says.",
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-10T18:49:39+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Reconstructing molecular structures with AI",
+      "summary": "We are introducing CryoAnalysisBench, focused on understanding how GPT‑6.2 Astra can contribute to the study of molecular structures, work that underpins drug discovery work across the industry.",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "source": "OpenAI News",
+      "published_at": "2026-12-10T08:00:00+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "summary": "Google Research is partnering with South Africa’s Presidency and Stellenbosch University’s Policy Innovation Lab to co-design Policy Compass , an early-stage AI research assistant for policymakers.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
+      "source": "Google AI Blog",
+      "published_at": "2026-12-09T17:00:00+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    }
+  ]
+}

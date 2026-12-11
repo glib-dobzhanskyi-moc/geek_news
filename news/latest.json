@@ -1,80 +1,15 @@
 {
   "schema_version": 2,
-  "date": "2026-12-11",
-  "generated_at": "2026-12-11T21:25:54Z",
-  "count": 29,
+  "date": "2026-12-12",
+  "generated_at": "2026-12-11T22:08:46Z",
+  "count": 15,
   "articles": [
     {
-      "title": "Hollow Knight: Silksong - Sea of Sorrow is out now",
-      "summary": "\"Hollow Knight: Silksong - Sea of Sorrow, is available now for all players! In this free content update, journey to Pharloom's long-forgotten sea and plunge into a whole new adventure!",
-      "url": "https://www.gamingonlinux.com/2026/12/hollow-knight-silksong-sea-of-sorrow-is-out-now",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-11T15:20:36+00:00",
-      "category": "linux",
-      "tags": [
-        "linux-gaming",
-        "games"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
-      "summary": "For demanding projects, OpenAI is introducing a persistent mode in Codex and the Responses API. It gives GPT-6.3 Astra more time on a single request than \"Max,\" the highest regular effort setting.",
-      "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode",
-      "source": "The Decoder",
-      "published_at": "2026-12-11T20:45:53+00:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "models"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Claude Code v2.1.346",
-      "summary": "Added a warning to claude plugin uninstall and /plugin when a plugin's saved options or secrets may not have been deleted, with what to do next.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
-      "source": "Claude Code",
-      "published_at": "2026-12-11T19:54:56+00:00",
-      "category": "agent_tools",
-      "tags": [
-        "claude-code",
-        "ai-coding"
-      ],
-      "article_type": "release"
-    },
-    {
-      "title": "RetroTink Update Adds Preliminary Pocket DAC Support",
-      "summary": "Mike Chi has just released a new firmware update for the RetroTink 4K and 4KCE that improves support for the Analogue Pocket ‘s new DAC output modes .",
-      "url": "https://retrorgb.com/retrotink-update-adds-preliminary-pocket-dac-support.html",
-      "source": "RetroRGB",
-      "published_at": "2026-12-11T18:57:45+00:00",
-      "category": "retro_gaming",
-      "tags": [
-        "retro",
-        "gaming"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Apple explains why the new Custom EQ feature on AirPods is so simple",
-      "summary": "With iOS 27 this year, Apple added a long-awaited feature for AirPods users: Custom EQ. This gives you more control over how your AirPods sound, with the ability to adjust the highs, the mids, and the lows.",
-      "url": "https://9to5mac.com/2026/12/11/apple-explains-why-the-new-custom-eq-feature-on-airpods-is-so-simple",
-      "source": "9to5Mac",
-      "published_at": "2026-12-11T21:01:33+00:00",
-      "category": "hardware",
-      "tags": [
-        "apple",
-        "devices"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "The MCA Card You Always Wanted",
-      "summary": "What do you get on this does-everything card? looking at the list of devices emulated, one is left wondering whether there’s anything it doesn’t do.",
-      "url": "https://hackaday.com/2026/12/11/the-mca-card-you-always-wanted",
+      "title": "Surface-Mounting a Nuclear Magnetic Resonance Sensing Qubit Sensor",
+      "summary": "Interestingly, another team developed a similar pentacene-hBN quantum sensor, with the paper by [Xuankai Zhou] et al. published in the same journal. Although quantum sensors aren’t commonplace yet, largely due their need for cryogenics and other not human-compatible conditions, they could herald a whole new era of smaller and significantly more precise measurement methods.",
+      "url": "https://hackaday.com/2026/12/11/surface-mounting-a-nuclear-magnetic-resonance-sensing-qubit-sensor",
       "source": "Hackaday",
-      "published_at": "2026-12-11T21:00:12+00:00",
+      "published_at": "2026-12-11T16:30:48+00:00",
       "category": "hardware",
       "tags": [
         "hardware",
@@ -83,11 +18,11 @@
       "article_type": "news"
     },
     {
-      "title": "The iPhone Duo may have fixed foldable cases, and I hope Android phones take note",
-      "summary": "A hidden setting on the iPhone Duo shifts the screen 1.4mm to the right, and that gives foldable cases the extra room they need to work right.",
-      "url": "https://9to5google.com/2026/12/11/the-iphone-duo-may-have-fixed-foldable-cases-and-i-hope-android-phones-take-note",
+      "title": "Google rolling out Android 17 QPR3 Beta 5.1 for Pixel [U]",
+      "summary": "As always, report issues via the Android Beta Feedback app on Pixel devices. You can access it from the application drawer or Quick Settings to file bugs in Google’s issue tracker.",
+      "url": "https://9to5google.com/2026/12/11/android-17-qpr3-beta-5-1-pixel",
       "source": "9to5Google",
-      "published_at": "2026-12-11T18:13:00+00:00",
+      "published_at": "2026-12-11T17:31:00+00:00",
       "category": "android",
       "tags": [
         "android",
@@ -96,24 +31,11 @@
       "article_type": "news"
     },
     {
-      "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
-      "summary": "When we started Infire, we had limited experience with GPUs and inference internals. Building it gave us a deeper understanding of the inference stack. That’s part of how we build great services at Cloudflare: by diving deep into the underlying technologies and learning how best to use them.",
-      "url": "https://blog.cloudflare.com/open-sourcing-infire",
-      "source": "Cloudflare Blog",
-      "published_at": "2026-12-11T14:00:00+00:00",
-      "category": "cloud",
-      "tags": [
-        "cloud",
-        "infrastructure"
-      ],
-      "article_type": "technical_article"
-    },
-    {
-      "title": "Epic Games get more generous with the new Unreal Engine 5.9 EULA",
-      "summary": "Epic announced that along with UE 5.9, their new End User License Agreement (EULA) will take effect from yesterday, December 10th. Mainly, it's all about giving developers a whole lot more freedom.",
-      "url": "https://www.gamingonlinux.com/2026/12/epic-games-get-more-generous-with-the-new-unreal-engine-5-9-eula",
+      "title": "Tiny Ants x Big Armies looks absolutely brilliant with the swarm mechanics",
+      "summary": "What is it? A bit of a blend between a blend of cozy colony sim and light strategy. The biggest hook for me was absolutely the trailer when it showed off the hordes of ants you can send around.",
+      "url": "https://www.gamingonlinux.com/2026/12/tiny-ants-x-big-armies-looks-absolutely-brilliant-with-the-swarm-mechanics",
       "source": "GamingOnLinux",
-      "published_at": "2026-12-11T14:19:07+00:00",
+      "published_at": "2026-12-11T11:14:45+00:00",
       "category": "linux",
       "tags": [
         "linux-gaming",
@@ -122,37 +44,24 @@
       "article_type": "news"
     },
     {
-      "title": "Introducing GPT‑6.3 Astra",
-      "summary": "With GPT‑6.3 Astra, we’re introducing persistent mode in Codex and the Responses API. Persistent mode gives Astra more time to work on a single request than it would typically spend, even at max effort.",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "source": "OpenAI News",
-      "published_at": "2026-12-11T19:00:00+00:00",
-      "category": "ai",
+      "title": "New Project Brings Nifty Features to SteamVR Lighthouse Trackers",
+      "summary": "The VR world may have largely moved to camera-based tracking, but the original SteamVR “Lighthouse” base stations are still in widespread use. [YusufOzmen01]’s openhouse driver and firmware brings new features that might be worth a look, especially for power users.",
+      "url": "https://hackaday.com/2026/12/11/new-project-brings-nifty-features-to-steamvr-lighthouse-trackers",
+      "source": "Hackaday",
+      "published_at": "2026-12-11T12:00:48+00:00",
+      "category": "hardware",
       "tags": [
-        "ai",
-        "models"
+        "hardware",
+        "maker"
       ],
       "article_type": "news"
     },
     {
-      "title": "Claude Code v2.1.345",
-      "summary": "Added Shift-click to select text in fullscreen mode without dragging. Click the start, then Shift-click the end. Works in terminals that pass Shift-clicks to Claude Code.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
-      "source": "Claude Code",
-      "published_at": "2026-12-10T22:04:55+00:00",
-      "category": "agent_tools",
-      "tags": [
-        "claude-code",
-        "ai-coding"
-      ],
-      "article_type": "release"
-    },
-    {
-      "title": "YouTube Music Now Playing redesign adds split view for Lyrics on Android",
-      "summary": "The redesign introduced in April only provided a split screen view for the Up Next queue. This is now being extended to Lyrics and Related.",
-      "url": "https://9to5google.com/2026/12/11/youtube-music-now-playing-redesign-split",
+      "title": "Google starts rolling out major Android Auto redesign [Gallery]",
+      "summary": "Google announced a major Android Auto redesign back in May and, in recent weeks, it’s become clear that the rollout is imminent . New changes here include edge-to-edge Maps, support for new widgets, a floating taskbar, an embrace of Material 3 Expressive design, and numerous UI updates.",
+      "url": "https://9to5google.com/2026/12/11/google-starts-rolling-out-major-android-auto-redesign-gallery",
       "source": "9to5Google",
-      "published_at": "2026-12-11T18:05:43+00:00",
+      "published_at": "2026-12-11T14:03:39+00:00",
       "category": "android",
       "tags": [
         "android",
@@ -161,11 +70,11 @@
       "article_type": "news"
     },
     {
-      "title": "Ant-colony management game Antopolis has a demo worth a look",
-      "summary": "Antopolis: The Ant Colony Simulator was emailed over to GamingOnLinux and it's another demo that looks well worth diving into. Read the full article on GamingOnLinux .",
-      "url": "https://www.gamingonlinux.com/2026/12/ant-colony-management-game-antopolis-has-a-demo-worth-a-look",
+      "title": "Three more Final Fantasy games arrive on GOG in the Preservation Program",
+      "summary": "Square Enix just added more Final Fantasy games on GOG and they've teamed up to put them into the GOG Preservation Program. Read the full article on GamingOnLinux .",
+      "url": "https://www.gamingonlinux.com/2026/12/three-more-final-fantasy-games-arrive-on-gog-in-the-preservation-program",
       "source": "GamingOnLinux",
-      "published_at": "2026-12-11T12:33:37+00:00",
+      "published_at": "2026-12-11T10:51:05+00:00",
       "category": "linux",
       "tags": [
         "linux-gaming",
@@ -174,24 +83,11 @@
       "article_type": "news"
     },
     {
-      "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
-      "summary": "Alibaba's Qwen team has unveiled Qwen-SVG, an AI model that generates cartoon scenes—complete with visuals, animation, subtitles, and sound—entirely in code. Instead of relying on internal numerical representations, it uses SVG and a custom audio format called CodeAudio.",
-      "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code",
-      "source": "The Decoder",
-      "published_at": "2026-12-11T17:47:29+00:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "models"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Google says you need these updates to use Android Auto redesign, no widgets yet",
-      "summary": "After users started seeing the update go live this morning, Google has confirmed the Android Auto redesign is rolling out in beta, as well as details around what updates you’ll need and what’s up with widgets.",
-      "url": "https://9to5google.com/2026/12/11/android-auto-redesign-beta-updates-widgets",
+      "title": "YouTube rolls out new app icons on Android and iPhone, including classic favorites",
+      "summary": "YouTube is now rolling out the ability to change your app icon on Android and iPhone, reviving some old favorites – but only if you pay up.",
+      "url": "https://9to5google.com/2026/12/10/youtube-premium-app-icons-rolling-out",
       "source": "9to5Google",
-      "published_at": "2026-12-11T18:00:00+00:00",
+      "published_at": "2026-12-10T22:25:00+00:00",
       "category": "android",
       "tags": [
         "android",
@@ -200,25 +96,24 @@
       "article_type": "news"
     },
     {
-      "title": "Wreckfest 2 gets modding support and big performance upgrade - now Steam Deck Playable",
-      "summary": "While they have work to do yet to get it bumped up to Verified, Wreckfest 2 at least should now be closer to acceptable performance.",
-      "url": "https://www.gamingonlinux.com/2026/12/wreckfest-2-gets-modding-support-and-big-performance-upgrade-now-steam-deck-playable",
+      "title": "CloverPit VR announced bringing the viral slot machine nightmare to your eyes and hands",
+      "summary": "Oh no, this will be terrible for my free time. Viral slot machine nightmare CloverPit is getting a new CloverPit VR edition. Read the full article on GamingOnLinux .",
+      "url": "https://www.gamingonlinux.com/2026/12/cloverpit-vr-announced-bringing-the-viral-slot-machine-nightmare-to-your-eyes-and-hands",
       "source": "GamingOnLinux",
-      "published_at": "2026-12-11T12:02:40+00:00",
+      "published_at": "2026-12-11T10:38:49+00:00",
       "category": "linux",
       "tags": [
         "linux-gaming",
-        "games",
-        "steam"
+        "games"
       ],
       "article_type": "news"
     },
     {
-      "title": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold",
-      "summary": "In an updated risk report , Anthropic says its internal Model 7 has crossed that threshold based on observed progress. As a result, the company has raised its catastrophic risk rating for automated AI research from \"low\" to \"uncertain.\"",
-      "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold",
+      "title": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
+      "summary": "Anthropic is dropping the waitlist for Claude Duet, its proactive AI work agent, and launching it in more than 150 countries. The app runs on Claude Opus 5.5, includes its own cloud browser, and connects to more than 15,000 integrations.",
+      "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist",
       "source": "The Decoder",
-      "published_at": "2026-12-11T12:29:30+00:00",
+      "published_at": "2026-12-10T20:20:21+00:00",
       "category": "ai",
       "tags": [
         "ai",
@@ -227,24 +122,63 @@
       "article_type": "news"
     },
     {
-      "title": "iOS 27.3 gives you a new reason to try Apple Fitness+",
-      "summary": "Apple Fitness+ is about to get a big strength training upgrade. With iOS 27.3, the service is adding Gym Strength, a new feature that creates a lifting plan around your goals, schedule, and available equipment.",
-      "url": "https://9to5mac.com/2026/12/11/apple-fitness-plus-gym-strength-ios-27-3",
-      "source": "9to5Mac",
-      "published_at": "2026-12-11T17:23:30+00:00",
-      "category": "ios",
+      "title": "Occult roguelike roulette deckbuilder Teufelskreis gets a fresh trailer",
+      "summary": "Shown off recently in the Deutsche Indie Showcase, we get a fresh look at the occult roguelike roulette deckbuilder Teufelskreis. One to watch for sure, looks interesting!",
+      "url": "https://www.gamingonlinux.com/2026/12/occult-roguelike-roulette-deckbuilder-teufelskreis-gets-a-fresh-trailer",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-11T10:12:10+00:00",
+      "category": "linux",
       "tags": [
-        "apple",
-        "devices"
+        "linux-gaming",
+        "games"
       ],
       "article_type": "news"
     },
     {
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "summary": "Mozilla used GPT‑6 Cyber to identify new vulnerabilities in Firefox, a browser it had spent decades hardening. In about three weeks of testing on current Firefox code, Mozilla reported finding 146 bugs, 17 of which were high-severity.",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "title": "Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique",
+      "summary": "Black Forest Labs has built its first language model the same way it builds images—from noise. Flung 8B generates up to 6.5 tokens per pass and loses less quality at high speeds than comparable diffusion models.",
+      "url": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique",
+      "source": "The Decoder",
+      "published_at": "2026-12-10T19:35:48+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation",
+      "summary": "Second, an infringing copy has to be a copy in the first place. Getty itself had accepted a November 2025 finding that the model contains no copies of entire photos or substantial parts of them.",
+      "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy",
+      "source": "The Decoder",
+      "published_at": "2026-12-10T19:01:31+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "summary": "As for creating skills by chatting directly with Gemini in Chrome, Google says you just have to describe what you want them to do. Gemini will then ask clarifying questions along the way to make sure everything works as you intended, Google says.",
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-10T18:49:39+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Reconstructing molecular structures with AI",
+      "summary": "We are introducing CryoAnalysisBench, focused on understanding how GPT‑6.2 Astra can contribute to the study of molecular structures, work that underpins drug discovery work across the industry.",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
       "source": "OpenAI News",
-      "published_at": "2026-12-11T00:00:00+00:00",
+      "published_at": "2026-12-10T08:00:00+00:00",
       "category": "ai",
       "tags": [
         "ai",
@@ -253,132 +187,15 @@
       "article_type": "news"
     },
     {
-      "title": "McBazel’s 240p/480i Downscaler",
-      "summary": "The company McBazel just released an affordable downscaler that accepts both HDMI and VGA and can downscale to RGB SCART, YPbPr Component Video, S-Video and Composite video…in either 240p or 480i.",
-      "url": "https://retrorgb.com/mcbazels-240p-480i-downscaler.html",
-      "source": "RetroRGB",
-      "published_at": "2026-12-09T14:22:36+00:00",
-      "category": "retro_gaming",
-      "tags": [
-        "retro",
-        "gaming"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors",
-      "summary": "Google has released two new speech recognition models. Under a new naming scheme, Gemini Transcribe 1 and Gemini Transcribe Live 1 replace Gemini 3.5 Transcribe and Gemini 3.5 Transcribe Live, according to Artificial Analysis .",
-      "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors",
-      "source": "The Decoder",
-      "published_at": "2026-12-10T20:55:33+00:00",
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "summary": "Google Research is partnering with South Africa’s Presidency and Stellenbosch University’s Policy Innovation Lab to co-design Policy Compass , an early-stage AI research assistant for policymakers.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
+      "source": "Google AI Blog",
+      "published_at": "2026-12-09T17:00:00+00:00",
       "category": "ai",
       "tags": [
         "ai",
         "models"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Voultar’s Edge Enhancer Back In Stock",
-      "summary": "Voultar has just re-listed stock of his Super Nintendo 2-Chip “edge enhancer” bypass. You’ll need to choose which motherboard revision you have during checkout, so definitely take the top off your SNES first and read the label on the motherboard before buying.",
-      "url": "https://retrorgb.com/voultars-edge-enhancer-back-in-stock.html",
-      "source": "RetroRGB",
-      "published_at": "2026-12-09T14:12:38+00:00",
-      "category": "retro_gaming",
-      "tags": [
-        "retro",
-        "gaming"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Programmatic tool calling in GitHub Copilot",
-      "summary": "You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, Visual Studio Code, and the Copilot SDK, available in public preview.",
-      "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot",
-      "source": "GitHub Changelog",
-      "published_at": "2026-12-10T19:34:24+00:00",
-      "category": "agent_tools",
-      "tags": [
-        "github",
-        "developer-tools"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
-      "summary": "GitHub Desktop 4.0 is here, with two big changes to how you commit: each account gets its own commit identity, and GitHub Copilot groups your changes into focused commits for you.",
-      "url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga",
-      "source": "GitHub Changelog",
-      "published_at": "2026-12-10T17:56:49+00:00",
-      "category": "agent_tools",
-      "tags": [
-        "github",
-        "developer-tools"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Image generation in GitHub Copilot is generally available",
-      "summary": "You can describe the image you need in chat and get a file you can use in your project now that this feature is generally available.",
-      "url": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga",
-      "source": "GitHub Changelog",
-      "published_at": "2026-12-10T17:42:01+00:00",
-      "category": "agent_tools",
-      "tags": [
-        "github",
-        "developer-tools"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Linus Torvalds Calls For Size Limit On Insane, Silly & Garbage File/Directory Names",
-      "summary": "Stemming from FUSE fixes that were merged today for Linux 7.4 to fix directory listings with very long file names that likely aren't to be seen in practice, Linus Torvalds has called for enacting reasonable limits on folder/file name lengths.",
-      "url": "https://www.phoronix.com/news/Torvalds-File-Length-Limit",
-      "source": "Phoronix",
-      "published_at": "2026-12-11T12:52:08-05:00",
-      "category": "linux",
-      "tags": [
-        "linux",
-        "open-source"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "LibreOffice keeps breaking download and donation records",
-      "summary": "July and August saw close to 4 million downloads, with LibreOffice 26.8 , launched in August, setting a new first-week download record . September then passed 4.5 million, over 5.5 million nabbed an installer in October and November came close to 6 million.",
-      "url": "https://www.omgubuntu.co.uk/2026/12/libreoffice-download-and-donation-records",
-      "source": "OMG! Ubuntu",
-      "published_at": "2026-12-11T17:27:48+00:00",
-      "category": "linux",
-      "tags": [
-        "ubuntu",
-        "desktop"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Linux Kernel I/O Performance Improvements Stand Out For 2026",
-      "summary": "With the end of the calendar year fast approaching, I have been working on some interesting year-end performance benchmarks. When it comes to the Linux kernel performance in 2026, one area that really stands out for performance are the I/O optimizations that made it to the mainline kernel.",
-      "url": "https://www.phoronix.com/review/linux-io-2026",
-      "source": "Phoronix",
-      "published_at": "2026-12-11T10:32:00-05:00",
-      "category": "linux",
-      "tags": [
-        "linux",
-        "open-source"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Ubuntu may swap GNOME Initial Setup for its own tool",
-      "summary": "Ubuntu has begun working on a revamped first-run welcome tool, which could replace the current GNOME Initial Setup wizard in a future release. You see a welcome screen the first time you log in after a fresh install (or the first time you log in to a new user account on an existing system).",
-      "url": "https://www.omgubuntu.co.uk/2026/12/ubuntu-redesigned-welcome-screen",
-      "source": "OMG! Ubuntu",
-      "published_at": "2026-12-10T23:13:49+00:00",
-      "category": "linux",
-      "tags": [
-        "ubuntu",
-        "desktop"
       ],
       "article_type": "news"
     }
