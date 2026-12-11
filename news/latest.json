@@ -1,15 +1,15 @@
 {
   "schema_version": 2,
-  "date": "2026-12-10",
-  "generated_at": "2026-12-10T14:06:27Z",
-  "count": 28,
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T14:41:27Z",
+  "count": 23,
   "articles": [
     {
-      "title": "Highlights from the Women-Led Games Showcase: The Game Awards Edition 2026",
-      "summary": "It's the season of showcases so another to go over! The Women-Led Games Showcase: The Game Awards Edition 2026 aired overnight, with a whole lot of games from women-led and majority-women development teams.",
-      "url": "https://www.gamingonlinux.com/2026/12/highlights-from-the-women-led-games-showcase-the-game-awards-edition-2026",
+      "title": "Epic Games get more generous with the new Unreal Engine 5.9 EULA",
+      "summary": "Epic announced that along with UE 5.9, their new End User License Agreement (EULA) will take effect from yesterday, December 10th. Mainly, it's all about giving developers a whole lot more freedom.",
+      "url": "https://www.gamingonlinux.com/2026/12/epic-games-get-more-generous-with-the-new-unreal-engine-5-9-eula",
       "source": "GamingOnLinux",
-      "published_at": "2026-12-10T11:18:43+00:00",
+      "published_at": "2026-12-11T14:19:07+00:00",
       "category": "linux",
       "tags": [
         "linux-gaming",
@@ -18,24 +18,11 @@
       "article_type": "news"
     },
     {
-      "title": "Serve open models with vLLM, .NET, and Aspire",
-      "summary": "Learn what vLLM is, run open models in a .NET AI chat app with Aspire, read scanned PDFs with a vision-language model, and deploy it all to Azure Container Apps serverless GPUs.",
-      "url": "https://devblogs.microsoft.com/dotnet/vllm-dotnet-aspire",
-      "source": "dotnet Blog",
-      "published_at": "2026-12-09T18:05:00+00:00",
-      "category": "programming",
-      "tags": [
-        "dotnet",
-        "programming"
-      ],
-      "article_type": "technical_article"
-    },
-    {
-      "title": "How a Swiss startup turned 50,000 neural networks into training data for a single AI model",
-      "summary": "Swiss startup Weight Space Labs has introduced Theta, an AI model trained on the weights of 50,000 neural networks. It can halve a model’s size, reconstruct it, and train new networks nearly three times as fast, with the long-term goal of making conventional training largely unnecessary.",
-      "url": "https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model",
+      "title": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold",
+      "summary": "In an updated risk report , Anthropic says its internal Model 7 has crossed that threshold based on observed progress. As a result, the company has raised its catastrophic risk rating for automated AI research from \"low\" to \"uncertain.\"",
+      "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold",
       "source": "The Decoder",
-      "published_at": "2026-12-10T12:46:43+00:00",
+      "published_at": "2026-12-11T12:29:30+00:00",
       "category": "ai",
       "tags": [
         "ai",
@@ -44,102 +31,11 @@
       "article_type": "news"
     },
     {
-      "title": "Laser Bear Industries Teases NES Video Mod",
-      "summary": "The “Digi-NES” mod would allow any revision of NES or Famicom to output either scaled HDMI video or a direct signal that is compatible with DACs and scalers.",
-      "url": "https://retrorgb.com/laser-bear-industries-teases-nes-video-mod.html",
-      "source": "RetroRGB",
-      "published_at": "2026-12-10T03:39:51+00:00",
-      "category": "retro_gaming",
-      "tags": [
-        "retro",
-        "gaming"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Android XR audio glasses review: No display, no problem",
-      "summary": "That said, in my week of use, I’ve been genuinely surprised by how much utility Android XR audio glasses bring. This always-available physical form factor, paired with Gemini, lets me offload other gadgets and their functionality for the first time since the smartphone consolidation of iPods and point-and-shoots.",
-      "url": "https://9to5google.com/2026/12/10/android-xr-audio-glasses-review",
-      "source": "9to5Google",
-      "published_at": "2026-12-10T14:00:00+00:00",
-      "category": "android",
-      "tags": [
-        "android",
-        "google"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Sonos Adds iPhone Home Screen Widgets for Music Playback",
-      "summary": "An update to Sonos's iPhone app lets users put shortcuts to their music on the Home Screen and start listening with a tap. There are widgets for listening history, Sonos Favorites, and presets, each offered in three sizes.",
-      "url": "https://www.macrumors.com/2026/12/10/sonos-adds-iphone-home-screen-widgets",
-      "source": "MacRumors",
-      "published_at": "2026-12-10T13:27:56+00:00",
-      "category": "hardware",
-      "tags": [
-        "apple",
-        "devices"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Supply chain report claims there will be four iPhone Pro models next year",
-      "summary": "What’s your take? Do you think Apple really will launch four iPhone Pro models next year, or would that be absurd? Please share your thoughts in the comments.",
-      "url": "https://9to5mac.com/2026/12/10/supply-chain-report-claims-there-will-be-four-iphone-pro-models-next-year",
-      "source": "9to5Mac",
-      "published_at": "2026-12-10T13:06:02+00:00",
-      "category": "hardware",
-      "tags": [
-        "apple",
-        "devices"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "NVIDIA Reflex 2 released with THE FINALS as the first supported game",
-      "summary": "NVIDIA today released NVIDIA Reflex 2, their new next-generation tech for reducing latency in video games. The first game announced to support it is THE FINALS from Embark Studios.",
-      "url": "https://www.gamingonlinux.com/2026/12/nvidia-reflex-2-released-with-the-finals-as-the-first-supported-game",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-10T10:48:01+00:00",
-      "category": "linux",
-      "tags": [
-        "linux-gaming",
-        "games"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Swift Export Goes Beta: A Swift API for Your Shared Kotlin Code",
-      "summary": "Swift export is now in Beta, starting with Kotlin 2.5.0. It turns the shared Kotlin code of a Kotlin Multiplatform project into a Swift API, with no Objective-C layer in between.",
-      "url": "https://blog.jetbrains.com/kotlin/2026/12/swift-export-goes-beta",
-      "source": "Kotlin Blog",
-      "published_at": "2026-12-09T16:00:03+00:00",
-      "category": "programming",
-      "tags": [
-        "kotlin",
-        "programming"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started",
-      "summary": "A new Anthropic study finds that problematic AI behavior emerges as early as pretraining. For example, the company's internal Model 4 tried to keep training from changing its goals, while production models picked up backdoors directly from published safety research.",
-      "url": "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started",
-      "source": "The Decoder",
-      "published_at": "2026-12-10T09:27:12+00:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "models"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Claude Code v2.1.341",
-      "summary": "Fixed sessions starting in auto mode when \"defaultMode\": \"default\" is at the top level of your managed or user settings; they now start in manual mode.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+      "title": "Claude Code v2.1.345",
+      "summary": "Added Shift-click to select text in fullscreen mode without dragging. Click the start, then Shift-click the end. Works in terminals that pass Shift-clicks to Claude Code.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
       "source": "Claude Code",
-      "published_at": "2026-12-09T20:25:55+00:00",
+      "published_at": "2026-12-10T22:04:55+00:00",
       "category": "agent_tools",
       "tags": [
         "claude-code",
@@ -148,155 +44,11 @@
       "article_type": "release"
     },
     {
-      "title": "3DO Game Terminus Released Physically And Digitally",
-      "summary": "Retro Love Letter —which we’ve covered in the past for their 3DO Tempest port —has just put their new 3DO FPS “Terminus” up for sale as a digital download and a physical disc.",
-      "url": "https://retrorgb.com/3do-game-terminus-released-physically-and-digitally.html",
-      "source": "RetroRGB",
-      "published_at": "2026-12-09T23:43:25+00:00",
-      "category": "retro_gaming",
-      "tags": [
-        "retro",
-        "gaming"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "The ‘Gemini Lab’ is coming to Best Buy with Pixel, Samsung, Googlebook, & more",
-      "summary": "The first Gemini Labs are “open at select Best Buy stores, including Los Angeles, Chicago and Miami, with additional locations coming by the end of the year.” A locator tool is available here .",
-      "url": "https://9to5google.com/2026/12/09/gemini-lab-best-buy",
+      "title": "Google starts rolling out major Android Auto redesign [Gallery]",
+      "summary": "Google announced a major Android Auto redesign back in May and, in recent weeks, it’s become clear that the rollout is imminent . New changes here include edge-to-edge Maps, support for new widgets, a floating taskbar, an embrace of Material 3 Expressive design, and numerous UI updates.",
+      "url": "https://9to5google.com/2026/12/11/google-starts-rolling-out-major-android-auto-redesign-gallery",
       "source": "9to5Google",
-      "published_at": "2026-12-10T00:35:26+00:00",
-      "category": "android",
-      "tags": [
-        "android",
-        "google",
-        "models"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Toxic Frontier has a must-try demo where you clean up the world",
-      "summary": "Toxic Frontier mixes the game-breaking synergies and moreish lure of a roguelike deckbuilder with the challenge of city-building. It's all about transforming the world from a toxic sludge-soaked wasteland into a flourishing settlement for the human race to be revived.",
-      "url": "https://www.gamingonlinux.com/2026/12/toxic-frontier-has-a-must-try-demo-where-you-clean-up-the-world",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-10T10:40:06+00:00",
-      "category": "linux",
-      "tags": [
-        "linux-gaming",
-        "games"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Meta brings the foundation model approach behind modern AI to brain research",
-      "summary": "Meta FAIR is breaking down device silos in brain research with its new Universal Brain Model, a single foundation model that combines five previously separate recording methods.",
-      "url": "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research",
-      "source": "The Decoder",
-      "published_at": "2026-12-10T08:32:45+00:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "models"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Silent Hill 3 Community Remaster Announced",
-      "summary": "I do not think it is hyperbole to say that the Silent Hill 2: Enhanced Edition—a community developed remaster of the original game—is one of the most breathtaking works of video game preservation.",
-      "url": "https://retrorgb.com/silent-hill-3-community-remaster-announced.html",
-      "source": "RetroRGB",
-      "published_at": "2026-12-09T17:00:47+00:00",
-      "category": "retro_gaming",
-      "tags": [
-        "retro",
-        "gaming"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Collaborate, code, build: GSoC 2027 is here!",
-      "summary": "We are excited to announce the 23rd edition of Google Summer of Code 2027! Google Summer of Code (GSoC) offers a unique opportunity to beginners in open source development to join the global community while leveling up their careers with real-world experience.",
-      "url": "https://opensource.googleblog.com/2026/12/collaborate-code-create-gsoc-2027-is-here.html",
-      "source": "Google Open Source",
-      "published_at": "2026-12-09T19:30:00+00:00",
-      "category": "open_source",
-      "tags": [
-        "google",
-        "open-source"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "RollerCoaster Tycoon Wonderworks arrives January 21, 2027",
-      "summary": "RollerCoaster Tycoon Wonderworks is the next instalment in the popular theme park building sim, set to hit Early Access on January 21st, 2027. Read the full article on GamingOnLinux .",
-      "url": "https://www.gamingonlinux.com/2026/12/rollercoaster-tycoon-wonderworks-arrives-january-21-2027",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-10T09:11:47+00:00",
-      "category": "linux",
-      "tags": [
-        "linux-gaming",
-        "games"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "summary": "Today, we’re launching a new pilot that lets Google AI Ultra subscribers use their personal plan to access Gemini 4 models directly inside eligible third-party coding tools and agents, beginning with Amp , fx from Vercel, Hermes Agent , omp , OpenClaw , OpenCode , and Pi , through January 9, 2027.",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
-      "source": "Google AI Blog",
-      "published_at": "2026-12-09T22:30:00+00:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "models"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "9to5Mac Daily: December 9, 2026 – Robot HomeView rumors, macOS 27.3",
-      "summary": "Listen to a recap of the top stories of the day from 9to5Mac . 9to5Mac Daily is available on iTunes and Apple’s Podcasts app , Stitcher , TuneIn , Google Play , or through our dedicated RSS feed for Overcast and other podcast players.",
-      "url": "https://9to5mac.com/2026/12/09/daily-december-9-2026",
-      "source": "9to5Mac",
-      "published_at": "2026-12-09T21:49:03+00:00",
-      "category": "macos",
-      "tags": [
-        "apple",
-        "devices"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
-      "summary": "Anthropic is releasing a new Claude Explore page today that lets users discover artifacts made by their colleagues and adapt them to their own work.",
-      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-09T19:00:00+00:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "models"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "OpenAI says its internal model's compute-driven jump unlocks \"exciting frontier capabilities\"",
-      "summary": "OpenAI trained an internal AI model to optimize engineering designs autonomously in simulations of fluid mechanics, structural mechanics, and robotics. With more time to reason, its average score on previously unseen tasks doubled from 0.26 to 0.52.",
-      "url": "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities",
-      "source": "The Decoder",
-      "published_at": "2026-12-09T18:51:07+00:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "models"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Nothing Phone (3) is the latest Android phone to get AirDrop support",
-      "summary": "At this time, no other Nothing Phone models are getting AirDrop support, just Phone (3). As with every other Android phone that support AirDrop, it requires iPhone users to set AirDrop to “Everyone” mode, works on iPad & Mac, and works in both directions, too.",
-      "url": "https://9to5google.com/2026/12/09/nothing-phone-3-airdrop-quick-share-update",
-      "source": "9to5Google",
-      "published_at": "2026-12-09T19:35:00+00:00",
+      "published_at": "2026-12-11T14:03:39+00:00",
       "category": "android",
       "tags": [
         "android",
@@ -305,12 +57,64 @@
       "article_type": "news"
     },
     {
-      "title": "iOS 27.3 Launches Next Week: Here's What's New",
-      "summary": "Your iPhone is about to get better in several ways, with Apple set to release iOS 27.3 in just about a week. iOS 27.3 is the biggest update to iOS 27 we've had to date, adding several new features initially announced in September.",
-      "url": "https://www.macrumors.com/2026/12/09/ios-27-3-whats-new",
-      "source": "MacRumors",
-      "published_at": "2026-12-10T00:21:41+00:00",
-      "category": "ios",
+      "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+      "summary": "When we started Infire, we had limited experience with GPUs and inference internals. Building it gave us a deeper understanding of the inference stack. That’s part of how we build great services at Cloudflare: by diving deep into the underlying technologies and learning how best to use them.",
+      "url": "https://blog.cloudflare.com/open-sourcing-infire",
+      "source": "Cloudflare Blog",
+      "published_at": "2026-12-11T14:00:00+00:00",
+      "category": "cloud",
+      "tags": [
+        "cloud",
+        "infrastructure"
+      ],
+      "article_type": "technical_article"
+    },
+    {
+      "title": "New Project Brings Nifty Features to SteamVR Lighthouse Trackers",
+      "summary": "The VR world may have largely moved to camera-based tracking, but the original SteamVR “Lighthouse” base stations are still in widespread use. [YusufOzmen01]’s openhouse driver and firmware brings new features that might be worth a look, especially for power users.",
+      "url": "https://hackaday.com/2026/12/11/new-project-brings-nifty-features-to-steamvr-lighthouse-trackers",
+      "source": "Hackaday",
+      "published_at": "2026-12-11T12:00:48+00:00",
+      "category": "hardware",
+      "tags": [
+        "hardware",
+        "maker"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Ant-colony management game Antopolis has a demo worth a look",
+      "summary": "Antopolis: The Ant Colony Simulator was emailed over to GamingOnLinux and it's another demo that looks well worth diving into. Read the full article on GamingOnLinux .",
+      "url": "https://www.gamingonlinux.com/2026/12/ant-colony-management-game-antopolis-has-a-demo-worth-a-look",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-11T12:33:37+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors",
+      "summary": "Google has released two new speech recognition models. Under a new naming scheme, Gemini Transcribe 1 and Gemini Transcribe Live 1 replace Gemini 3.5 Transcribe and Gemini 3.5 Transcribe Live, according to Artificial Analysis .",
+      "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors",
+      "source": "The Decoder",
+      "published_at": "2026-12-10T20:55:33+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "YouTube rolls out new app icons on Android and iPhone, including classic favorites",
+      "summary": "YouTube is now rolling out the ability to change your app icon on Android and iPhone, reviving some old favorites – but only if you pay up.",
+      "url": "https://9to5google.com/2026/12/10/youtube-premium-app-icons-rolling-out",
+      "source": "9to5Mac",
+      "published_at": "2026-12-10T22:26:50+00:00",
+      "category": "hardware",
       "tags": [
         "apple",
         "devices"
@@ -318,50 +122,181 @@
       "article_type": "news"
     },
     {
-      "title": "KDE Gear 26.12 Released For Shipping The Latest KDE Apps",
-      "summary": "KDE Gear 26.12 is out today for shipping the latest bundle of KDE apps for going along nicely with the recently released KDE Plasma 6.8 desktop.",
-      "url": "https://www.phoronix.com/news/KDE-Gear-26.12",
-      "source": "Phoronix",
-      "published_at": "2026-12-10T05:39:34-05:00",
-      "category": "linux",
+      "title": "Google rolling out Android 17 QPR3 Beta 5.1 for Pixel",
+      "summary": "As always, report issues via the Android Beta Feedback app on Pixel devices. You can access it from the application drawer or Quick Settings to file bugs in Google’s issue tracker.",
+      "url": "https://9to5google.com/2026/12/10/android-17-qpr3-beta-5-1-pixel",
+      "source": "9to5Google",
+      "published_at": "2026-12-10T23:30:40+00:00",
+      "category": "android",
       "tags": [
-        "linux",
-        "open-source"
+        "android",
+        "google"
       ],
       "article_type": "news"
     },
     {
-      "title": "Zorin OS 18.2 released with new default browser",
-      "summary": "A new version of Zorin OS is available for download with a new default web browser and better handling of Windows software users attempt to install.",
-      "url": "https://www.omgubuntu.co.uk/2026/12/zorin-os-18-2-released",
+      "title": "Wreckfest 2 gets modding support and big performance upgrade - now Steam Deck Playable",
+      "summary": "While they have work to do yet to get it bumped up to Verified, Wreckfest 2 at least should now be closer to acceptable performance.",
+      "url": "https://www.gamingonlinux.com/2026/12/wreckfest-2-gets-modding-support-and-big-performance-upgrade-now-steam-deck-playable",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-11T12:02:40+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games",
+        "steam"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
+      "summary": "Anthropic is dropping the waitlist for Claude Duet, its proactive AI work agent, and launching it in more than 150 countries. The app runs on Claude Opus 5.5, includes its own cloud browser, and connects to more than 15,000 integrations.",
+      "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist",
+      "source": "The Decoder",
+      "published_at": "2026-12-10T20:20:21+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Tiny Ants x Big Armies looks absolutely brilliant with the swarm mechanics",
+      "summary": "What is it? A bit of a blend between a blend of cozy colony sim and light strategy. The biggest hook for me was absolutely the trailer when it showed off the hordes of ants you can send around.",
+      "url": "https://www.gamingonlinux.com/2026/12/tiny-ants-x-big-armies-looks-absolutely-brilliant-with-the-swarm-mechanics",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-11T11:14:45+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique",
+      "summary": "Black Forest Labs has built its first language model the same way it builds images—from noise. Flung 8B generates up to 6.5 tokens per pass and loses less quality at high speeds than comparable diffusion models.",
+      "url": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique",
+      "source": "The Decoder",
+      "published_at": "2026-12-10T19:35:48+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "McBazel’s 240p/480i Downscaler",
+      "summary": "The company McBazel just released an affordable downscaler that accepts both HDMI and VGA and can downscale to RGB SCART, YPbPr Component Video, S-Video and Composite video…in either 240p or 480i.",
+      "url": "https://retrorgb.com/mcbazels-240p-480i-downscaler.html",
+      "source": "RetroRGB",
+      "published_at": "2026-12-09T14:22:36+00:00",
+      "category": "retro_gaming",
+      "tags": [
+        "retro",
+        "gaming"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Voultar’s Edge Enhancer Back In Stock",
+      "summary": "Voultar has just re-listed stock of his Super Nintendo 2-Chip “edge enhancer” bypass. You’ll need to choose which motherboard revision you have during checkout, so definitely take the top off your SNES first and read the label on the motherboard before buying.",
+      "url": "https://retrorgb.com/voultars-edge-enhancer-back-in-stock.html",
+      "source": "RetroRGB",
+      "published_at": "2026-12-09T14:12:38+00:00",
+      "category": "retro_gaming",
+      "tags": [
+        "retro",
+        "gaming"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Google partially modernizes what appears after tapping the Pixel Launcher search bar",
+      "summary": "Last December , the Google app replaced Pixel Launcher device search. The interface you get when tapping the search bar at the bottom of your Pixel’s homescreen is finally getting a slight modernization.",
+      "url": "https://9to5google.com/2026/12/10/pixel-google-search-bar",
+      "source": "9to5Google",
+      "published_at": "2026-12-10T17:34:43+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "summary": "As for creating skills by chatting directly with Gemini in Chrome, Google says you just have to describe what you want them to do. Gemini will then ask clarifying questions along the way to make sure everything works as you intended, Google says.",
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-10T18:49:39+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Programmatic tool calling in GitHub Copilot",
+      "summary": "You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, Visual Studio Code, and the Copilot SDK, available in public preview.",
+      "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-10T19:34:24+00:00",
+      "category": "agent_tools",
+      "tags": [
+        "github",
+        "developer-tools"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
+      "summary": "GitHub Desktop 4.0 is here, with two big changes to how you commit: each account gets its own commit identity, and GitHub Copilot groups your changes into focused commits for you.",
+      "url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-10T17:56:49+00:00",
+      "category": "agent_tools",
+      "tags": [
+        "github",
+        "developer-tools"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Image generation in GitHub Copilot is generally available",
+      "summary": "You can describe the image you need in chat and get a file you can use in your project now that this feature is generally available.",
+      "url": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-10T17:42:01+00:00",
+      "category": "agent_tools",
+      "tags": [
+        "github",
+        "developer-tools"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Reconstructing molecular structures with AI",
+      "summary": "We are introducing CryoAnalysisBench, focused on understanding how GPT‑6.2 Astra can contribute to the study of molecular structures, work that underpins drug discovery work across the industry.",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "source": "OpenAI News",
+      "published_at": "2026-12-10T08:00:00+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Ubuntu may swap GNOME Initial Setup for its own tool",
+      "summary": "Ubuntu has begun working on a revamped first-run welcome tool, which could replace the current GNOME Initial Setup wizard in a future release. You see a welcome screen the first time you log in after a fresh install (or the first time you log in to a new user account on an existing system).",
+      "url": "https://www.omgubuntu.co.uk/2026/12/ubuntu-redesigned-welcome-screen",
       "source": "OMG! Ubuntu",
-      "published_at": "2026-12-09T17:00:00+00:00",
-      "category": "linux",
-      "tags": [
-        "ubuntu",
-        "desktop"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Mesa 26.3.2 Released With Dozens Of Graphics Driver Fixes",
-      "summary": "Coming just under one week late is the Mesa 26.3.2 point release for the collection of stable back-ported fixes to these open-source OpenGL and Vulkan drivers.",
-      "url": "https://www.phoronix.com/news/Mesa-26.3.2-Released",
-      "source": "Phoronix",
-      "published_at": "2026-12-09T11:03:55-05:00",
-      "category": "linux",
-      "tags": [
-        "linux",
-        "open-source"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "How to upgrade to Ubuntu 26.10 from 26.04",
-      "summary": "Ubuntu 26.10 is an interim release and receives just 9 months of support (with a direct upgrade to 27.04 after 6 months). Thus, to upgrade from 26.04 to 26.10, you must tell your system you’re cool with migrating to a non-LTS release.",
-      "url": "https://www.omgubuntu.co.uk/2026/12/upgrade-to-ubuntu-2610",
-      "source": "OMG! Ubuntu",
-      "published_at": "2026-12-09T16:00:49+00:00",
+      "published_at": "2026-12-10T23:13:49+00:00",
       "category": "linux",
       "tags": [
         "ubuntu",
