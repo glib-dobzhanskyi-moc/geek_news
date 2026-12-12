@@ -1,15 +1,82 @@
 {
   "schema_version": 2,
   "date": "2026-12-12",
-  "generated_at": "2026-12-11T22:08:46Z",
-  "count": 15,
+  "generated_at": "2026-12-12T14:30:21Z",
+  "count": 19,
   "articles": [
     {
-      "title": "Surface-Mounting a Nuclear Magnetic Resonance Sensing Qubit Sensor",
-      "summary": "Interestingly, another team developed a similar pentacene-hBN quantum sensor, with the paper by [Xuankai Zhou] et al. published in the same journal. Although quantum sensors aren’t commonplace yet, largely due their need for cryogenics and other not human-compatible conditions, they could herald a whole new era of smaller and significantly more precise measurement methods.",
-      "url": "https://hackaday.com/2026/12/11/surface-mounting-a-nuclear-magnetic-resonance-sensing-qubit-sensor",
+      "title": "GE-Proton 11-18 brings improvements for Controllers, Wayland, Video Playback",
+      "summary": "GE-Proton 11-18 is out now as the latest community-maintained compatibility layer to run even more Windows games on SteamOS / Linux. It's also what the Epic Games Launcher uses for their new Linux version - enabling you to play Fortnite on Linux systems .",
+      "url": "https://www.gamingonlinux.com/2026/12/ge-proton-11-18-brings-improvements-for-controllers-wayland-video-playback",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-12T14:16:35+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games",
+        "proton"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "summary": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite.",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette",
+      "source": "Simon Willison",
+      "published_at": "2026-12-11T23:52:35+00:00",
+      "category": "agent_tools",
+      "tags": [
+        "ai",
+        "developer-tools"
+      ],
+      "article_type": "technical_article"
+    },
+    {
+      "title": "Top Stories: iOS 27.3 Next Week, Apple's Early 2027 Release Plans, and More",
+      "summary": "This week also saw us taking a look ahead at Apple's hardware release plans for early 2027, plus another look at the iPhone Duo now that we've had six weeks to spend with it, so read on below for all of the details on these stories and more!",
+      "url": "https://www.macrumors.com/2026/12/12/top-stories-ios-27-3-next-week",
+      "source": "MacRumors",
+      "published_at": "2026-12-12T14:00:13+00:00",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Proton Experimental updated with fixes for Attack on Titan 3, Hogwarts Legacy and others",
+      "summary": "A small and sweet update for Proton Experimental from December 11th , bringing a few more fixes for specific Windows games to run on Linux / SteamOS.",
+      "url": "https://www.gamingonlinux.com/2026/12/proton-experimental-updated-with-fixes-for-attack-on-titan-3-hogwarts-legacy-and-others",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-12T14:11:09+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games",
+        "proton"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "A Dreamy Underwater World, in a 97 kB HTML File",
+      "summary": "[Noniv]’s Abyssal Garden is a fascinating demonstration of what is possible to pull off in a single, relatively small HTML file that doesn’t need any sort of installation and runs completely offline.",
+      "url": "https://hackaday.com/2026/12/12/a-dreamy-underwater-world-in-a-97-kb-html-file",
       "source": "Hackaday",
-      "published_at": "2026-12-11T16:30:48+00:00",
+      "published_at": "2026-12-12T12:00:00+00:00",
+      "category": "hardware",
+      "tags": [
+        "hardware",
+        "maker"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Scanning Film Negatives Starts With Tight Color Control",
+      "summary": "One good example of such a challenge is the fact that negatives are slightly orange. When illuminated with plain white LEDs (a light source whose spectrum one has no real control over), you end up with a thrown-off color balance that also adds noise in the process.",
+      "url": "https://hackaday.com/2026/12/12/scanning-film-negatives-starts-with-tight-color-control",
+      "source": "Hackaday",
+      "published_at": "2026-12-12T09:00:21+00:00",
       "category": "hardware",
       "tags": [
         "hardware",
@@ -31,32 +98,6 @@
       "article_type": "news"
     },
     {
-      "title": "Tiny Ants x Big Armies looks absolutely brilliant with the swarm mechanics",
-      "summary": "What is it? A bit of a blend between a blend of cozy colony sim and light strategy. The biggest hook for me was absolutely the trailer when it showed off the hordes of ants you can send around.",
-      "url": "https://www.gamingonlinux.com/2026/12/tiny-ants-x-big-armies-looks-absolutely-brilliant-with-the-swarm-mechanics",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-11T11:14:45+00:00",
-      "category": "linux",
-      "tags": [
-        "linux-gaming",
-        "games"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "New Project Brings Nifty Features to SteamVR Lighthouse Trackers",
-      "summary": "The VR world may have largely moved to camera-based tracking, but the original SteamVR “Lighthouse” base stations are still in widespread use. [YusufOzmen01]’s openhouse driver and firmware brings new features that might be worth a look, especially for power users.",
-      "url": "https://hackaday.com/2026/12/11/new-project-brings-nifty-features-to-steamvr-lighthouse-trackers",
-      "source": "Hackaday",
-      "published_at": "2026-12-11T12:00:48+00:00",
-      "category": "hardware",
-      "tags": [
-        "hardware",
-        "maker"
-      ],
-      "article_type": "news"
-    },
-    {
       "title": "Google starts rolling out major Android Auto redesign [Gallery]",
       "summary": "Google announced a major Android Auto redesign back in May and, in recent weeks, it’s become clear that the rollout is imminent . New changes here include edge-to-edge Maps, support for new widgets, a floating taskbar, an embrace of Material 3 Expressive design, and numerous UI updates.",
       "url": "https://9to5google.com/2026/12/11/google-starts-rolling-out-major-android-auto-redesign-gallery",
@@ -66,97 +107,6 @@
       "tags": [
         "android",
         "google"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Three more Final Fantasy games arrive on GOG in the Preservation Program",
-      "summary": "Square Enix just added more Final Fantasy games on GOG and they've teamed up to put them into the GOG Preservation Program. Read the full article on GamingOnLinux .",
-      "url": "https://www.gamingonlinux.com/2026/12/three-more-final-fantasy-games-arrive-on-gog-in-the-preservation-program",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-11T10:51:05+00:00",
-      "category": "linux",
-      "tags": [
-        "linux-gaming",
-        "games"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "YouTube rolls out new app icons on Android and iPhone, including classic favorites",
-      "summary": "YouTube is now rolling out the ability to change your app icon on Android and iPhone, reviving some old favorites – but only if you pay up.",
-      "url": "https://9to5google.com/2026/12/10/youtube-premium-app-icons-rolling-out",
-      "source": "9to5Google",
-      "published_at": "2026-12-10T22:25:00+00:00",
-      "category": "android",
-      "tags": [
-        "android",
-        "google"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "CloverPit VR announced bringing the viral slot machine nightmare to your eyes and hands",
-      "summary": "Oh no, this will be terrible for my free time. Viral slot machine nightmare CloverPit is getting a new CloverPit VR edition. Read the full article on GamingOnLinux .",
-      "url": "https://www.gamingonlinux.com/2026/12/cloverpit-vr-announced-bringing-the-viral-slot-machine-nightmare-to-your-eyes-and-hands",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-11T10:38:49+00:00",
-      "category": "linux",
-      "tags": [
-        "linux-gaming",
-        "games"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
-      "summary": "Anthropic is dropping the waitlist for Claude Duet, its proactive AI work agent, and launching it in more than 150 countries. The app runs on Claude Opus 5.5, includes its own cloud browser, and connects to more than 15,000 integrations.",
-      "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist",
-      "source": "The Decoder",
-      "published_at": "2026-12-10T20:20:21+00:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "models"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Occult roguelike roulette deckbuilder Teufelskreis gets a fresh trailer",
-      "summary": "Shown off recently in the Deutsche Indie Showcase, we get a fresh look at the occult roguelike roulette deckbuilder Teufelskreis. One to watch for sure, looks interesting!",
-      "url": "https://www.gamingonlinux.com/2026/12/occult-roguelike-roulette-deckbuilder-teufelskreis-gets-a-fresh-trailer",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-11T10:12:10+00:00",
-      "category": "linux",
-      "tags": [
-        "linux-gaming",
-        "games"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique",
-      "summary": "Black Forest Labs has built its first language model the same way it builds images—from noise. Flung 8B generates up to 6.5 tokens per pass and loses less quality at high speeds than comparable diffusion models.",
-      "url": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique",
-      "source": "The Decoder",
-      "published_at": "2026-12-10T19:35:48+00:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "models"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation",
-      "summary": "Second, an infringing copy has to be a copy in the first place. Getty itself had accepted a November 2025 finding that the model contains no copies of entire photos or substantial parts of them.",
-      "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy",
-      "source": "The Decoder",
-      "published_at": "2026-12-10T19:01:31+00:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "models"
       ],
       "article_type": "news"
     },
@@ -174,6 +124,45 @@
       "article_type": "news"
     },
     {
+      "title": "Modder Puts Working iOS 27 on GTA VI's In-Game Phone",
+      "summary": "X user BunnyRabbit said they were able to mod GTA VI using an existing open-source project for running ‌iOS 27‌ on a Windows PC, and shared a video of the GTA VI in-game smartphone running iOS.",
+      "url": "https://www.macrumors.com/2026/12/11/ios-27-in-gta-vi",
+      "source": "MacRumors",
+      "published_at": "2026-12-12T00:17:48+00:00",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "YouTube rolls out new app icons on Android and iPhone, including classic favorites",
+      "summary": "YouTube is now rolling out the ability to change your app icon on Android and iPhone, reviving some old favorites – but only if you pay up.",
+      "url": "https://9to5google.com/2026/12/10/youtube-premium-app-icons-rolling-out",
+      "source": "9to5Google",
+      "published_at": "2026-12-10T22:25:00+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Tiny Ants x Big Armies looks absolutely brilliant with the swarm mechanics",
+      "summary": "What is it? A bit of a blend between a blend of cozy colony sim and light strategy. The biggest hook for me was absolutely the trailer when it showed off the hordes of ants you can send around.",
+      "url": "https://www.gamingonlinux.com/2026/12/tiny-ants-x-big-armies-looks-absolutely-brilliant-with-the-swarm-mechanics",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-11T11:14:45+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
       "title": "Reconstructing molecular structures with AI",
       "summary": "We are introducing CryoAnalysisBench, focused on understanding how GPT‑6.2 Astra can contribute to the study of molecular structures, work that underpins drug discovery work across the industry.",
       "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
@@ -187,6 +176,19 @@
       "article_type": "news"
     },
     {
+      "title": "Three more Final Fantasy games arrive on GOG in the Preservation Program",
+      "summary": "Square Enix just added more Final Fantasy games on GOG and they've teamed up to put them into the GOG Preservation Program. Read the full article on GamingOnLinux .",
+      "url": "https://www.gamingonlinux.com/2026/12/three-more-final-fantasy-games-arrive-on-gog-in-the-preservation-program",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-11T10:51:05+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
       "title": "We’re co-designing an AI research assistant for policymakers.",
       "summary": "Google Research is partnering with South Africa’s Presidency and Stellenbosch University’s Policy Innovation Lab to co-design Policy Compass , an early-stage AI research assistant for policymakers.",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
@@ -196,6 +198,58 @@
       "tags": [
         "ai",
         "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+      "summary": "Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types. This same flexibility also creates many researcher degrees of freedom in the design of evaluations, where even seemingly minor design differences can substantially affect findings.",
+      "url": "https://arxiv.org/abs/2612.15599",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-12T00:00:00-05:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "article_type": "research"
+    },
+    {
+      "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
+      "summary": "Chemical ontologies such as the Chemical Entities of Biological Interest (ChEBI) provide structured taxonomies for organizing chemical knowledge, but manually extending these taxonomies to new molecules remains a scalability challenge.",
+      "url": "https://arxiv.org/abs/2612.15625",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-12T00:00:00-05:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "article_type": "research"
+    },
+    {
+      "title": "Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems",
+      "summary": "Multi-Objective Boolean Optimisation (MOBO) problems have seen a recent surge of approaches that employ SAT-based techniques to enumerate all Pareto-optimal solutions. Propositional logic strategies have been shown to be effective in solving these problems, particularly for highly constrained instances.",
+      "url": "https://arxiv.org/abs/2612.15677",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-12T00:00:00-05:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "article_type": "research"
+    },
+    {
+      "title": "Wine 12.0-rc2 Released With 29 Fixes For The Week",
+      "summary": "Following last week's Wine 12.0-rc1 that kicked off the feature freeze and began the release dance toward Wine 12.0 stable in January, out today is Wine 12.0-rc2 as the newest weekly release candidate.",
+      "url": "https://www.phoronix.com/news/Wine-12.0-rc2",
+      "source": "Phoronix",
+      "published_at": "2026-12-11T18:25:24-05:00",
+      "category": "linux",
+      "tags": [
+        "linux",
+        "open-source"
       ],
       "article_type": "news"
     }
