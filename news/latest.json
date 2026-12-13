@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "date": "2026-12-13",
-  "generated_at": "2026-12-13T19:31:25Z",
-  "count": 13,
+  "generated_at": "2026-12-13T20:05:39Z",
+  "count": 15,
   "articles": [
     {
       "title": "Got the need for speed? Check out the Full Throttle Racing Bundle",
@@ -18,11 +18,11 @@
       "article_type": "news"
     },
     {
-      "title": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
-      "summary": "Historian Mark Humphries tested the model on microfilm reels that were difficult to scan. In about 20 minutes, he says, Astra learned to control the scanner directly through its software using Computer Use.",
-      "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes",
-      "source": "The Decoder",
-      "published_at": "2026-12-13T14:35:39+00:00",
+      "title": "Claude users’ biggest request is AI safety",
+      "summary": "Anthropic just released the results of a survey in which the company asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-13T19:33:17+00:00",
       "category": "ai",
       "tags": [
         "ai",
@@ -66,6 +66,19 @@
       "tags": [
         "android",
         "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
+      "summary": "Historian Mark Humphries tested the model on microfilm reels that were difficult to scan. In about 20 minutes, he says, Astra learned to control the scanner directly through its software using Computer Use.",
+      "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes",
+      "source": "The Decoder",
+      "published_at": "2026-12-13T14:35:39+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
       ],
       "article_type": "news"
     },
@@ -131,6 +144,19 @@
       "tags": [
         "linux-gaming",
         "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Debian 14 \"Forky\" Artwork Voting Underway",
+      "summary": "With the Debian 14 'Forky' release expected in 2027 and in advance of the upcoming but yet to be finalized freeze dates, Debian 14 artwork voting is now underway.",
+      "url": "https://www.phoronix.com/news/Debian-14-Artwork-Voting",
+      "source": "Phoronix",
+      "published_at": "2026-12-13T14:56:31-05:00",
+      "category": "linux",
+      "tags": [
+        "linux",
+        "open-source"
       ],
       "article_type": "news"
     },
