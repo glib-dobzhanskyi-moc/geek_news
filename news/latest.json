@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "date": "2026-12-13",
-  "generated_at": "2026-12-13T12:58:49Z",
-  "count": 10,
+  "generated_at": "2026-12-13T19:31:25Z",
+  "count": 13,
   "articles": [
     {
       "title": "Got the need for speed? Check out the Full Throttle Racing Bundle",
@@ -18,6 +18,71 @@
       "article_type": "news"
     },
     {
+      "title": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
+      "summary": "Historian Mark Humphries tested the model on microfilm reels that were difficult to scan. In about 20 minutes, he says, Astra learned to control the scanner directly through its software using Computer Use.",
+      "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes",
+      "source": "The Decoder",
+      "published_at": "2026-12-13T14:35:39+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "OpenSCAD Generates a Printable Pet Palace",
+      "summary": "We know OpenSCAD isn’t for everyone. Expressing complex 3D designs with code is an acquired taste, to say the least. But if it clicks for you, OpenSCAD is an incredibly powerful tool.",
+      "url": "https://hackaday.com/2026/12/13/openscad-generates-a-printable-pet-palace",
+      "source": "Hackaday",
+      "published_at": "2026-12-13T18:00:37+00:00",
+      "category": "hardware",
+      "tags": [
+        "hardware",
+        "maker"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Apple planning multiple Apple Watch redesigns, watchOS ‘rethink’ in 2027: report",
+      "summary": "I’m told the company is preparing to shake up the Apple Watch — with full redesigns of the standard Series, Ultra and SE models all possibilities for 2027.",
+      "url": "https://9to5mac.com/2026/12/13/apple-watch-redesign-and-watchos-overhaul-rethink-next-year",
+      "source": "9to5Mac",
+      "published_at": "2026-12-13T15:24:39+00:00",
+      "category": "hardware",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "How I’m setting up my Google Pixel to unplug for a week",
+      "summary": "By the time you’re reading this, I’m off to disconnect from the web for a week. Here’s how I’m setting up my Google Pixel 10 to help out with that.",
+      "url": "https://9to5google.com/2026/12/13/google-pixel-vacation-mode",
+      "source": "9to5Google",
+      "published_at": "2026-12-13T14:00:00+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "iOS 28 Rumored to Revamp iPhone's Multitasking System",
+      "summary": "In his Power On newsletter today , Bloomberg 's Mark Gurman said Apple is working on a \"multitasking rethink\" for iOS 28 next year, but he did not provide any specific details.",
+      "url": "https://www.macrumors.com/2026/12/13/ios-28-multitasking-revamp-rumor",
+      "source": "MacRumors",
+      "published_at": "2026-12-13T15:26:17+00:00",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
       "title": "Commodore 128 Ship Tracker Learns ADS-B",
       "summary": "A couple of months ago we first brought you word of AIS4CBM, a project to display real-time Automatic Identification System (AIS) data on the Commodore 128.",
       "url": "https://hackaday.com/2026/12/13/commodore-128-ship-tracker-learns-ads-b",
@@ -27,45 +92,6 @@
       "tags": [
         "hardware",
         "maker"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Hands-on: Baseus PicoGo Air is a purpose-built 5K MagSafe battery for iPhone Duo",
-      "summary": "The Baseus PicoGo Air isn’t the usual rectangular MagSafe battery form factor. It’s closer to a square, being a bit wider for the iPhone Duo, and a bit shorter to not hang off the edge of the phone.",
-      "url": "https://9to5mac.com/2026/12/12/baseus-picogo-air-magsafe-battery-bank-for-iphone-duo",
-      "source": "9to5Mac",
-      "published_at": "2026-12-12T21:33:21+00:00",
-      "category": "hardware",
-      "tags": [
-        "apple",
-        "devices"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Reviving a Mini Laptop with a Custom SSD",
-      "summary": "The Sony Vaio P-series mini laptops were impressive computers for their time: lightweight, small enough to fit in a pocket, with a high-resolution display and a sturdier build than most sub-notebook computers of the time.",
-      "url": "https://hackaday.com/2026/12/13/reviving-a-mini-laptop-with-a-custom-ssd",
-      "source": "Hackaday",
-      "published_at": "2026-12-13T09:00:18+00:00",
-      "category": "hardware",
-      "tags": [
-        "hardware",
-        "maker"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Google starts rolling out major Android Auto redesign [Gallery]",
-      "summary": "Google announced a major Android Auto redesign back in May and, in recent weeks, it’s become clear that the rollout is imminent . New changes here include edge-to-edge Maps, support for new widgets, a floating taskbar, an embrace of Material 3 Expressive design, and numerous UI updates.",
-      "url": "https://9to5google.com/2026/12/11/google-starts-rolling-out-major-android-auto-redesign-gallery",
-      "source": "9to5Google",
-      "published_at": "2026-12-11T14:03:39+00:00",
-      "category": "android",
-      "tags": [
-        "android",
-        "google"
       ],
       "article_type": "news"
     },
@@ -105,6 +131,19 @@
       "tags": [
         "linux-gaming",
         "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Ubuntu Studio’s lead quit – and took the website offline",
+      "summary": "The technical lead of Ubuntu Studio and Edubuntu has abruptly quit the Ubuntu project – and took one of the websites offline on his way out.",
+      "url": "https://www.omgubuntu.co.uk/2026/12/ubuntu-studio-edubuntu-lead-dev-quits",
+      "source": "OMG! Ubuntu",
+      "published_at": "2026-12-13T17:30:56+00:00",
+      "category": "linux",
+      "tags": [
+        "ubuntu",
+        "desktop"
       ],
       "article_type": "news"
     },
