@@ -1,0 +1,191 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-15",
+  "generated_at": "2026-12-14T22:58:27Z",
+  "count": 14,
+  "articles": [
+    {
+      "title": "Safari in iOS 27.3 Can Tell Websites Not to Sell Your Data",
+      "summary": "When the setting is turned on, Safari tells every website you visit not to sell or share your data, and it's supposed to prevent you from having to opt out of sharing personal information on every site individually.",
+      "url": "https://www.macrumors.com/2026/12/14/ios-27-3-global-privacy-control",
+      "source": "MacRumors",
+      "published_at": "2026-12-14T22:50:55+00:00",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Gemini for iPhone Gets an Agent That Shops, Calls Businesses, and More",
+      "summary": "Google today added agentic capabilities to its Gemini iOS app, introducing an agent that it says is \"personal, proactive, and powerful\" for getting more done.",
+      "url": "https://www.macrumors.com/2026/12/14/gemini-ios-agent",
+      "source": "MacRumors",
+      "published_at": "2026-12-14T21:55:28+00:00",
+      "category": "hardware",
+      "tags": [
+        "apple",
+        "devices",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Retro boomer shooter DUSK is getting co-op and VR support",
+      "summary": "The highly rated retro boomer shooter DUSK is set for online co-op (and bots) along with VR support getting teased for it. Announced as part of the 8 year anniversary, on top of the release window for Dungeons of DUSK .",
+      "url": "https://www.gamingonlinux.com/2026/12/retro-boomer-shooter-dusk-is-getting-co-op-and-vr-support",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-14T09:18:43+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Apple Shares 10 Things to Try With Siri AI in iOS 27.3",
+      "summary": "Today's iOS 27.3, iPadOS 27.3, and macOS 27.3 updates add new Siri AI app features, allowing ‌Siri‌ to do more in and across apps. ‌Siri‌ can manage large numbers of files or photos, access health data, organize emails, and much more.",
+      "url": "https://www.macrumors.com/2026/12/14/apple-siri-ai-10-suggestions",
+      "source": "MacRumors",
+      "published_at": "2026-12-14T19:29:22+00:00",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "MagSafe Monday: Casely MagWallet and matching case are a fun stocking stuffer for iPhone owners",
+      "summary": "The Casely MagWallet is a simple, slim MagSafe wallet with an awesome design that actually stands out, and it would make a great stocking stuffer this Christmas.",
+      "url": "https://9to5mac.com/2026/12/14/magsafe-monday-casely-magwallet-and-matching-case-are-a-fun-stocking-stuffer-for-iphone-owners",
+      "source": "9to5Mac",
+      "published_at": "2026-12-14T19:11:00+00:00",
+      "category": "hardware",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Dungeons of DUSK comes to Early Access in February 2027",
+      "summary": "Dungeons of DUSK, a classic turn based dungeon crawling RPG set between episodes of the popular FPS DUSK, is set to arrive in February 2027.",
+      "url": "https://www.gamingonlinux.com/2026/12/dungeons-of-dusk-comes-to-early-access-in-february-2027",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-14T09:12:30+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Open source evolution sim 'Thrive' 2.0 brings the completed Multicellular Stage",
+      "summary": "The Multicellular Stage is now considered ready in Thrive, the open source evolution sim with a focus on the science behind life. I think it's really cool, and shows an interesting level of simulation with Godot Engine.",
+      "url": "https://www.gamingonlinux.com/2026/12/open-source-evolution-sim-thrive-2-0-brings-the-completed-multicellular-stage",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-14T09:06:08+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Here are Apple’s full iOS 27.3 release notes for iPhone",
+      "summary": "Apple has released iOS 27.3 for iPhone with a redesigned Health app, Vertical Tabs in Safari, and a long list of new tricks for Siri AI.",
+      "url": "https://9to5mac.com/2026/12/14/ios-27-3-release-notes",
+      "source": "9to5Mac",
+      "published_at": "2026-12-14T18:25:43+00:00",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Extraction shooter ZERO Sievert gets 4 player online co-op",
+      "summary": "Already a damn good game, ZERO Sievert is now even better with a free expansion bringing in 4 player online co-op. Even though work is going on for a sequel, they're still not done with this one yet.",
+      "url": "https://www.gamingonlinux.com/2026/12/extraction-shooter-zero-sievert-gets-4-player-online-co-op",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-14T08:56:52+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Learning Reusable Partial-Order Skills from Agent Traces",
+      "summary": "Agent traces are sequential, but the procedures they record may allow alternative action orders, repetition, and repair. We introduce Reusable Partial-Order Skills (RPOS), a probabilistic model that jointly infers skill boundaries, assignments, and shared precedence constraints from action-labelled traces.",
+      "url": "https://arxiv.org/abs/2612.17451",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-14T00:00:00-05:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "article_type": "research"
+    },
+    {
+      "title": "Who Said What? Decomposing Modality Information in Multimodal Chain of Thought",
+      "summary": "Multimodal large language models (MLLMs) exhibit strong reasoning capabilities, yet the relationship between their internal reasoning processes and explicit chains of thought remains unclear. In particular, it is difficult to determine whether a model's verbalized reasoning about a modality reflects genuine dependence on information from that modality.",
+      "url": "https://arxiv.org/abs/2612.17452",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-14T00:00:00-05:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "article_type": "research"
+    },
+    {
+      "title": "OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants",
+      "summary": "Long-horizon interactive assistants must repeatedly reason over audiovisual experiences that accumulate beyond finite context windows. Existing memory methods often prioritize visual observations and speech transcripts, underrepresenting richer auditory cues.",
+      "url": "https://arxiv.org/abs/2612.17453",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-14T00:00:00-05:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "article_type": "research"
+    },
+    {
+      "title": "When Should Agents Build Reusable Tools?",
+      "summary": "Modern agents can improve over time by turning solved tasks into persistent reusable tools, but building such capabilities requires an upfront investment that may not pay off.",
+      "url": "https://arxiv.org/abs/2612.17463",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-14T00:00:00-05:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "article_type": "research"
+    },
+    {
+      "title": "Snapdragon X2 Elite Extreme Linux Performance Shines With The ASUS Zenbook A16",
+      "summary": "This ASUS ZenbooK A16 Linux experience was much smoother than what I found with the Snapdragon X1 Elite with the Acer Swift 14 AI laptop (SF14-11T-X3RZ).",
+      "url": "https://www.phoronix.com/review/zenbook-a16-snapdragon-x2-elite",
+      "source": "Phoronix",
+      "published_at": "2026-12-14T16:56:02-05:00",
+      "category": "linux",
+      "tags": [
+        "linux",
+        "open-source"
+      ],
+      "article_type": "news"
+    }
+  ]
+}

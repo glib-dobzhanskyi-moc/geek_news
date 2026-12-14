@@ -1,94 +1,15 @@
 {
   "schema_version": 2,
-  "date": "2026-12-14",
-  "generated_at": "2026-12-14T21:39:12Z",
-  "count": 25,
+  "date": "2026-12-15",
+  "generated_at": "2026-12-14T22:58:27Z",
+  "count": 14,
   "articles": [
     {
-      "title": "Haiku Activity & Contract Report, November 2026",
-      "summary": "This report covers hrev60317 through hrev60523. There was a Haiku coding sprint in Poland the first week of November; you can read all about it in PulkoMandy’s report .",
-      "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
-      "source": "Haiku Project",
-      "published_at": "2026-12-14T00:00:00-05:00",
-      "category": "open_source",
-      "tags": [
-        "haiku",
-        "operating-systems"
-      ],
-      "article_type": "technical_article"
-    },
-    {
-      "title": "Path of Exile 2 1.0 is out and so far it's great on the Steam Machine",
-      "summary": "With the Steam Machine being my current favourite way to relax and play games, I'm so far rather happy with the Path of Exile 2 1.0 release.",
-      "url": "https://www.gamingonlinux.com/2026/12/path-of-exile-2-1-0-is-out-and-so-far-its-great-on-the-steam-machine",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-14T15:46:47+00:00",
-      "category": "linux",
-      "tags": [
-        "linux-gaming",
-        "games",
-        "steam"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
-      "summary": "Google is turning Gemini into an everyday assistant that can act on its own. The new Gemini agent brings questions, plans, and background tasks into one ongoing conversation, connects to Google apps, and checks in each morning without being asked.",
-      "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant",
-      "source": "The Decoder",
-      "published_at": "2026-12-14T18:52:49+00:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "models"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Claude Code v2.1.347",
-      "summary": "Added a prompt to allow an action that auto mode blocked, shown when Claude stops without it. For a command in the terminal, press ctrl+x y to always allow it or ctrl+x o to allow it once.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
-      "source": "Claude Code",
-      "published_at": "2026-12-14T19:55:28+00:00",
-      "category": "agent_tools",
-      "tags": [
-        "claude-code",
-        "ai-coding"
-      ],
-      "article_type": "release"
-    },
-    {
-      "title": "Coming January 1: A Culinary Classic Enters the Public Domain",
-      "summary": "When the clock strikes midnight on January 1, 2027, one of America’s most beloved and influential cookbooks will enter the public domain. First published in 1931, The Joy of Cooking […] The post Coming January 1: A Culinary Classic Enters the Public Domain first appeared on Internet Archive Blogs .",
-      "url": "https://blog.archive.org/2026/12/14/coming-january-1",
-      "source": "Internet Archive",
-      "published_at": "2026-12-14T18:25:02+00:00",
-      "category": "retro_computing",
-      "tags": [
-        "preservation",
-        "archive"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Analogue Dock + DAC Lag Analysis",
-      "summary": "MrMoroPlays recently posted a thread demonstrating their lag test results, testing the Analogue Pocket’s video output. This was accomplished by using the 240p Test Suite and comparing the Pocket’s screen to the dock’s output.",
-      "url": "https://retrorgb.com/analogue-dock-dac-lag-analysis.html",
-      "source": "RetroRGB",
-      "published_at": "2026-12-14T16:38:01+00:00",
-      "category": "retro_gaming",
-      "tags": [
-        "retro",
-        "gaming"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "iOS 27.3 just upgraded iPhone Duo with three new features",
-      "summary": "Face unlock isn’t a full-fledged Face ID, and it doesn’t work for features like Apple Pay, but it is a convenient new option for unlocking your iPhone Duo just by looking at it.",
-      "url": "https://9to5mac.com/2026/12/14/iphone-duo-upgraded-three-new-features-in-ios-27-3",
-      "source": "9to5Mac",
-      "published_at": "2026-12-14T21:18:16+00:00",
+      "title": "Safari in iOS 27.3 Can Tell Websites Not to Sell Your Data",
+      "summary": "When the setting is turned on, Safari tells every website you visit not to sell or share your data, and it's supposed to prevent you from having to opt out of sharing personal information on every site individually.",
+      "url": "https://www.macrumors.com/2026/12/14/ios-27-3-global-privacy-control",
+      "source": "MacRumors",
+      "published_at": "2026-12-14T22:50:55+00:00",
       "category": "ios",
       "tags": [
         "apple",
@@ -97,37 +18,25 @@
       "article_type": "news"
     },
     {
-      "title": "Your Atari ST Can Now Speak MeshCore",
-      "summary": "As far as LoRa mesh protocols go, MeshCore is quietly establishing itself as a solid competitor to its Meshtastic rival. All you need is a companion device, usually a small microcontroller with the MeshCore firmware and a LoRa interface, and a computer to connect it to.",
-      "url": "https://hackaday.com/2026/12/14/your-atari-st-can-now-speak-meshcore",
-      "source": "Hackaday",
-      "published_at": "2026-12-14T21:00:57+00:00",
-      "category": "retro_computing",
+      "title": "Gemini for iPhone Gets an Agent That Shops, Calls Businesses, and More",
+      "summary": "Google today added agentic capabilities to its Gemini iOS app, introducing an agent that it says is \"personal, proactive, and powerful\" for getting more done.",
+      "url": "https://www.macrumors.com/2026/12/14/gemini-ios-agent",
+      "source": "MacRumors",
+      "published_at": "2026-12-14T21:55:28+00:00",
+      "category": "hardware",
       "tags": [
-        "hardware",
-        "maker"
+        "apple",
+        "devices",
+        "models"
       ],
       "article_type": "news"
     },
     {
-      "title": "This Android Find Hub wallet tracker disguises itself as a normal credit card",
-      "summary": "For $30, this one is a pretty easy win, and it’s also a unique option for Android users. While there are a lot of wallet trackers in this format, I only found a few other no-name options that embrace the whole fake credit card look.",
-      "url": "https://9to5google.com/2026/12/14/android-find-hub-wallet-statik-smartcard-incognito-tracker",
-      "source": "9to5Google",
-      "published_at": "2026-12-14T20:30:00+00:00",
-      "category": "android",
-      "tags": [
-        "android",
-        "google"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "FPS tower defense game with a PSX horror look 'MALMORT' should be on your radar",
-      "summary": "MALMORT is a fun discovery today, bridging the worlds of the PSX aesthetic with first-person action and tower defense all in one. Read the full article on GamingOnLinux .",
-      "url": "https://www.gamingonlinux.com/2026/12/fps-tower-defense-game-with-a-psx-horror-look-malmort-should-be-on-your-radar",
+      "title": "Retro boomer shooter DUSK is getting co-op and VR support",
+      "summary": "The highly rated retro boomer shooter DUSK is set for online co-op (and bots) along with VR support getting teased for it. Announced as part of the 8 year anniversary, on top of the release window for Dungeons of DUSK .",
+      "url": "https://www.gamingonlinux.com/2026/12/retro-boomer-shooter-dusk-is-getting-co-op-and-vr-support",
       "source": "GamingOnLinux",
-      "published_at": "2026-12-14T11:12:42+00:00",
+      "published_at": "2026-12-14T09:18:43+00:00",
       "category": "linux",
       "tags": [
         "linux-gaming",
@@ -136,50 +45,24 @@
       "article_type": "news"
     },
     {
-      "title": "Stable ABI for Free-Threaded Builds",
-      "summary": "Free-threaded CPython needed an overhaul of reference counting; adjusting a refcount was not enough. The PyObject structure needed to change, which means the Stable ABI would break.",
-      "url": "https://blog.python.org/2026/12/abi3t",
-      "source": "Python Insider",
-      "published_at": "2026-12-14T00:00:00+00:00",
-      "category": "programming",
+      "title": "Apple Shares 10 Things to Try With Siri AI in iOS 27.3",
+      "summary": "Today's iOS 27.3, iPadOS 27.3, and macOS 27.3 updates add new Siri AI app features, allowing ‌Siri‌ to do more in and across apps. ‌Siri‌ can manage large numbers of files or photos, access health data, organize emails, and much more.",
+      "url": "https://www.macrumors.com/2026/12/14/apple-siri-ai-10-suggestions",
+      "source": "MacRumors",
+      "published_at": "2026-12-14T19:29:22+00:00",
+      "category": "ios",
       "tags": [
-        "python",
-        "language"
+        "apple",
+        "devices"
       ],
       "article_type": "news"
     },
     {
-      "title": "Google’s new Gemini agent takes on Muse and Instinct",
-      "summary": "The idea behind the new product, called Gemini agent, is to provide a single conversation thread that can forward context from previous messages. The feature, which brings users to one tab and conversation thread, is similar to what Instinct or OpenAI’s Dot offer.",
-      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-14T17:00:00+00:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "models"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Voultar Releases SNES Diagnostic ROM",
-      "summary": "The Super System Analyzer is a utility released as an .sfc ROM file that should be able to run from any SNES ROM cart. This utility runs a gauntlet of diagnostic tests and renders a series of graphics and sound demos that should reveal issues with the underlying SNES hardware.",
-      "url": "https://retrorgb.com/voultar-releases-snes-diagnostic-rom.html",
-      "source": "RetroRGB",
-      "published_at": "2026-12-14T00:35:17+00:00",
-      "category": "retro_gaming",
-      "tags": [
-        "retro",
-        "gaming"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "New study reveals how active Apple Watch users really are",
-      "summary": "A new analysis of data contributed by approximately 50,000 participants in the Apple Health Study identified that Apple Watch users consistently exceed recommended exercise guidelines from the American Heart Association of 150 minutes per week.",
-      "url": "https://9to5mac.com/2026/12/14/new-study-reveals-how-active-apple-watch-users-really-are",
+      "title": "MagSafe Monday: Casely MagWallet and matching case are a fun stocking stuffer for iPhone owners",
+      "summary": "The Casely MagWallet is a simple, slim MagSafe wallet with an awesome design that actually stands out, and it would make a great stocking stuffer this Christmas.",
+      "url": "https://9to5mac.com/2026/12/14/magsafe-monday-casely-magwallet-and-matching-case-are-a-fun-stocking-stuffer-for-iphone-owners",
       "source": "9to5Mac",
-      "published_at": "2026-12-14T20:41:29+00:00",
+      "published_at": "2026-12-14T19:11:00+00:00",
       "category": "hardware",
       "tags": [
         "apple",
@@ -188,24 +71,11 @@
       "article_type": "news"
     },
     {
-      "title": "Type Up to 200 Words Per Minute With the Nintype 2 Keyboard for iOS",
-      "summary": "Like the original , Nintype 2 combines taps, quick swipes, and shortcuts with a two-thumb slide keyboard to speed up typing on the iPhone and iPad .",
-      "url": "https://www.macrumors.com/2026/12/14/nintype-2-keyboard-app",
-      "source": "MacRumors",
-      "published_at": "2026-12-14T20:20:42+00:00",
-      "category": "ios",
-      "tags": [
-        "apple",
-        "devices"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "New Anime open-world detective action RPG 'Silver Palace' works on Linux",
-      "summary": "Silver Palace is another big open-world Anime RPG that just launched, and thankfully it appears to work just fine on Linux with Proton. Read the full article on GamingOnLinux .",
-      "url": "https://www.gamingonlinux.com/2026/12/new-anime-open-world-detective-action-rpg-silver-palace-works-on-linux",
+      "title": "Dungeons of DUSK comes to Early Access in February 2027",
+      "summary": "Dungeons of DUSK, a classic turn based dungeon crawling RPG set between episodes of the popular FPS DUSK, is set to arrive in February 2027.",
+      "url": "https://www.gamingonlinux.com/2026/12/dungeons-of-dusk-comes-to-early-access-in-february-2027",
       "source": "GamingOnLinux",
-      "published_at": "2026-12-14T10:23:19+00:00",
+      "published_at": "2026-12-14T09:12:30+00:00",
       "category": "linux",
       "tags": [
         "linux-gaming",
@@ -214,50 +84,11 @@
       "article_type": "news"
     },
     {
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "summary": "CodeRabbit ⁠ (opens in a new window) helps developers review code, understand changes, and identify flaws and security issues, including in AI-generated code. Product designer Isabella Wang shapes the app and the review comments that developers interact with.",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "source": "OpenAI News",
-      "published_at": "2026-12-14T00:00:00+00:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "models"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "iOS 27.3 gives Shortcuts app these new and improved features",
-      "summary": "Apple released iOS 27.3 today for all users, and the update introduces a handful of new and improved features for the Shortcuts app. Here are the details.",
-      "url": "https://9to5mac.com/2026/12/14/ios-27-3-gives-shortcuts-app-these-new-and-improved-features",
-      "source": "9to5Mac",
-      "published_at": "2026-12-14T20:36:13+00:00",
-      "category": "ios",
-      "tags": [
-        "apple",
-        "devices"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Review: AAWireless Nano is the tiny wireless Android Auto adapter my car needed",
-      "summary": "AAWireless Nano isn’t the only wireless Android Auto & CarPlay adapter in this form factor, but that app really makes the difference. Having the ability to customize the button, adjust settings, tweak developer options, or just troubleshoot problems goes a long way to rounding out the experience in my book.",
-      "url": "https://9to5google.com/2026/12/14/aawireless-nano-android-auto-carplay-review",
-      "source": "9to5Google",
-      "published_at": "2026-12-14T15:45:00+00:00",
-      "category": "android",
-      "tags": [
-        "android",
-        "google"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Vacuum Everything! is an upcoming cosy incremental game about a tiny robot vacuum",
-      "summary": "So that's who you play: Biscuit, a tiny robot vacuum who wakes up after 646 days to a house buried in dust. Vacuum Everything! is a cosy incremental game: suck up the dust, sell it at the dock, and spend the coins on stronger suction, wider brushes and helper drones.",
-      "url": "https://www.gamingonlinux.com/2026/12/vacuum-everything-is-an-upcoming-cosy-incremental-game-about-a-tiny-robot-vacuum",
+      "title": "Open source evolution sim 'Thrive' 2.0 brings the completed Multicellular Stage",
+      "summary": "The Multicellular Stage is now considered ready in Thrive, the open source evolution sim with a focus on the science behind life. I think it's really cool, and shows an interesting level of simulation with Godot Engine.",
+      "url": "https://www.gamingonlinux.com/2026/12/open-source-evolution-sim-thrive-2-0-brings-the-completed-multicellular-stage",
       "source": "GamingOnLinux",
-      "published_at": "2026-12-14T09:53:14+00:00",
+      "published_at": "2026-12-14T09:06:08+00:00",
       "category": "linux",
       "tags": [
         "linux-gaming",
@@ -266,12 +97,12 @@
       "article_type": "news"
     },
     {
-      "title": "Apple Says More Than 500,000 Apps Now Optimized for iPhone Duo",
-      "summary": "More than 500,000 apps and games are optimized for the iPhone Duo 's display, according to new figures shared by Apple as part of its iOS 27.3 release announcements.",
-      "url": "https://www.macrumors.com/2026/12/14/500k-apps-optimized-iphone-duo",
-      "source": "MacRumors",
-      "published_at": "2026-12-14T19:14:43+00:00",
-      "category": "hardware",
+      "title": "Here are Apple’s full iOS 27.3 release notes for iPhone",
+      "summary": "Apple has released iOS 27.3 for iPhone with a redesigned Health app, Vertical Tabs in Safari, and a long list of new tricks for Siri AI.",
+      "url": "https://9to5mac.com/2026/12/14/ios-27-3-release-notes",
+      "source": "9to5Mac",
+      "published_at": "2026-12-14T18:25:43+00:00",
+      "category": "ios",
       "tags": [
         "apple",
         "devices"
@@ -279,9 +110,22 @@
       "article_type": "news"
     },
     {
-      "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
-      "summary": "Large-scale autonomous formalisation raises an assurance question beyond proof correctness: whether intermediate formal objects represent the mathematics they are intended to capture. We present a semantic-fidelity audit of selected declarations from Anthropic's Lean formalisation of Fermat's Last Theorem.",
-      "url": "https://arxiv.org/abs/2612.17398",
+      "title": "Extraction shooter ZERO Sievert gets 4 player online co-op",
+      "summary": "Already a damn good game, ZERO Sievert is now even better with a free expansion bringing in 4 player online co-op. Even though work is going on for a sequel, they're still not done with this one yet.",
+      "url": "https://www.gamingonlinux.com/2026/12/extraction-shooter-zero-sievert-gets-4-player-online-co-op",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-14T08:56:52+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Learning Reusable Partial-Order Skills from Agent Traces",
+      "summary": "Agent traces are sequential, but the procedures they record may allow alternative action orders, repetition, and repair. We introduce Reusable Partial-Order Skills (RPOS), a probabilistic model that jointly infers skill boundaries, assignments, and shared precedence constraints from action-labelled traces.",
+      "url": "https://arxiv.org/abs/2612.17451",
       "source": "arXiv cs.AI",
       "published_at": "2026-12-14T00:00:00-05:00",
       "category": "ai",
@@ -292,9 +136,9 @@
       "article_type": "research"
     },
     {
-      "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
-      "summary": "Retrieval-Augmented Generation (RAG) systems are commonly evaluated by retrieval performance and answer correctness, but a correct answer does not imply that a model can reliably produce citations that software can verify.",
-      "url": "https://arxiv.org/abs/2612.17422",
+      "title": "Who Said What? Decomposing Modality Information in Multimodal Chain of Thought",
+      "summary": "Multimodal large language models (MLLMs) exhibit strong reasoning capabilities, yet the relationship between their internal reasoning processes and explicit chains of thought remains unclear. In particular, it is difficult to determine whether a model's verbalized reasoning about a modality reflects genuine dependence on information from that modality.",
+      "url": "https://arxiv.org/abs/2612.17452",
       "source": "arXiv cs.AI",
       "published_at": "2026-12-14T00:00:00-05:00",
       "category": "ai",
@@ -305,9 +149,9 @@
       "article_type": "research"
     },
     {
-      "title": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
-      "summary": "Before a machine learning model can identify physical relaxation dynamics from frequency response measurements, it must separate intrinsic dissipation from boundary parasitics. Interpreting impedance spectroscopy has long required choosing between hypothesizing an equivalent circuit graph with non-convex parameter optimization, or inverting an ill-posed Fredholm integral equation for continuous relaxation spectra.",
-      "url": "https://arxiv.org/abs/2612.17425",
+      "title": "OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants",
+      "summary": "Long-horizon interactive assistants must repeatedly reason over audiovisual experiences that accumulate beyond finite context windows. Existing memory methods often prioritize visual observations and speech transcripts, underrepresenting richer auditory cues.",
+      "url": "https://arxiv.org/abs/2612.17453",
       "source": "arXiv cs.AI",
       "published_at": "2026-12-14T00:00:00-05:00",
       "category": "ai",
@@ -318,15 +162,28 @@
       "article_type": "research"
     },
     {
-      "title": "Apple releases macOS 27.3 Golden Gate, here’s everything new",
-      "summary": "With macOS 27.3, Apple is expanding Siri AI support to Traditional Chinese, Norwegian, Turkish, and Vietnamese, after adding support for French, Japanese, Korean, Portuguese, and Spanish in macOS 27.2.",
-      "url": "https://9to5mac.com/2026/12/14/apple-releases-macos-27-3-golden-gate-heres-everything-new",
-      "source": "9to5Mac",
-      "published_at": "2026-12-14T18:18:46+00:00",
-      "category": "macos",
+      "title": "When Should Agents Build Reusable Tools?",
+      "summary": "Modern agents can improve over time by turning solved tasks into persistent reusable tools, but building such capabilities requires an upfront investment that may not pay off.",
+      "url": "https://arxiv.org/abs/2612.17463",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-14T00:00:00-05:00",
+      "category": "ai",
       "tags": [
-        "apple",
-        "devices"
+        "ai",
+        "research"
+      ],
+      "article_type": "research"
+    },
+    {
+      "title": "Snapdragon X2 Elite Extreme Linux Performance Shines With The ASUS Zenbook A16",
+      "summary": "This ASUS ZenbooK A16 Linux experience was much smoother than what I found with the Snapdragon X1 Elite with the Acer Swift 14 AI laptop (SF14-11T-X3RZ).",
+      "url": "https://www.phoronix.com/review/zenbook-a16-snapdragon-x2-elite",
+      "source": "Phoronix",
+      "published_at": "2026-12-14T16:56:02-05:00",
+      "category": "linux",
+      "tags": [
+        "linux",
+        "open-source"
       ],
       "article_type": "news"
     }
