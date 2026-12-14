@@ -1,0 +1,164 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T13:38:01Z",
+  "count": 12,
+  "articles": [
+    {
+      "title": "Haiku Activity & Contract Report, November 2026",
+      "summary": "This report covers hrev60317 through hrev60523. There was a Haiku coding sprint in Poland the first week of November; you can read all about it in PulkoMandy’s report .",
+      "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
+      "source": "Haiku Project",
+      "published_at": "2026-12-14T00:00:00-05:00",
+      "category": "open_source",
+      "tags": [
+        "haiku",
+        "operating-systems"
+      ],
+      "article_type": "technical_article"
+    },
+    {
+      "title": "FPS tower defense game with a PSX horror look 'MALMORT' should be on your radar",
+      "summary": "MALMORT is a fun discovery today, bridging the worlds of the PSX aesthetic with first-person action and tower defense all in one. Read the full article on GamingOnLinux .",
+      "url": "https://www.gamingonlinux.com/2026/12/fps-tower-defense-game-with-a-psx-horror-look-malmort-should-be-on-your-radar",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-14T11:12:42+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Hackintosh running macOS 27 natively on a Lenovo laptop with Snapdragon chip",
+      "summary": "🚨macOS 27.2.1 RUNNING NATIVELY ON SNAPDRAGON X ELITE! 🔥 A massive Hackintosh breakthrough! macOS is now booting directly on a Lenovo Yoga Slim 7x with Snapdragon X Elite no VM, no Linux underneath.",
+      "url": "https://9to5mac.com/2026/12/14/hackintosh-running-macos-27-natively-on-a-lenovo-laptop-with-snapdragon-chip",
+      "source": "9to5Mac",
+      "published_at": "2026-12-14T12:58:17+00:00",
+      "category": "macos",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "iPad-Drawn Christmas Baubles Light Up Battersea Power Station",
+      "summary": "iPad-drawn Christmas baubles are now on display at Battersea Power Station in London. Designs submitted to Apple by people across the UK form the Christmas trees on the landmark's chimneys and wash towers.",
+      "url": "https://www.macrumors.com/2026/12/14/apple-battersea-projections-now-live-london",
+      "source": "MacRumors",
+      "published_at": "2026-12-14T12:49:15+00:00",
+      "category": "hardware",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "New Anime open-world detective action RPG 'Silver Palace' works on Linux",
+      "summary": "Silver Palace is another big open-world Anime RPG that just launched, and thankfully it appears to work just fine on Linux with Proton. Read the full article on GamingOnLinux .",
+      "url": "https://www.gamingonlinux.com/2026/12/new-anime-open-world-detective-action-rpg-silver-palace-works-on-linux",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-14T10:23:19+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Watch the iPhone Duo hit a million folds, screen still looking & feeling like new",
+      "summary": "There you go: one million folds […] Turning off the screen and shining his cell phone camera on the crease so we can see what condition it is in, it looks to me like it’s in pretty good condition.",
+      "url": "https://9to5mac.com/2026/12/14/watch-the-iphone-duo-hit-a-million-folds-still-looking-feeling-like-new",
+      "source": "9to5Mac",
+      "published_at": "2026-12-14T12:04:51+00:00",
+      "category": "hardware",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Vacuum Everything! is an upcoming cosy incremental game about a tiny robot vacuum",
+      "summary": "So that's who you play: Biscuit, a tiny robot vacuum who wakes up after 646 days to a house buried in dust. Vacuum Everything! is a cosy incremental game: suck up the dust, sell it at the dock, and spend the coins on stronger suction, wider brushes and helper drones.",
+      "url": "https://www.gamingonlinux.com/2026/12/vacuum-everything-is-an-upcoming-cosy-incremental-game-about-a-tiny-robot-vacuum",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-14T09:53:14+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Retro boomer shooter DUSK is getting co-op and VR support",
+      "summary": "The highly rated retro boomer shooter DUSK is set for online co-op (and bots) along with VR support getting teased for it. Announced as part of the 8 year anniversary, on top of the release window for Dungeons of DUSK .",
+      "url": "https://www.gamingonlinux.com/2026/12/retro-boomer-shooter-dusk-is-getting-co-op-and-vr-support",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-14T09:18:43+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+      "summary": "Large-scale autonomous formalisation raises an assurance question beyond proof correctness: whether intermediate formal objects represent the mathematics they are intended to capture. We present a semantic-fidelity audit of selected declarations from Anthropic's Lean formalisation of Fermat's Last Theorem.",
+      "url": "https://arxiv.org/abs/2612.17398",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-14T00:00:00-05:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "article_type": "research"
+    },
+    {
+      "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
+      "summary": "Retrieval-Augmented Generation (RAG) systems are commonly evaluated by retrieval performance and answer correctness, but a correct answer does not imply that a model can reliably produce citations that software can verify.",
+      "url": "https://arxiv.org/abs/2612.17422",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-14T00:00:00-05:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "article_type": "research"
+    },
+    {
+      "title": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
+      "summary": "Before a machine learning model can identify physical relaxation dynamics from frequency response measurements, it must separate intrinsic dissipation from boundary parasitics. Interpreting impedance spectroscopy has long required choosing between hypothesizing an equivalent circuit graph with non-convex parameter optimization, or inverting an ill-posed Fredholm integral equation for continuous relaxation spectra.",
+      "url": "https://arxiv.org/abs/2612.17425",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-14T00:00:00-05:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "article_type": "research"
+    },
+    {
+      "title": "Learning Reusable Partial-Order Skills from Agent Traces",
+      "summary": "Agent traces are sequential, but the procedures they record may allow alternative action orders, repetition, and repair. We introduce Reusable Partial-Order Skills (RPOS), a probabilistic model that jointly infers skill boundaries, assignments, and shared precedence constraints from action-labelled traces.",
+      "url": "https://arxiv.org/abs/2612.17451",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-14T00:00:00-05:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "article_type": "research"
+    }
+  ]
+}

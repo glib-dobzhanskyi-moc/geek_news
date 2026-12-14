@@ -1,15 +1,28 @@
 {
   "schema_version": 2,
-  "date": "2026-12-13",
-  "generated_at": "2026-12-13T20:05:39Z",
-  "count": 15,
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T13:38:01Z",
+  "count": 12,
   "articles": [
     {
-      "title": "Got the need for speed? Check out the Full Throttle Racing Bundle",
-      "summary": "The Full Throttle Racing Humble Bundle is live and with it some interesting racing games you can get for cheaps. As usual from GamingOnLinux - all the ratings and compatibility notes are in our handy table below.",
-      "url": "https://www.gamingonlinux.com/2026/12/got-the-need-for-speed-check-out-the-full-throttle-racing-bundle",
+      "title": "Haiku Activity & Contract Report, November 2026",
+      "summary": "This report covers hrev60317 through hrev60523. There was a Haiku coding sprint in Poland the first week of November; you can read all about it in PulkoMandy’s report .",
+      "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
+      "source": "Haiku Project",
+      "published_at": "2026-12-14T00:00:00-05:00",
+      "category": "open_source",
+      "tags": [
+        "haiku",
+        "operating-systems"
+      ],
+      "article_type": "technical_article"
+    },
+    {
+      "title": "FPS tower defense game with a PSX horror look 'MALMORT' should be on your radar",
+      "summary": "MALMORT is a fun discovery today, bridging the worlds of the PSX aesthetic with first-person action and tower defense all in one. Read the full article on GamingOnLinux .",
+      "url": "https://www.gamingonlinux.com/2026/12/fps-tower-defense-game-with-a-psx-horror-look-malmort-should-be-on-your-radar",
       "source": "GamingOnLinux",
-      "published_at": "2026-12-13T12:18:21+00:00",
+      "published_at": "2026-12-14T11:12:42+00:00",
       "category": "linux",
       "tags": [
         "linux-gaming",
@@ -18,37 +31,24 @@
       "article_type": "news"
     },
     {
-      "title": "Claude users’ biggest request is AI safety",
-      "summary": "Anthropic just released the results of a survey in which the company asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-13T19:33:17+00:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "models"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "OpenSCAD Generates a Printable Pet Palace",
-      "summary": "We know OpenSCAD isn’t for everyone. Expressing complex 3D designs with code is an acquired taste, to say the least. But if it clicks for you, OpenSCAD is an incredibly powerful tool.",
-      "url": "https://hackaday.com/2026/12/13/openscad-generates-a-printable-pet-palace",
-      "source": "Hackaday",
-      "published_at": "2026-12-13T18:00:37+00:00",
-      "category": "hardware",
-      "tags": [
-        "hardware",
-        "maker"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Apple planning multiple Apple Watch redesigns, watchOS ‘rethink’ in 2027: report",
-      "summary": "I’m told the company is preparing to shake up the Apple Watch — with full redesigns of the standard Series, Ultra and SE models all possibilities for 2027.",
-      "url": "https://9to5mac.com/2026/12/13/apple-watch-redesign-and-watchos-overhaul-rethink-next-year",
+      "title": "Hackintosh running macOS 27 natively on a Lenovo laptop with Snapdragon chip",
+      "summary": "🚨macOS 27.2.1 RUNNING NATIVELY ON SNAPDRAGON X ELITE! 🔥 A massive Hackintosh breakthrough! macOS is now booting directly on a Lenovo Yoga Slim 7x with Snapdragon X Elite no VM, no Linux underneath.",
+      "url": "https://9to5mac.com/2026/12/14/hackintosh-running-macos-27-natively-on-a-lenovo-laptop-with-snapdragon-chip",
       "source": "9to5Mac",
-      "published_at": "2026-12-13T15:24:39+00:00",
+      "published_at": "2026-12-14T12:58:17+00:00",
+      "category": "macos",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "iPad-Drawn Christmas Baubles Light Up Battersea Power Station",
+      "summary": "iPad-drawn Christmas baubles are now on display at Battersea Power Station in London. Designs submitted to Apple by people across the UK form the Christmas trees on the landmark's chimneys and wash towers.",
+      "url": "https://www.macrumors.com/2026/12/14/apple-battersea-projections-now-live-london",
+      "source": "MacRumors",
+      "published_at": "2026-12-14T12:49:15+00:00",
       "category": "hardware",
       "tags": [
         "apple",
@@ -57,38 +57,25 @@
       "article_type": "news"
     },
     {
-      "title": "How I’m setting up my Google Pixel to unplug for a week",
-      "summary": "By the time you’re reading this, I’m off to disconnect from the web for a week. Here’s how I’m setting up my Google Pixel 10 to help out with that.",
-      "url": "https://9to5google.com/2026/12/13/google-pixel-vacation-mode",
-      "source": "9to5Google",
-      "published_at": "2026-12-13T14:00:00+00:00",
-      "category": "android",
+      "title": "New Anime open-world detective action RPG 'Silver Palace' works on Linux",
+      "summary": "Silver Palace is another big open-world Anime RPG that just launched, and thankfully it appears to work just fine on Linux with Proton. Read the full article on GamingOnLinux .",
+      "url": "https://www.gamingonlinux.com/2026/12/new-anime-open-world-detective-action-rpg-silver-palace-works-on-linux",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-14T10:23:19+00:00",
+      "category": "linux",
       "tags": [
-        "android",
-        "google"
+        "linux-gaming",
+        "games"
       ],
       "article_type": "news"
     },
     {
-      "title": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
-      "summary": "Historian Mark Humphries tested the model on microfilm reels that were difficult to scan. In about 20 minutes, he says, Astra learned to control the scanner directly through its software using Computer Use.",
-      "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes",
-      "source": "The Decoder",
-      "published_at": "2026-12-13T14:35:39+00:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "models"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "iOS 28 Rumored to Revamp iPhone's Multitasking System",
-      "summary": "In his Power On newsletter today , Bloomberg 's Mark Gurman said Apple is working on a \"multitasking rethink\" for iOS 28 next year, but he did not provide any specific details.",
-      "url": "https://www.macrumors.com/2026/12/13/ios-28-multitasking-revamp-rumor",
-      "source": "MacRumors",
-      "published_at": "2026-12-13T15:26:17+00:00",
-      "category": "ios",
+      "title": "Watch the iPhone Duo hit a million folds, screen still looking & feeling like new",
+      "summary": "There you go: one million folds […] Turning off the screen and shining his cell phone camera on the crease so we can see what condition it is in, it looks to me like it’s in pretty good condition.",
+      "url": "https://9to5mac.com/2026/12/14/watch-the-iphone-duo-hit-a-million-folds-still-looking-feeling-like-new",
+      "source": "9to5Mac",
+      "published_at": "2026-12-14T12:04:51+00:00",
+      "category": "hardware",
       "tags": [
         "apple",
         "devices"
@@ -96,24 +83,11 @@
       "article_type": "news"
     },
     {
-      "title": "Commodore 128 Ship Tracker Learns ADS-B",
-      "summary": "A couple of months ago we first brought you word of AIS4CBM, a project to display real-time Automatic Identification System (AIS) data on the Commodore 128.",
-      "url": "https://hackaday.com/2026/12/13/commodore-128-ship-tracker-learns-ads-b",
-      "source": "Hackaday",
-      "published_at": "2026-12-13T12:00:28+00:00",
-      "category": "retro_computing",
-      "tags": [
-        "hardware",
-        "maker"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Three more Final Fantasy games arrive on GOG in the Preservation Program",
-      "summary": "Square Enix just added more Final Fantasy games on GOG and they've teamed up to put them into the GOG Preservation Program. Read the full article on GamingOnLinux .",
-      "url": "https://www.gamingonlinux.com/2026/12/three-more-final-fantasy-games-arrive-on-gog-in-the-preservation-program",
+      "title": "Vacuum Everything! is an upcoming cosy incremental game about a tiny robot vacuum",
+      "summary": "So that's who you play: Biscuit, a tiny robot vacuum who wakes up after 646 days to a house buried in dust. Vacuum Everything! is a cosy incremental game: suck up the dust, sell it at the dock, and spend the coins on stronger suction, wider brushes and helper drones.",
+      "url": "https://www.gamingonlinux.com/2026/12/vacuum-everything-is-an-upcoming-cosy-incremental-game-about-a-tiny-robot-vacuum",
       "source": "GamingOnLinux",
-      "published_at": "2026-12-11T10:51:05+00:00",
+      "published_at": "2026-12-14T09:53:14+00:00",
       "category": "linux",
       "tags": [
         "linux-gaming",
@@ -122,11 +96,11 @@
       "article_type": "news"
     },
     {
-      "title": "CloverPit VR announced bringing the viral slot machine nightmare to your eyes and hands",
-      "summary": "Oh no, this will be terrible for my free time. Viral slot machine nightmare CloverPit is getting a new CloverPit VR edition. Read the full article on GamingOnLinux .",
-      "url": "https://www.gamingonlinux.com/2026/12/cloverpit-vr-announced-bringing-the-viral-slot-machine-nightmare-to-your-eyes-and-hands",
+      "title": "Retro boomer shooter DUSK is getting co-op and VR support",
+      "summary": "The highly rated retro boomer shooter DUSK is set for online co-op (and bots) along with VR support getting teased for it. Announced as part of the 8 year anniversary, on top of the release window for Dungeons of DUSK .",
+      "url": "https://www.gamingonlinux.com/2026/12/retro-boomer-shooter-dusk-is-getting-co-op-and-vr-support",
       "source": "GamingOnLinux",
-      "published_at": "2026-12-11T10:38:49+00:00",
+      "published_at": "2026-12-14T09:18:43+00:00",
       "category": "linux",
       "tags": [
         "linux-gaming",
@@ -135,69 +109,56 @@
       "article_type": "news"
     },
     {
-      "title": "Occult roguelike roulette deckbuilder Teufelskreis gets a fresh trailer",
-      "summary": "Shown off recently in the Deutsche Indie Showcase, we get a fresh look at the occult roguelike roulette deckbuilder Teufelskreis. One to watch for sure, looks interesting!",
-      "url": "https://www.gamingonlinux.com/2026/12/occult-roguelike-roulette-deckbuilder-teufelskreis-gets-a-fresh-trailer",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-11T10:12:10+00:00",
-      "category": "linux",
+      "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+      "summary": "Large-scale autonomous formalisation raises an assurance question beyond proof correctness: whether intermediate formal objects represent the mathematics they are intended to capture. We present a semantic-fidelity audit of selected declarations from Anthropic's Lean formalisation of Fermat's Last Theorem.",
+      "url": "https://arxiv.org/abs/2612.17398",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-14T00:00:00-05:00",
+      "category": "ai",
       "tags": [
-        "linux-gaming",
-        "games"
+        "ai",
+        "research"
       ],
-      "article_type": "news"
+      "article_type": "research"
     },
     {
-      "title": "Debian 14 \"Forky\" Artwork Voting Underway",
-      "summary": "With the Debian 14 'Forky' release expected in 2027 and in advance of the upcoming but yet to be finalized freeze dates, Debian 14 artwork voting is now underway.",
-      "url": "https://www.phoronix.com/news/Debian-14-Artwork-Voting",
-      "source": "Phoronix",
-      "published_at": "2026-12-13T14:56:31-05:00",
-      "category": "linux",
+      "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
+      "summary": "Retrieval-Augmented Generation (RAG) systems are commonly evaluated by retrieval performance and answer correctness, but a correct answer does not imply that a model can reliably produce citations that software can verify.",
+      "url": "https://arxiv.org/abs/2612.17422",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-14T00:00:00-05:00",
+      "category": "ai",
       "tags": [
-        "linux",
-        "open-source"
+        "ai",
+        "research"
       ],
-      "article_type": "news"
+      "article_type": "research"
     },
     {
-      "title": "Ubuntu Studio’s lead quit – and took the website offline",
-      "summary": "The technical lead of Ubuntu Studio and Edubuntu has abruptly quit the Ubuntu project – and took one of the websites offline on his way out.",
-      "url": "https://www.omgubuntu.co.uk/2026/12/ubuntu-studio-edubuntu-lead-dev-quits",
-      "source": "OMG! Ubuntu",
-      "published_at": "2026-12-13T17:30:56+00:00",
-      "category": "linux",
+      "title": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
+      "summary": "Before a machine learning model can identify physical relaxation dynamics from frequency response measurements, it must separate intrinsic dissipation from boundary parasitics. Interpreting impedance spectroscopy has long required choosing between hypothesizing an equivalent circuit graph with non-convex parameter optimization, or inverting an ill-posed Fredholm integral equation for continuous relaxation spectra.",
+      "url": "https://arxiv.org/abs/2612.17425",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-14T00:00:00-05:00",
+      "category": "ai",
       "tags": [
-        "ubuntu",
-        "desktop"
+        "ai",
+        "research"
       ],
-      "article_type": "news"
+      "article_type": "research"
     },
     {
-      "title": "RADV Driver Lands Another Minor Ray-Tracing Optimization For Mesa 27.0",
-      "summary": "Merged this week to Mesa 27.0 Git by Konstantin Seurer of Valve's Linux graphics driver team was yet another optimization to benefit RADV Vulkan ray-tracing performance on this open-source driver.",
-      "url": "https://www.phoronix.com/news/RADV-Minor-RT-Mesa-27.0",
-      "source": "Phoronix",
-      "published_at": "2026-12-13T06:39:30-05:00",
-      "category": "linux",
+      "title": "Learning Reusable Partial-Order Skills from Agent Traces",
+      "summary": "Agent traces are sequential, but the procedures they record may allow alternative action orders, repetition, and repair. We introduce Reusable Partial-Order Skills (RPOS), a probabilistic model that jointly infers skill boundaries, assignments, and shared precedence constraints from action-labelled traces.",
+      "url": "https://arxiv.org/abs/2612.17451",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-14T00:00:00-05:00",
+      "category": "ai",
       "tags": [
-        "linux",
-        "open-source"
+        "ai",
+        "research"
       ],
-      "article_type": "news"
-    },
-    {
-      "title": "A Linux to-do app that syncs with Google Tasks (if you want to)",
-      "summary": "If you use Google Tasks to keep on top of your to-dos but you’d like to be able to add, edit and manage them from a desktop app, GTasks is worth a look.",
-      "url": "https://www.omgubuntu.co.uk/2026/12/gtasks-linux-google-tasks",
-      "source": "OMG! Ubuntu",
-      "published_at": "2026-12-13T02:08:06+00:00",
-      "category": "linux",
-      "tags": [
-        "ubuntu",
-        "desktop"
-      ],
-      "article_type": "news"
+      "article_type": "research"
     }
   ]
 }
