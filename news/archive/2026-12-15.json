@@ -1,55 +1,67 @@
 {
   "schema_version": 2,
   "date": "2026-12-15",
-  "generated_at": "2026-12-14T22:58:27Z",
-  "count": 14,
+  "generated_at": "2026-12-15T19:16:17Z",
+  "count": 30,
   "articles": [
     {
-      "title": "Safari in iOS 27.3 Can Tell Websites Not to Sell Your Data",
-      "summary": "When the setting is turned on, Safari tells every website you visit not to sell or share your data, and it's supposed to prevent you from having to opt out of sharing personal information on every site individually.",
-      "url": "https://www.macrumors.com/2026/12/14/ios-27-3-global-privacy-control",
-      "source": "MacRumors",
-      "published_at": "2026-12-14T22:50:55+00:00",
-      "category": "ios",
+      "title": "Garry's Mod successor s&box is now completely free to play",
+      "summary": "Coming in hot with a proper sandbox mode like the classic Garry's Mod, Facepunch just put the successor s&box as free to play. Permanently that is, not some free trial or free weekend type of thing.",
+      "url": "https://www.gamingonlinux.com/2026/12/garrys-mod-successor-sandbox-is-now-free-to-play",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-15T16:56:12+00:00",
+      "category": "linux",
       "tags": [
-        "apple",
-        "devices"
+        "linux-gaming",
+        "games"
       ],
       "article_type": "news"
     },
     {
-      "title": "Gemini for iPhone Gets an Agent That Shops, Calls Businesses, and More",
-      "summary": "Google today added agentic capabilities to its Gemini iOS app, introducing an agent that it says is \"personal, proactive, and powerful\" for getting more done.",
-      "url": "https://www.macrumors.com/2026/12/14/gemini-ios-agent",
-      "source": "MacRumors",
-      "published_at": "2026-12-14T21:55:28+00:00",
-      "category": "hardware",
+      "title": "How Kotlin developers are using AI today",
+      "summary": "What 623 developers told us about AI-assisted workflows, the quality of AI-generated Kotlin code, and Kotlin’s role in the age of agents AI coding tools have already become the new norm for many.",
+      "url": "https://blog.jetbrains.com/kotlin/2026/12/how-kotlin-developers-are-using-ai-today",
+      "source": "Kotlin Blog",
+      "published_at": "2026-12-15T17:57:42+00:00",
+      "category": "programming",
       "tags": [
-        "apple",
-        "devices",
+        "kotlin",
+        "programming"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Deepseek's newest model beat rivals on hacking performance and price",
+      "summary": "Deepseek's new model is a good hacker. The new open-weights model, Deepseek V4.1 Flash 1214 , ranks first among the 20 configurations Blackbox Arena tested .",
+      "url": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price",
+      "source": "The Decoder",
+      "published_at": "2026-12-15T18:47:30+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
         "models"
       ],
       "article_type": "news"
     },
     {
-      "title": "Retro boomer shooter DUSK is getting co-op and VR support",
-      "summary": "The highly rated retro boomer shooter DUSK is set for online co-op (and bots) along with VR support getting teased for it. Announced as part of the 8 year anniversary, on top of the release window for Dungeons of DUSK .",
-      "url": "https://www.gamingonlinux.com/2026/12/retro-boomer-shooter-dusk-is-getting-co-op-and-vr-support",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-14T09:18:43+00:00",
-      "category": "linux",
+      "title": "Analogue Releases Universal SNt and MSg Firmware Updates",
+      "summary": "The answer appears to be yes! Both the Super Nt and Mega Sg received firmware updates today, and a separate day one patch for the wireless controller hardware in the Plus revisions—named the Plus Controller Firmware —accompanies them.",
+      "url": "https://retrorgb.com/analogue-updates-snt-msg-firmware.html",
+      "source": "RetroRGB",
+      "published_at": "2026-12-15T17:52:10+00:00",
+      "category": "retro_gaming",
       "tags": [
-        "linux-gaming",
-        "games"
+        "retro",
+        "gaming"
       ],
       "article_type": "news"
     },
     {
-      "title": "Apple Shares 10 Things to Try With Siri AI in iOS 27.3",
-      "summary": "Today's iOS 27.3, iPadOS 27.3, and macOS 27.3 updates add new Siri AI app features, allowing ‌Siri‌ to do more in and across apps. ‌Siri‌ can manage large numbers of files or photos, access health data, organize emails, and much more.",
-      "url": "https://www.macrumors.com/2026/12/14/apple-siri-ai-10-suggestions",
-      "source": "MacRumors",
-      "published_at": "2026-12-14T19:29:22+00:00",
+      "title": "iOS 27.4 expands Siri AI voice customization to more users",
+      "summary": "When iOS 27 launched, it introduced a new ‘expressive voices’ feature for Siri AI that was initially available only in English for American and British voices.",
+      "url": "https://9to5mac.com/2026/12/15/ios-27-4-expands-siri-ai-voice-customization-to-more-users",
+      "source": "9to5Mac",
+      "published_at": "2026-12-15T19:15:30+00:00",
       "category": "ios",
       "tags": [
         "apple",
@@ -58,11 +70,271 @@
       "article_type": "news"
     },
     {
-      "title": "MagSafe Monday: Casely MagWallet and matching case are a fun stocking stuffer for iPhone owners",
-      "summary": "The Casely MagWallet is a simple, slim MagSafe wallet with an awesome design that actually stands out, and it would make a great stocking stuffer this Christmas.",
-      "url": "https://9to5mac.com/2026/12/14/magsafe-monday-casely-magwallet-and-matching-case-are-a-fun-stocking-stuffer-for-iphone-owners",
+      "title": "Google Fi network switching rolls out on Pixel 9 or newer",
+      "summary": "Fi Wireless now has a “Secondary network” in addition to the “Primary network” (T-Mobile). Google is not officially sharing who the new partner is, but people have used network tools to determine that it’s Verizon.",
+      "url": "https://9to5google.com/2026/12/15/google-fi-networking-switching-pixel",
+      "source": "9to5Google",
+      "published_at": "2026-12-15T19:11:39+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "iOS 27.4 Beta Adds Image Search to Safari",
+      "summary": "The first betas of iOS 27.4 and iPadOS 27.4 introduce an Image Search feature in Safari, with photos and files automatically uploaded to Google or your search engine of choice.",
+      "url": "https://www.macrumors.com/2026/12/15/ios-27-4-safari-image-search",
+      "source": "MacRumors",
+      "published_at": "2026-12-15T18:50:32+00:00",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "MicroProse announced Wide Dark, an ambitious single-player space sandbox",
+      "summary": "MicroProse have been picking up some interesting games to publish, with the latest being Wide Dark, an ambitious single-player space sandbox. I absolutely love the chunky look of this, seems like they really nailed the early sci-fi vibe from it.",
+      "url": "https://www.gamingonlinux.com/2026/12/microprose-announced-wide-dark-an-ambitious-single-player-space-sandbox",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-15T12:05:35+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "A more helpful creative agent in Google Flow",
+      "summary": "Your agent in Google Flow can now tackle longer, multi-step production work, helping you build your plan and create visuals, voiceovers, and music while keeping every creative decision in your hands.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+      "source": "Google AI Blog",
+      "published_at": "2026-12-15T18:00:00+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "OSSC: Time Base Correction Firmware",
+      "summary": "Unfortunately I haven’t had time to personally test this yet. Which is disappointing, as I loved Manfredi90’s downscaling firmware , as well as the Composite/S-Video firmware …and even the 540p HD CRT downscaling firmware !",
+      "url": "https://retrorgb.com/ossc-time-base-correction-firmware.html",
+      "source": "RetroRGB",
+      "published_at": "2026-12-15T14:32:19+00:00",
+      "category": "retro_gaming",
+      "tags": [
+        "retro",
+        "gaming"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Apple Releases First macOS Golden Gate 27.4 Beta",
+      "summary": "Apple today seeded the first beta of a new macOS Golden Gate 27.4 update to developers. The beta comes a day after the launch of macOS Golden Gate 27.3 .",
+      "url": "https://www.macrumors.com/2026/12/15/apple-first-macos-golden-gate-27-4-beta",
+      "source": "MacRumors",
+      "published_at": "2026-12-15T18:07:52+00:00",
+      "category": "macos",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "We Need More GUTS is an amusing looking online co-op horror-comedy about taking a giant apart",
+      "summary": "In most co-op scavenging games, the big monster is something you run from. In We Need More GUTS, it's what you came for. Dave adapts to every limb he loses; take a leg and he hops, take both and he crawls, so the fight keeps changing until there's nothing left of him to take.",
+      "url": "https://www.gamingonlinux.com/2026/12/we-need-more-guts-is-an-amusing-looking-online-co-op-horror-comedy-about-taking-a-giant-apart",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-15T09:54:18+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Python 3.16.0 alpha 3 is now available",
+      "summary": "Python 3.16.0a3 is the third of seven planned alphas (and if everything goes to plan, the last Python 3.16 release of 2026!). It includes new features, bug fixes, and performance improvements to test.",
+      "url": "https://blog.python.org/2026/12/python-3160-alpha-3-is-now-available",
+      "source": "Python Insider",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "category": "programming",
+      "tags": [
+        "python",
+        "language"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "summary": "From a formally verified quantum proof and faster open-source simulators to complex protein structures and wet-lab enzyme design, see how Gemini 4 and Google Antigravity are helping scientists make discoveries more quickly.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
+      "source": "Google AI Blog",
+      "published_at": "2026-12-15T17:30:00+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "MDFourier for DOS",
+      "summary": "Artemio has just ported his MDFourier audio preservation project to both DOS and Windows. This will allow people to take exact measurements of original sound cards on retro PC’s and use that data to emulate the sound more accurately.",
+      "url": "https://retrorgb.com/mdfourier-for-dos.html",
+      "source": "RetroRGB",
+      "published_at": "2026-12-15T14:14:02+00:00",
+      "category": "retro_gaming",
+      "tags": [
+        "retro",
+        "gaming"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "First macOS Sequoia 15.8.5 and macOS Tahoe 26.7.5 RCs rolling out",
+      "summary": "After releasing macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, and macOS 27.3 Golden Gate yesterday, Apple is now rolling out the first RCs for macOS Sequoia 15.8.5 and macOS Tahoe 26.7.5, as well as macOS 27.4 beta 1.",
+      "url": "https://9to5mac.com/2026/12/15/first-macos-sequoia-15-8-5-and-macos-tahoe-26-7-5-rcs-rolling-out",
       "source": "9to5Mac",
-      "published_at": "2026-12-14T19:11:00+00:00",
+      "published_at": "2026-12-15T18:20:49+00:00",
+      "category": "macos",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Compose Previews, Crashlytics signals, profiling, and 40+ skills — what's new in Android CLI and skills",
+      "summary": "We've also expanded our Android skills repository to over 40 skills, and have two spotlights highlighting our new Compose Performance skill and a walkthrough of the Play Policy Insights skill to help you learn more.",
+      "url": "https://developer.android.com/blog/posts/android-cli-skills-compose-previews-crashlytics-profiling",
+      "source": "Android Developers",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "developers"
+      ],
+      "article_type": "technical_article"
+    },
+    {
+      "title": "First iOS 27.4 Beta Now Available",
+      "summary": "Apple today seeded the first betas of upcoming iOS 27.4 and iPadOS 27.4 updates to developers for testing purposes. The betas come a day after Apple released iOS 27.3 and iPadOS 27.3 .",
+      "url": "https://www.macrumors.com/2026/12/15/first-ios-27-4-beta-now-available",
+      "source": "MacRumors",
+      "published_at": "2026-12-15T18:07:13+00:00",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Deal with a cursed presence bleeding through VHS tapes in Shuttered: The Lost Tape",
+      "summary": "Coming from the developers at MorseTeam, Shuttered: The Lost Tape has you following the hum of a mysterious VHS tape that leads you to a house you once knew.",
+      "url": "https://www.gamingonlinux.com/2026/12/deal-with-a-cursed-presence-bleeding-through-vhs-tapes-in-shuttered-the-lost-tape",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-15T09:35:40+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1.",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
+      "source": "GitHub AI",
+      "published_at": "2026-12-15T16:00:00+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "developer-tools"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Apple releases macOS 27.4 beta 1 for developers, here’s what to expect",
+      "summary": "Fresh off the release of macOS 27.3, Apple is now rolling out macOS 27.4 beta 1, along with the first betas of the other 27.4 systems.",
+      "url": "https://9to5mac.com/2026/12/15/apple-releases-macos-27-4-beta-1-for-developers-heres-what-to-expect",
+      "source": "9to5Mac",
+      "published_at": "2026-12-15T18:07:20+00:00",
+      "category": "macos",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Catching Jetpack Compose performance gotchas with your AI coding agent",
+      "summary": "To see how the skill holds up on a real codebase, we tested it on Androidify , our open-source Compose sample app. Androidify was built to showcase modern Compose patterns and already ships with R8, Baseline Profiles, and Modifier.Node custom modifiers, so we wanted to see what the agent would still uncover.",
+      "url": "https://developer.android.com/blog/posts/jetpack-compose-performance-skill-ai-agent",
+      "source": "Android Developers",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "developers"
+      ],
+      "article_type": "technical_article"
+    },
+    {
+      "title": "How TV Manufacturers are Detecting TV Reviewers",
+      "summary": "It’s no surprise that manufacturers love to have their product shine in a review, but to go a step beyond merely sending so-called ‘golden samples’ and actively cheating on the tests is a whole other kettle of fish.",
+      "url": "https://hackaday.com/2026/12/15/how-tv-manufacturers-are-detecting-tv-reviewers",
+      "source": "Hackaday",
+      "published_at": "2026-12-15T18:00:00+00:00",
+      "category": "hardware",
+      "tags": [
+        "hardware",
+        "maker"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "How scientists really use AI, according to new data",
+      "summary": "Scientific discovery is one of the primary drivers of long-term economic growth. While there continues to be a great deal of excitement — and concern — about how AI will impact science, we’ve had limited data available to better understand how researchers are actually using these tools.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
+      "source": "Google AI Blog",
+      "published_at": "2026-12-15T15:00:00+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Copilot Automations: easier sharing and new tools",
+      "summary": "You can now copy automations between repositories and share them with others using a link. Automations can also work with issue and pull request artifacts and switch between branches.",
+      "url": "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-15T15:42:40+00:00",
+      "category": "agent_tools",
+      "tags": [
+        "github",
+        "developer-tools"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Apple Already Testing 20th-Anniversary iPhone With Ceramic Parts",
+      "summary": "Apple has already assembled test units of its 20th-anniversary iPhone featuring ceramic internal components, according to the Chinese leaker known as \" Fixed Focus Digital .\"",
+      "url": "https://www.macrumors.com/2026/12/15/apple-testing-anniversary-iphone-with-ceramic",
+      "source": "MacRumors",
+      "published_at": "2026-12-15T17:05:23+00:00",
       "category": "hardware",
       "tags": [
         "apple",
@@ -71,115 +343,50 @@
       "article_type": "news"
     },
     {
-      "title": "Dungeons of DUSK comes to Early Access in February 2027",
-      "summary": "Dungeons of DUSK, a classic turn based dungeon crawling RPG set between episodes of the popular FPS DUSK, is set to arrive in February 2027.",
-      "url": "https://www.gamingonlinux.com/2026/12/dungeons-of-dusk-comes-to-early-access-in-february-2027",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-14T09:12:30+00:00",
+      "title": "3 things we learned from 60 million AI interactions",
+      "summary": "Our latest AI & Economy ATLAS report analyzes 60 million de-identified interactions to show how AI is reshaping tasks at work, helping families at home, and adapting to local economies.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026",
+      "source": "Google AI Blog",
+      "published_at": "2026-12-15T14:00:00+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "GitHub Noodles is in technical preview",
+      "summary": "GitHub became the system of record for code through commits, pull requests, reviews, and checks. Those primitives gave teams a shared way to trust software together.",
+      "url": "https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-15T15:42:40+00:00",
+      "category": "agent_tools",
+      "tags": [
+        "github",
+        "developer-tools"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Firefox makes it easier to switch to DEB from Snap on Ubuntu",
+      "summary": "Mozilla’s new command line script it makes installing Firefox on Linux easier – including for Ubuntu users who want to run a DEB version, not Snap .",
+      "url": "https://www.omgubuntu.co.uk/2026/12/firefox-install-script-linux",
+      "source": "OMG! Ubuntu",
+      "published_at": "2026-12-15T16:32:45+00:00",
       "category": "linux",
       "tags": [
-        "linux-gaming",
-        "games"
+        "ubuntu",
+        "desktop"
       ],
       "article_type": "news"
     },
     {
-      "title": "Open source evolution sim 'Thrive' 2.0 brings the completed Multicellular Stage",
-      "summary": "The Multicellular Stage is now considered ready in Thrive, the open source evolution sim with a focus on the science behind life. I think it's really cool, and shows an interesting level of simulation with Godot Engine.",
-      "url": "https://www.gamingonlinux.com/2026/12/open-source-evolution-sim-thrive-2-0-brings-the-completed-multicellular-stage",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-14T09:06:08+00:00",
-      "category": "linux",
-      "tags": [
-        "linux-gaming",
-        "games"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Here are Apple’s full iOS 27.3 release notes for iPhone",
-      "summary": "Apple has released iOS 27.3 for iPhone with a redesigned Health app, Vertical Tabs in Safari, and a long list of new tricks for Siri AI.",
-      "url": "https://9to5mac.com/2026/12/14/ios-27-3-release-notes",
-      "source": "9to5Mac",
-      "published_at": "2026-12-14T18:25:43+00:00",
-      "category": "ios",
-      "tags": [
-        "apple",
-        "devices"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Extraction shooter ZERO Sievert gets 4 player online co-op",
-      "summary": "Already a damn good game, ZERO Sievert is now even better with a free expansion bringing in 4 player online co-op. Even though work is going on for a sequel, they're still not done with this one yet.",
-      "url": "https://www.gamingonlinux.com/2026/12/extraction-shooter-zero-sievert-gets-4-player-online-co-op",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-14T08:56:52+00:00",
-      "category": "linux",
-      "tags": [
-        "linux-gaming",
-        "games"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Learning Reusable Partial-Order Skills from Agent Traces",
-      "summary": "Agent traces are sequential, but the procedures they record may allow alternative action orders, repetition, and repair. We introduce Reusable Partial-Order Skills (RPOS), a probabilistic model that jointly infers skill boundaries, assignments, and shared precedence constraints from action-labelled traces.",
-      "url": "https://arxiv.org/abs/2612.17451",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-14T00:00:00-05:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "research"
-      ],
-      "article_type": "research"
-    },
-    {
-      "title": "Who Said What? Decomposing Modality Information in Multimodal Chain of Thought",
-      "summary": "Multimodal large language models (MLLMs) exhibit strong reasoning capabilities, yet the relationship between their internal reasoning processes and explicit chains of thought remains unclear. In particular, it is difficult to determine whether a model's verbalized reasoning about a modality reflects genuine dependence on information from that modality.",
-      "url": "https://arxiv.org/abs/2612.17452",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-14T00:00:00-05:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "research"
-      ],
-      "article_type": "research"
-    },
-    {
-      "title": "OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants",
-      "summary": "Long-horizon interactive assistants must repeatedly reason over audiovisual experiences that accumulate beyond finite context windows. Existing memory methods often prioritize visual observations and speech transcripts, underrepresenting richer auditory cues.",
-      "url": "https://arxiv.org/abs/2612.17453",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-14T00:00:00-05:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "research"
-      ],
-      "article_type": "research"
-    },
-    {
-      "title": "When Should Agents Build Reusable Tools?",
-      "summary": "Modern agents can improve over time by turning solved tasks into persistent reusable tools, but building such capabilities requires an upfront investment that may not pay off.",
-      "url": "https://arxiv.org/abs/2612.17463",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-14T00:00:00-05:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "research"
-      ],
-      "article_type": "research"
-    },
-    {
-      "title": "Snapdragon X2 Elite Extreme Linux Performance Shines With The ASUS Zenbook A16",
-      "summary": "This ASUS ZenbooK A16 Linux experience was much smoother than what I found with the Snapdragon X1 Elite with the Acer Swift 14 AI laptop (SF14-11T-X3RZ).",
-      "url": "https://www.phoronix.com/review/zenbook-a16-snapdragon-x2-elite",
+      "title": "RADV Sees A Nice Performance Boost For VirtIO Usage With Few Lines Of Code",
+      "summary": "For those making use of the Radeon RADV Vulkan driver in VMs with VirtIO, there is a nice performance optimization merged today for Mesa 27.0.",
+      "url": "https://www.phoronix.com/news/RADV-VirtIO-More-2026-Perf",
       "source": "Phoronix",
-      "published_at": "2026-12-14T16:56:02-05:00",
+      "published_at": "2026-12-15T09:38:00-05:00",
       "category": "linux",
       "tags": [
         "linux",
