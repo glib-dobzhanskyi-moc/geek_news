@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T00:45:33Z",
-  "count": 24,
+  "generated_at": "2026-12-16T01:23:20Z",
+  "count": 25,
   "articles": [
     {
       "title": "Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET",
@@ -27,6 +27,19 @@
       "tags": [
         "ai",
         "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Android 18 Beta features get server-side rollouts: Lockscreen app shortcuts, notification badges",
+      "summary": "With the Android 18 Beta , Google is leveraging feature flags to roll out new features, including app shortcuts on your lockscreen and notification number badges.",
+      "url": "https://9to5google.com/2026/12/15/android-18-beta-features-rollout",
+      "source": "9to5Google",
+      "published_at": "2026-12-16T00:59:00+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
       ],
       "article_type": "news"
     },
@@ -57,19 +70,6 @@
       "article_type": "news"
     },
     {
-      "title": "Someone put Android XR on an HTC Vive headset and I have a lot of questions",
-      "summary": "You’d never know the HTC Vive XR Elite came out nearly four years ago by the looks of it, but one enthusiastic owner spent a lot of time reverse engineering Android XR to run on the older standalone VR headset.",
-      "url": "https://9to5google.com/2026/12/15/someone-put-android-xr-on-an-htc-vive-headset-and-i-have-a-lot-of-questions",
-      "source": "9to5Google",
-      "published_at": "2026-12-15T21:12:44+00:00",
-      "category": "android",
-      "tags": [
-        "android",
-        "google"
-      ],
-      "article_type": "news"
-    },
-    {
       "title": "Google opens background Computer Use to free Gemini Mac users",
       "summary": "Google has announced four free updates for its Gemini apps on Mac and Windows. On the Mac, Computer Use is now available to free accounts, too, Google says.",
       "url": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users",
@@ -83,17 +83,30 @@
       "article_type": "news"
     },
     {
-      "title": "Claude Code v2.1.348",
-      "summary": "Added keys to select text and open links in fullscreen mode: Shift+Left at an empty prompt shows a cursor to select from, and Ctrl+] opens the link under it.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
-      "source": "Claude Code",
-      "published_at": "2026-12-15T20:07:02+00:00",
+      "title": "datasette-agent-sandbox-sprites 0.1a0",
+      "summary": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 .",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites",
+      "source": "Simon Willison",
+      "published_at": "2026-12-15T22:58:14+00:00",
       "category": "agent_tools",
       "tags": [
-        "claude-code",
-        "ai-coding"
+        "ai",
+        "developer-tools"
       ],
-      "article_type": "release"
+      "article_type": "technical_article"
+    },
+    {
+      "title": "Someone put Android XR on an HTC Vive headset and I have a lot of questions",
+      "summary": "You’d never know the HTC Vive XR Elite came out nearly four years ago by the looks of it, but one enthusiastic owner spent a lot of time reverse engineering Android XR to run on the older standalone VR headset.",
+      "url": "https://9to5google.com/2026/12/15/someone-put-android-xr-on-an-htc-vive-headset-and-i-have-a-lot-of-questions",
+      "source": "9to5Google",
+      "published_at": "2026-12-15T21:12:44+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
     },
     {
       "title": "Tiny BASIC For Arduino Goes To ‘Hello World’ in a Flash",
@@ -161,6 +174,19 @@
       "article_type": "news"
     },
     {
+      "title": "Claude Code v2.1.348",
+      "summary": "Added keys to select text and open links in fullscreen mode: Shift+Left at an empty prompt shows a cursor to select from, and Ctrl+] opens the link under it.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
+      "source": "Claude Code",
+      "published_at": "2026-12-15T20:07:02+00:00",
+      "category": "agent_tools",
+      "tags": [
+        "claude-code",
+        "ai-coding"
+      ],
+      "article_type": "release"
+    },
+    {
       "title": "Stormin' About is a hilarious looking co-op game about storm chasing",
       "summary": "What exactly is it? A chaotic, physics-driven co-op storm-chasing game for up to four players. Stormin' About sees you and your crew pile into Grandma's van, chase down tornadoes and capture footage worth selling.",
       "url": "https://www.gamingonlinux.com/2026/12/stormin-about-is-a-hilarious-looking-co-op-game-about-storm-chasing",
@@ -198,19 +224,6 @@
         "games"
       ],
       "article_type": "news"
-    },
-    {
-      "title": "Introducing the Refreshed AndroidX Biometric Libraries: Built for Jetpack Compose and Modern Android",
-      "summary": "Today, we are thrilled to announce the release of the refreshed AndroidX Biometric (version 1.4.0) and the brand-new AndroidX Biometric Compose (version 1.4.0) libraries, redesigned from the ground up for modern Android app development.",
-      "url": "https://developer.android.com/blog/posts/androidx-biometric-libraries-jetpack-compose-android",
-      "source": "Android Developers",
-      "published_at": "2026-12-15T00:00:00+00:00",
-      "category": "android",
-      "tags": [
-        "android",
-        "developers"
-      ],
-      "article_type": "technical_article"
     },
     {
       "title": "Castle climbing intense bullet heaven Midnight Horde arrives in February 2027",
