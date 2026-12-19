@@ -1,15 +1,15 @@
 {
   "schema_version": 2,
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18T04:55:16Z",
-  "count": 28,
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T04:47:51Z",
+  "count": 26,
   "articles": [
     {
-      "title": "The GOG Preservation Program expands with lots of classics like Krush Kill 'N Destroy Xtreme",
-      "summary": "The GOG Preservation Program has been expanded with 20+ more games, keeping them easily accessible and updated to keep working. Read the full article on GamingOnLinux .",
-      "url": "https://www.gamingonlinux.com/2026/12/the-gog-preservation-program-expands-with-lots-of-classics-like-krush-kill-n-destroy-xtreme",
+      "title": "Linux Mint 27 \"Adrien\" released with full Wayland support",
+      "summary": "Linux Mint 27 \"Adrien\" is officially out now. Based on Ubuntu 26.04 LTS and shipping with Linux kernel 7.0, it's ready for everyone. Read the full article on GamingOnLinux .",
+      "url": "https://www.gamingonlinux.com/2026/12/linux-mint-27-adrien-released-with-full-wayland-support",
       "source": "GamingOnLinux",
-      "published_at": "2026-12-17T15:34:40+00:00",
+      "published_at": "2026-12-18T13:18:14+00:00",
       "category": "linux",
       "tags": [
         "linux-gaming",
@@ -18,11 +18,11 @@
       "article_type": "news"
     },
     {
-      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-      "summary": "Mira Murati wants to be known for doing what she says she’ll do. On that front, her company, Thinking Machines Lab (TML), just fulfilled a small promise made in spring by releasing a limited public preview of its real-time AI model.",
-      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-18T01:32:25+00:00",
+      "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
+      "summary": "Google has launched Gemini Helium, a faster, cheaper AI model for coding, routine workflows, and AI agents that work in parallel. At its highest reasoning setting, Helium matches Claude Opus 5.5 on the Artificial Analysis Intelligence Index at about a third of the cost.",
+      "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents",
+      "source": "The Decoder",
+      "published_at": "2026-12-18T18:34:29+00:00",
       "category": "ai",
       "tags": [
         "ai",
@@ -31,11 +31,11 @@
       "article_type": "news"
     },
     {
-      "title": "Claude Code v2.1.352",
-      "summary": "Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment , each finding goes to its own branch's pull request.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+      "title": "Claude Code v2.1.353",
+      "summary": "Added image thumbnails to the fullscreen transcript in Ghostty and kitty, except on third-party providers; click to enlarge, or set CLAUDE_CODE_IMAGE_THUMBNAILS=0 to turn them off.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
       "source": "Claude Code",
-      "published_at": "2026-12-17T18:35:15+00:00",
+      "published_at": "2026-12-18T20:34:55+00:00",
       "category": "agent_tools",
       "tags": [
         "claude-code",
@@ -44,11 +44,11 @@
       "article_type": "release"
     },
     {
-      "title": "OLED iPad Mini Teardown Reveals Smaller Battery, Easier Repairs",
-      "summary": "What Apple Changed Inside the 2026 iPad mini iFixit Watch on YouTube Aside from an all-new ‌OLED‌ display panel and an acoustic display, the new ‌iPad mini‌ is easier to repair.",
-      "url": "https://www.macrumors.com/2026/12/17/oled-ipad-mini-teardown",
-      "source": "MacRumors",
-      "published_at": "2026-12-18T03:18:29+00:00",
+      "title": "Just saw Avengers: Doomsday? Here’s how to read Secret Wars on iPhone and iPad",
+      "summary": "Just saw Avengers: Doomsday? Find out how to read Secret Wars on iPhone and iPad, borrow all nine issues for free, or get Marvel’s $3 deal.",
+      "url": "https://9to5mac.com/2026/12/18/avengers-doomsday-read-secret-wars-iphone-ipad",
+      "source": "9to5Mac",
+      "published_at": "2026-12-19T04:00:00+00:00",
       "category": "hardware",
       "tags": [
         "apple",
@@ -57,156 +57,24 @@
       "article_type": "news"
     },
     {
-      "title": "OpenAI rolls out its first ChatGPT app for Apple Watch with Dots support",
-      "summary": "OpenAI is rolling out its first ChatGPT app for Apple Watch. You can now reach your Dot from your watch face or your Mac’s menu bar.",
-      "url": "https://9to5mac.com/2026/12/17/chatgpt-apple-watch-dots-mac-menu-bar",
-      "source": "9to5Mac",
-      "published_at": "2026-12-18T02:58:07+00:00",
+      "title": "Using Crystallography to See How Light-Sensitive Proteins Work",
+      "summary": "Light-sensitive proteins like cryptochromes are found throughout plants and animals where they play a role in such fundamental functions like determining when to start flowering and the circadian rhythm.",
+      "url": "https://hackaday.com/2026/12/18/using-crystallography-to-see-how-light-sensitive-proteins-work",
+      "source": "Hackaday",
+      "published_at": "2026-12-19T03:00:00+00:00",
       "category": "hardware",
       "tags": [
-        "apple",
-        "devices"
+        "hardware",
+        "maker"
       ],
       "article_type": "news"
     },
     {
-      "title": "Upgrading the Steam Machine to 2TB - surgery completed",
-      "summary": "I got a bit annoyed with only having 512GB on my Steam Machine, so I decided to see how difficult it would be to bump it up to 2TB.",
-      "url": "https://www.gamingonlinux.com/2026/12/upgrading-the-steam-machine-to-2tb-surgery-completed",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-17T15:23:46+00:00",
-      "category": "linux",
-      "tags": [
-        "linux-gaming",
-        "games",
-        "steam"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-      "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable.",
-      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
-      "source": "GitHub AI",
-      "published_at": "2026-12-17T23:34:10+00:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "developer-tools",
-        "models"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "iOS 27.4 changes, Vision Pro stock dwindles, Apple Home Collection hands-on",
-      "summary": "Benjamin and Chance talk about what’s new in iOS 27.3, and the start of the 27.4 beta train. Bloomberg reports Vision Pro stock is dwindling, suggesting the end is near for Apple’s first headset.",
-      "url": "https://9to5mac.com/2026/12/17/happy-hour-621",
-      "source": "9to5Mac",
-      "published_at": "2026-12-17T22:01:11+00:00",
-      "category": "ios",
-      "tags": [
-        "apple",
-        "devices"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Here’s everything new in Android 18 Beta 2 [Gallery]",
-      "summary": "Over the coming hours, we’ll dive into all of Android 18 Beta 2’s new features and every single change. (The newest updates will be at the top of this list.",
-      "url": "https://9to5google.com/2026/12/17/android-18-beta-2-everything-new",
+      "title": "How to enable the Gemini app’s deeper Google Messages integration on Android",
+      "summary": "This new integration can “pull details from your texts” and “catch you up on chats.” Your message history becomes a corpus of information for Gemini to use, like data in Gmail, Google Calendar, or Keep.",
+      "url": "https://9to5google.com/2026/12/18/gemini-integration-google-messages-android",
       "source": "9to5Google",
-      "published_at": "2026-12-17T21:54:20+00:00",
-      "category": "android",
-      "tags": [
-        "android",
-        "google"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Glory On Pluto is pure incremental space chaos with a new must-try demo and release date",
-      "summary": "Here's some about it anyway though - Glory on Pluto is an incremental space rocket management roguelite where you build and manage your engine and synergise unique items to power your journey all the way to Pluto.",
-      "url": "https://www.gamingonlinux.com/2026/12/glory-on-pluto-is-pure-incremental-space-chaos-with-a-new-must-try-demo-and-release-date",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-17T10:53:50+00:00",
-      "category": "linux",
-      "tags": [
-        "linux-gaming",
-        "games"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Claude's new Quick Write feature lets you dictate into almost any desktop app",
-      "summary": "Anthropic has launched \"Quick Write,\" a new dictation feature for Claude's desktop app, in beta. On Mac, Windows, and Linux, users can dictate directly into almost any app or website using a keyboard shortcut.",
-      "url": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app",
-      "source": "The Decoder",
-      "published_at": "2026-12-17T20:02:05+00:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "models"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Android 18 Beta 2 for Pixel rolling out",
-      "summary": "Google is releasing one last preview before the holidays with Android 18 Beta 2 for Pixel devices. It comes just under two weeks after the initial release .",
-      "url": "https://9to5google.com/2026/12/17/android-18-beta-2-pixel",
-      "source": "9to5Google",
-      "published_at": "2026-12-17T21:19:33+00:00",
-      "category": "android",
-      "tags": [
-        "android",
-        "google"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Try the first demo for Neon Quarry, a 3D block breaker incremental game",
-      "summary": "Starring Dave Jones (Halsin, Baldur's Gate 3) as a Stanley Parable style narrator, the 3D block breaker incremental game Neon Quarry gets a demo. First posted about here on GamingOnLinux earlier this month , the idea behind it is a really fun one that no doubt many fans of casual incremental games will enjoy.",
-      "url": "https://www.gamingonlinux.com/2026/12/try-the-first-demo-for-neon-quarry-a-3d-block-breaker-incremental-game",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-17T10:17:16+00:00",
-      "category": "linux",
-      "tags": [
-        "linux-gaming",
-        "games"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Mistral takes aim at China’s open AI dominance with two new models",
-      "summary": "French AI startup Mistral released two new open-weight models on Thursday — Mistral Nano and Mistral Flash 5. The latter, says VP of Science Pierre Stock, is on par with Chinese AI giant DeepSeek’s latest model, released earlier this week.",
-      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-17T18:29:37+00:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "models"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "McBazel Downscaler PAL SCART Voltage Fix",
-      "summary": "After McBazel’s new downscaler started reaching customers with PAL CRT’s, people had been reporting a “black screen” when using the RGB SCART output. This is because this version of the downscaler isn’t sending voltage across SCART pin 16 , which is what enables RGB (instead of composite video) on most PAL CRT’s.",
-      "url": "https://retrorgb.com/mcbazel-downscaler-pal-scart-voltage-fix.html",
-      "source": "RetroRGB",
-      "published_at": "2026-12-16T10:06:59+00:00",
-      "category": "retro_gaming",
-      "tags": [
-        "retro",
-        "gaming"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "You can now speed up or slow down Gemini Live’s voice on Android, iOS",
-      "summary": "Meanwhile, there’s now a “Speed” slider that ranges from 0.75x to 2x in 0.05x increments. This customization applies to Gemini app experiences on Android and iOS.",
-      "url": "https://9to5google.com/2026/12/17/gemini-live-voice-speed",
-      "source": "9to5Google",
-      "published_at": "2026-12-17T19:41:43+00:00",
+      "published_at": "2026-12-18T23:41:00+00:00",
       "category": "android",
       "tags": [
         "android",
@@ -216,11 +84,142 @@
       "article_type": "news"
     },
     {
-      "title": "Google Summer of Code (2005–2026): Two decades of open source impact",
-      "summary": "When Google Summer of Code (GSoC) launched in 2005, it was a modestly-scoped experiment: 410 students, 42 mentoring organizations, and a simple bet that pairing newcomers with experienced maintainers would strengthen open source communities.",
-      "url": "https://opensource.googleblog.com/2026/12/google-summer-of-code-2005-2026-two-decades-of-open-source-impact.html",
+      "title": "Vampire Survivors \"Final Update\" DLC Terraria collab announced with another free update out now",
+      "summary": "A joke aimed at Terraria, Vampire Survivors: Final Update is a major expansion coming next year with a whole lot of extra content. Plus a new update is out now.",
+      "url": "https://www.gamingonlinux.com/2026/12/vampire-survivors-final-update-dlc-terraria-collab-announced-with-another-free-update-out-now",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-18T11:00:20+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
+      "summary": "Its predecessor, GPT-Live-1 , could already listen and talk at the same time. GPT-Live-1.2 extends that capability to live video. The idea is for ChatGPT to listen, speak, and see in real time without the awkward pauses that come with taking turns.",
+      "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time",
+      "source": "The Decoder",
+      "published_at": "2026-12-18T17:43:37+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "llm-openai-via-codex 0.1a1",
+      "summary": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription.",
+      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex",
+      "source": "Simon Willison",
+      "published_at": "2026-12-18T07:10:13+00:00",
+      "category": "agent_tools",
+      "tags": [
+        "ai",
+        "developer-tools",
+        "models"
+      ],
+      "article_type": "technical_article"
+    },
+    {
+      "title": "Nomad is back on Android, and its Galaxy S26 Ultra leather cases were worth the wait",
+      "summary": "That changes with the Galaxy S26 Ultra. Nomad now makes three Horween leather cases for Samsung’s biggest phone, and the company says this is only the beginning for its Galaxy lineup.",
+      "url": "https://9to5google.com/2026/12/18/nomad-is-back-on-android-and-its-galaxy-s26-ultra-leather-cases-were-worth-the-wait",
+      "source": "9to5Google",
+      "published_at": "2026-12-18T20:12:40+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "The excellent XCOM-like Cyber Knights: Flashpoint gets modding support",
+      "summary": "Modding support is now available in Cyber Knights: Flashpoint, the excellent turn-based tactical strategy XCOM-like with multiple mods already available. Read the full article on GamingOnLinux .",
+      "url": "https://www.gamingonlinux.com/2026/12/the-excellent-xcom-like-cyber-knights-flashpoint-gets-modding-support",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-18T10:46:32+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China",
+      "summary": "Mistral released two new open-weight models, Mistral 5 Flash and Nano, that outperform its flagship Large 4 despite being much smaller. Flash scored 40 points on the Artificial Analysis Intelligence Index, 14 more than Large 4.",
+      "url": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china",
+      "source": "The Decoder",
+      "published_at": "2026-12-18T11:49:29+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "These last-minute Galaxy Watch deals are up to 42% off",
+      "summary": "If those prices are a bit too high for your liking, the Galaxy Watch 8 40mm is going for $229.99 ($60 off) , and the larger 44mm variant is down to $249.99 ($80 off) .",
+      "url": "https://9to5google.com/2026/12/18/these-last-minute-galaxy-watch-deals-are-up-to-42-off",
+      "source": "9to5Google",
+      "published_at": "2026-12-18T19:59:57+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Company of Heroes - Definitive Edition set for launch on February 11, 2027",
+      "summary": "For fans of the original, the revamped Company of Heroes - Definitive Edition is now set for launch on February 11th, 2027. Read the full article on GamingOnLinux .",
+      "url": "https://www.gamingonlinux.com/2026/12/company-of-heroes-definitive-edition-set-for-launch-on-february-11-2027",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-18T10:04:45+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "summary": "We believe in making human understanding central to the development of this transformative technology. This work is an early step toward measuring how well researchers understand and oversee AI-assisted research in practice.",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI News",
+      "published_at": "2026-12-18T11:30:00+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Meta's new voice model keeps talking while a text model does the heavy lifting",
+      "summary": "Developers can now use Muse Realtime Voice, the voice model behind the speech features in Meta's AI agent Muse. The article Meta's new voice model keeps talking while a text model does the heavy lifting appeared first on The Decoder .",
+      "url": "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting",
+      "source": "The Decoder",
+      "published_at": "2026-12-18T11:05:32+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "One open format for AI agent trajectories: why we're building ATIF v2.0 with Harbor",
+      "summary": "The Agent Trajectory Interchange Format (ATIF) is an open source specification from the Harbor project that gives these records a common shape. Harbor has now published ATIF v2.0, co-authored with engineers at Google.",
+      "url": "https://opensource.googleblog.com/2026/12/one-open-format-for-ai-agent-trajectories-why-were-building-atif-v2-0-with-harbor.html",
       "source": "Google Open Source",
-      "published_at": "2026-12-17T19:30:00+00:00",
+      "published_at": "2026-12-18T19:30:00+00:00",
       "category": "open_source",
       "tags": [
         "google",
@@ -229,50 +228,11 @@
       "article_type": "news"
     },
     {
-      "title": "Announcing rustup 1.29.4",
-      "summary": "The rustup team has published a new point release of rustup, 1.29.4. Rustup is the recommended tool to install Rust , a programming language that empowers everyone to build reliable and efficient software.",
-      "url": "https://blog.rust-lang.org/2026/12/17/Rustup-1.29.4",
-      "source": "Rust Blog",
-      "published_at": "2026-12-17T00:00:00+00:00",
-      "category": "programming",
-      "tags": [
-        "rust",
-        "language"
-      ],
-      "article_type": "technical_article"
-    },
-    {
-      "title": "Claude will now let you trigger tasks and write emails by voice",
-      "summary": "Claude already had a voice mode, but that was largely for conversations. With this new update, users can give the assistant tasks like making a presentation, writing a document, or updating a spreadsheet.",
-      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-17T18:00:08+00:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "models"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon",
-      "summary": "Robotics startup Physical Intelligence trained its π1 model on robot movements alongside language, images, and video. In internal tests, the model's task horizon grew to nearly seven minutes.",
-      "url": "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon",
-      "source": "The Decoder",
-      "published_at": "2026-12-17T15:06:45+00:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "models"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "iOS 27.3 gives iCloud+ subscribers two new benefits",
-      "summary": "But with iOS 27.3, access to the Cloud Pro model is limited to iCloud+ subscribers on the 200GB plan or higher. If you don’t have an iCloud+ plan, this model isn’t available.",
-      "url": "https://9to5mac.com/2026/12/17/ios-27-3-gives-icloud-subscribers-two-new-benefits",
+      "title": "iOS 27.4 reveals new features coming to iPhone Duo, Siri AI, more",
+      "summary": "iOS 27.4 beta 1 includes new features for Safari , Siri AI , and a Dynamic wallpaper option for iPhone Duo users. For some users, it also adds a new AI search experience for Apple Music and the App Store.",
+      "url": "https://9to5mac.com/2026/12/18/ios-27-4-reveals-new-features-coming-to-iphone-duo-siri-ai-more",
       "source": "9to5Mac",
-      "published_at": "2026-12-17T19:38:52+00:00",
+      "published_at": "2026-12-18T18:23:30+00:00",
       "category": "ios",
       "tags": [
         "apple",
@@ -281,11 +241,11 @@
       "article_type": "news"
     },
     {
-      "title": "iOS 27.4: New features, release date, more",
-      "summary": "iOS 27.4 is now available for developers and public beta users . The update includes several notable new features for iPhone users, including a new search capability in Safari.",
-      "url": "https://9to5mac.com/2026/12/17/ios-27-4-features-iphone-release-date",
-      "source": "9to5Mac",
-      "published_at": "2026-12-17T19:11:56+00:00",
+      "title": "10 New Things Your iPhone Can Do in iOS 27.3",
+      "summary": "You can download iOS 27.3 in Settings ➝ General ➝ Software Update. Note that some features depend on your iPhone model or region, and certain Apple Intelligence and Siri AI requests that rely on Apple's servers are now subject to daily limits .",
+      "url": "https://www.macrumors.com/2026/12/18/new-things-iphone-can-do-ios-27-3",
+      "source": "MacRumors",
+      "published_at": "2026-12-18T17:02:00+00:00",
       "category": "ios",
       "tags": [
         "apple",
@@ -294,11 +254,24 @@
       "article_type": "news"
     },
     {
-      "title": "Corrected VS Code agent counts in Copilot usage metrics",
-      "summary": "We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers' actual Copilot usage hasn't changed.",
-      "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI News",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "GitHub Copilot models deprecated on December 18, 2026",
+      "summary": "As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions).",
+      "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
       "source": "GitHub Changelog",
-      "published_at": "2026-12-18T00:58:37+00:00",
+      "published_at": "2026-12-18T19:18:01+00:00",
       "category": "agent_tools",
       "tags": [
         "github",
@@ -307,11 +280,11 @@
       "article_type": "news"
     },
     {
-      "title": "List GitHub Code Quality findings with the GitHub MCP server",
-      "summary": "The GitHub MCP server now includes a list_code_quality_findings tool, so your AI agents can find and triage GitHub Code Quality findings in a repository without you looking up finding numbers first.",
-      "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
+      "title": "AI Scan adds alerts for weak and classical cryptography",
+      "summary": "You can now use AI Scan for repositories in GitHub code scanning to spot weak cryptography and prepare for a move to post-quantum cryptography (PQC).",
+      "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
       "source": "GitHub Changelog",
-      "published_at": "2026-12-17T21:38:38+00:00",
+      "published_at": "2026-12-18T13:37:18+00:00",
       "category": "agent_tools",
       "tags": [
         "github",
@@ -320,11 +293,24 @@
       "article_type": "news"
     },
     {
-      "title": "Zorin OS donates over $10k to GNOME and 14 other projects",
-      "summary": "‘Tis the season for giving, and Zorin OS is doing just that, donating over $10,000 to 15 projects, most of which make software the distro uses or ships.",
-      "url": "https://www.omgubuntu.co.uk/2026/12/zorin-os-donates-10k-to-foss",
+      "title": "Snapdragon X2 Linux Seeing Significant Performance Gains With Upcoming Kernel Patches",
+      "summary": "The ASUS Zenbook A16 was in the same configuration as used in the prior tests with the only upgrade being to that Linux-Next based kernel build for a forward-looking view at the Snapdragon X2 Linux performance as we move into 2027.",
+      "url": "https://www.phoronix.com/review/snapdragon-x2-linux-next",
+      "source": "Phoronix",
+      "published_at": "2026-12-18T10:58:03-05:00",
+      "category": "linux",
+      "tags": [
+        "linux",
+        "open-source"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Linux Mint 27 released, this is what’s new",
+      "summary": "If you do a fresh install of Linux Mint 27 you will notice a new(ish) installer experience. Mint had been using Ubuntu’s Ubiquity, but this has been replaced with the same installer that ships in Linux Mint Debian Edition (LMDE).",
+      "url": "https://www.omgubuntu.co.uk/2026/12/linux-mint-27-new-features",
       "source": "OMG! Ubuntu",
-      "published_at": "2026-12-17T17:00:00+00:00",
+      "published_at": "2026-12-18T15:33:27+00:00",
       "category": "linux",
       "tags": [
         "ubuntu",
@@ -333,11 +319,11 @@
       "article_type": "news"
     },
     {
-      "title": "macOS 27 vs. Linux Performance With The Apple M4 On Gravity Linux",
-      "summary": "While Asahi Linux isn't yet officially supporting Apple M4 Macs and the upstream Linux kernel currently has only very basic support for the Apple M4 for being aboe to boot the kernel but not much more, Gravity Linux recently announced Apple M4 hardware support.",
-      "url": "https://www.phoronix.com/review/macos-gravity-linux-m4",
+      "title": "Rust SR-IOV & VFIO Infrastructure Coming For Linux 7.5",
+      "summary": "For Linux 7.4 there were more than 17k lines of new Rust kernel code while for Linux 7.5 it looks like it will be another big cycle for bringing up more Linux kernel infrastructure in the Rust programming language.",
+      "url": "https://www.phoronix.com/news/Linux-7.5-Rust-SR-IOV-VFIO",
       "source": "Phoronix",
-      "published_at": "2026-12-17T11:04:15-05:00",
+      "published_at": "2026-12-18T09:35:08-05:00",
       "category": "linux",
       "tags": [
         "linux",
@@ -346,24 +332,11 @@
       "article_type": "news"
     },
     {
-      "title": "systemd 263 Released With Initial Rust Code & Other New Additions",
-      "summary": "Systemd 263 is out as stable as the first version of this Linux init system where programs can now be written in the Rust programming language but not yet any core code in Rust.",
-      "url": "https://www.phoronix.com/news/systemd-263",
+      "title": "ARM64 BTI Being Re-Enabled For Linux 7.5, Cleanups From \"Ongoing AI Onslaught\"",
+      "summary": "In advance of the Linux 7.5 merge window expected to open next week, all of the ARM64 architectural changes have already been mailed out to Linus Torvalds to prepare for this next kernel version.",
+      "url": "https://www.phoronix.com/news/Linux-7.5-ARM64",
       "source": "Phoronix",
-      "published_at": "2026-12-17T10:13:01-05:00",
-      "category": "linux",
-      "tags": [
-        "linux",
-        "open-source"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Snapdragon X2 Powered HP OmniBook 5 16 Seeing EC Linux Driver",
-      "summary": "For those with an HP OmniBook 5 laptop powered by the Qualcomm Snapdragon X2 series, improved Linux support is on the way thanks to the development of a new embedded controller (EC) driver.",
-      "url": "https://www.phoronix.com/news/HP-OmniBook-5-EC-Driver",
-      "source": "Phoronix",
-      "published_at": "2026-12-17T05:41:34-05:00",
+      "published_at": "2026-12-18T08:52:45-05:00",
       "category": "linux",
       "tags": [
         "linux",

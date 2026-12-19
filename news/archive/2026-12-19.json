@@ -1,0 +1,348 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T04:47:51Z",
+  "count": 26,
+  "articles": [
+    {
+      "title": "Linux Mint 27 \"Adrien\" released with full Wayland support",
+      "summary": "Linux Mint 27 \"Adrien\" is officially out now. Based on Ubuntu 26.04 LTS and shipping with Linux kernel 7.0, it's ready for everyone. Read the full article on GamingOnLinux .",
+      "url": "https://www.gamingonlinux.com/2026/12/linux-mint-27-adrien-released-with-full-wayland-support",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-18T13:18:14+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
+      "summary": "Google has launched Gemini Helium, a faster, cheaper AI model for coding, routine workflows, and AI agents that work in parallel. At its highest reasoning setting, Helium matches Claude Opus 5.5 on the Artificial Analysis Intelligence Index at about a third of the cost.",
+      "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents",
+      "source": "The Decoder",
+      "published_at": "2026-12-18T18:34:29+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Claude Code v2.1.353",
+      "summary": "Added image thumbnails to the fullscreen transcript in Ghostty and kitty, except on third-party providers; click to enlarge, or set CLAUDE_CODE_IMAGE_THUMBNAILS=0 to turn them off.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "source": "Claude Code",
+      "published_at": "2026-12-18T20:34:55+00:00",
+      "category": "agent_tools",
+      "tags": [
+        "claude-code",
+        "ai-coding"
+      ],
+      "article_type": "release"
+    },
+    {
+      "title": "Just saw Avengers: Doomsday? Here’s how to read Secret Wars on iPhone and iPad",
+      "summary": "Just saw Avengers: Doomsday? Find out how to read Secret Wars on iPhone and iPad, borrow all nine issues for free, or get Marvel’s $3 deal.",
+      "url": "https://9to5mac.com/2026/12/18/avengers-doomsday-read-secret-wars-iphone-ipad",
+      "source": "9to5Mac",
+      "published_at": "2026-12-19T04:00:00+00:00",
+      "category": "hardware",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Using Crystallography to See How Light-Sensitive Proteins Work",
+      "summary": "Light-sensitive proteins like cryptochromes are found throughout plants and animals where they play a role in such fundamental functions like determining when to start flowering and the circadian rhythm.",
+      "url": "https://hackaday.com/2026/12/18/using-crystallography-to-see-how-light-sensitive-proteins-work",
+      "source": "Hackaday",
+      "published_at": "2026-12-19T03:00:00+00:00",
+      "category": "hardware",
+      "tags": [
+        "hardware",
+        "maker"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "How to enable the Gemini app’s deeper Google Messages integration on Android",
+      "summary": "This new integration can “pull details from your texts” and “catch you up on chats.” Your message history becomes a corpus of information for Gemini to use, like data in Gmail, Google Calendar, or Keep.",
+      "url": "https://9to5google.com/2026/12/18/gemini-integration-google-messages-android",
+      "source": "9to5Google",
+      "published_at": "2026-12-18T23:41:00+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Vampire Survivors \"Final Update\" DLC Terraria collab announced with another free update out now",
+      "summary": "A joke aimed at Terraria, Vampire Survivors: Final Update is a major expansion coming next year with a whole lot of extra content. Plus a new update is out now.",
+      "url": "https://www.gamingonlinux.com/2026/12/vampire-survivors-final-update-dlc-terraria-collab-announced-with-another-free-update-out-now",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-18T11:00:20+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
+      "summary": "Its predecessor, GPT-Live-1 , could already listen and talk at the same time. GPT-Live-1.2 extends that capability to live video. The idea is for ChatGPT to listen, speak, and see in real time without the awkward pauses that come with taking turns.",
+      "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time",
+      "source": "The Decoder",
+      "published_at": "2026-12-18T17:43:37+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "llm-openai-via-codex 0.1a1",
+      "summary": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription.",
+      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex",
+      "source": "Simon Willison",
+      "published_at": "2026-12-18T07:10:13+00:00",
+      "category": "agent_tools",
+      "tags": [
+        "ai",
+        "developer-tools",
+        "models"
+      ],
+      "article_type": "technical_article"
+    },
+    {
+      "title": "Nomad is back on Android, and its Galaxy S26 Ultra leather cases were worth the wait",
+      "summary": "That changes with the Galaxy S26 Ultra. Nomad now makes three Horween leather cases for Samsung’s biggest phone, and the company says this is only the beginning for its Galaxy lineup.",
+      "url": "https://9to5google.com/2026/12/18/nomad-is-back-on-android-and-its-galaxy-s26-ultra-leather-cases-were-worth-the-wait",
+      "source": "9to5Google",
+      "published_at": "2026-12-18T20:12:40+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "The excellent XCOM-like Cyber Knights: Flashpoint gets modding support",
+      "summary": "Modding support is now available in Cyber Knights: Flashpoint, the excellent turn-based tactical strategy XCOM-like with multiple mods already available. Read the full article on GamingOnLinux .",
+      "url": "https://www.gamingonlinux.com/2026/12/the-excellent-xcom-like-cyber-knights-flashpoint-gets-modding-support",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-18T10:46:32+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China",
+      "summary": "Mistral released two new open-weight models, Mistral 5 Flash and Nano, that outperform its flagship Large 4 despite being much smaller. Flash scored 40 points on the Artificial Analysis Intelligence Index, 14 more than Large 4.",
+      "url": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china",
+      "source": "The Decoder",
+      "published_at": "2026-12-18T11:49:29+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "These last-minute Galaxy Watch deals are up to 42% off",
+      "summary": "If those prices are a bit too high for your liking, the Galaxy Watch 8 40mm is going for $229.99 ($60 off) , and the larger 44mm variant is down to $249.99 ($80 off) .",
+      "url": "https://9to5google.com/2026/12/18/these-last-minute-galaxy-watch-deals-are-up-to-42-off",
+      "source": "9to5Google",
+      "published_at": "2026-12-18T19:59:57+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Company of Heroes - Definitive Edition set for launch on February 11, 2027",
+      "summary": "For fans of the original, the revamped Company of Heroes - Definitive Edition is now set for launch on February 11th, 2027. Read the full article on GamingOnLinux .",
+      "url": "https://www.gamingonlinux.com/2026/12/company-of-heroes-definitive-edition-set-for-launch-on-february-11-2027",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-18T10:04:45+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "summary": "We believe in making human understanding central to the development of this transformative technology. This work is an early step toward measuring how well researchers understand and oversee AI-assisted research in practice.",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI News",
+      "published_at": "2026-12-18T11:30:00+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Meta's new voice model keeps talking while a text model does the heavy lifting",
+      "summary": "Developers can now use Muse Realtime Voice, the voice model behind the speech features in Meta's AI agent Muse. The article Meta's new voice model keeps talking while a text model does the heavy lifting appeared first on The Decoder .",
+      "url": "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting",
+      "source": "The Decoder",
+      "published_at": "2026-12-18T11:05:32+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "One open format for AI agent trajectories: why we're building ATIF v2.0 with Harbor",
+      "summary": "The Agent Trajectory Interchange Format (ATIF) is an open source specification from the Harbor project that gives these records a common shape. Harbor has now published ATIF v2.0, co-authored with engineers at Google.",
+      "url": "https://opensource.googleblog.com/2026/12/one-open-format-for-ai-agent-trajectories-why-were-building-atif-v2-0-with-harbor.html",
+      "source": "Google Open Source",
+      "published_at": "2026-12-18T19:30:00+00:00",
+      "category": "open_source",
+      "tags": [
+        "google",
+        "open-source"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "iOS 27.4 reveals new features coming to iPhone Duo, Siri AI, more",
+      "summary": "iOS 27.4 beta 1 includes new features for Safari , Siri AI , and a Dynamic wallpaper option for iPhone Duo users. For some users, it also adds a new AI search experience for Apple Music and the App Store.",
+      "url": "https://9to5mac.com/2026/12/18/ios-27-4-reveals-new-features-coming-to-iphone-duo-siri-ai-more",
+      "source": "9to5Mac",
+      "published_at": "2026-12-18T18:23:30+00:00",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "10 New Things Your iPhone Can Do in iOS 27.3",
+      "summary": "You can download iOS 27.3 in Settings ➝ General ➝ Software Update. Note that some features depend on your iPhone model or region, and certain Apple Intelligence and Siri AI requests that rely on Apple's servers are now subject to daily limits .",
+      "url": "https://www.macrumors.com/2026/12/18/new-things-iphone-can-do-ios-27-3",
+      "source": "MacRumors",
+      "published_at": "2026-12-18T17:02:00+00:00",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI News",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "GitHub Copilot models deprecated on December 18, 2026",
+      "summary": "As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions).",
+      "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-18T19:18:01+00:00",
+      "category": "agent_tools",
+      "tags": [
+        "github",
+        "developer-tools"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "AI Scan adds alerts for weak and classical cryptography",
+      "summary": "You can now use AI Scan for repositories in GitHub code scanning to spot weak cryptography and prepare for a move to post-quantum cryptography (PQC).",
+      "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-18T13:37:18+00:00",
+      "category": "agent_tools",
+      "tags": [
+        "github",
+        "developer-tools"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Snapdragon X2 Linux Seeing Significant Performance Gains With Upcoming Kernel Patches",
+      "summary": "The ASUS Zenbook A16 was in the same configuration as used in the prior tests with the only upgrade being to that Linux-Next based kernel build for a forward-looking view at the Snapdragon X2 Linux performance as we move into 2027.",
+      "url": "https://www.phoronix.com/review/snapdragon-x2-linux-next",
+      "source": "Phoronix",
+      "published_at": "2026-12-18T10:58:03-05:00",
+      "category": "linux",
+      "tags": [
+        "linux",
+        "open-source"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Linux Mint 27 released, this is what’s new",
+      "summary": "If you do a fresh install of Linux Mint 27 you will notice a new(ish) installer experience. Mint had been using Ubuntu’s Ubiquity, but this has been replaced with the same installer that ships in Linux Mint Debian Edition (LMDE).",
+      "url": "https://www.omgubuntu.co.uk/2026/12/linux-mint-27-new-features",
+      "source": "OMG! Ubuntu",
+      "published_at": "2026-12-18T15:33:27+00:00",
+      "category": "linux",
+      "tags": [
+        "ubuntu",
+        "desktop"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Rust SR-IOV & VFIO Infrastructure Coming For Linux 7.5",
+      "summary": "For Linux 7.4 there were more than 17k lines of new Rust kernel code while for Linux 7.5 it looks like it will be another big cycle for bringing up more Linux kernel infrastructure in the Rust programming language.",
+      "url": "https://www.phoronix.com/news/Linux-7.5-Rust-SR-IOV-VFIO",
+      "source": "Phoronix",
+      "published_at": "2026-12-18T09:35:08-05:00",
+      "category": "linux",
+      "tags": [
+        "linux",
+        "open-source"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "ARM64 BTI Being Re-Enabled For Linux 7.5, Cleanups From \"Ongoing AI Onslaught\"",
+      "summary": "In advance of the Linux 7.5 merge window expected to open next week, all of the ARM64 architectural changes have already been mailed out to Linus Torvalds to prepare for this next kernel version.",
+      "url": "https://www.phoronix.com/news/Linux-7.5-ARM64",
+      "source": "Phoronix",
+      "published_at": "2026-12-18T08:52:45-05:00",
+      "category": "linux",
+      "tags": [
+        "linux",
+        "open-source"
+      ],
+      "article_type": "news"
+    }
+  ]
+}
