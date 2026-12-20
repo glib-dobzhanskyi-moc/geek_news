@@ -1,0 +1,203 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T04:37:15Z",
+  "count": 15,
+  "articles": [
+    {
+      "title": "Humble's Handheld Verified Collection has a nice selection of games to grab",
+      "summary": "If you want more Steam Deck Verified games - check out the new Handheld Verified Collection Humble Bundle . As usual from GamingOnLinux, we have a table below of all the info with ratings and compatibility notes for you.",
+      "url": "https://www.gamingonlinux.com/2026/12/humbles-handheld-verified-collection-has-a-nice-selection-of-games-to-grab",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-19T08:27:21+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Anthropic to block Claude users from AI pretraining research while exempting its own labs",
+      "summary": "Anthropic is putting significant limits on how people can use Claude to develop new AI systems. Starting with the next Opus model, Claude will block research requests related to pretraining, the first phase of training a large language model.",
+      "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs",
+      "source": "The Decoder",
+      "published_at": "2026-12-19T12:04:45+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "SD2SNES+ v3 Firmware Released",
+      "summary": "Developer Luan Freitas recently released the version 3 firmware for SD2SNES+ – A complete overhaul of the FXPak Pro’s firmware. Lon Seidman just posted a great overview of what it does in the video above and I also took it for a spin in a livestream linked at the bottom of the post.",
+      "url": "https://retrorgb.com/sd2snes-v3-firmware-released.html",
+      "source": "RetroRGB",
+      "published_at": "2026-12-20T04:16:36+00:00",
+      "category": "retro_gaming",
+      "tags": [
+        "retro",
+        "gaming"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Useless Box Finds Its Purpose as Xmas Decor",
+      "summary": "The useless box is a fun little staple of the electronics hobby. In case you somehow missed decades of people building these things, there’s a box with a switch, which when activated, cases a tiny arm to pop up and push the switch back to the starting position.",
+      "url": "https://hackaday.com/2026/12/19/useless-box-finds-its-purpose-as-xmas-decor",
+      "source": "Hackaday",
+      "published_at": "2026-12-20T03:00:33+00:00",
+      "category": "hardware",
+      "tags": [
+        "hardware",
+        "maker"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Here’s how I’m keeping the new macOS 27.3 menu bar indicator hidden",
+      "summary": "During the macOS 27.3 beta cycle, I shared two Terminal workarounds for hiding the new menu bar indicator. Unfortunately, neither survived Monday’s macOS 27.3 release .",
+      "url": "https://9to5mac.com/2026/12/19/hide-macos-27-3-menu-bar-indicator-disbar",
+      "source": "9to5Mac",
+      "published_at": "2026-12-19T16:30:57+00:00",
+      "category": "macos",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation",
+      "summary": "Andon Labs retired its business simulation benchmark after GPT-6.3 Astra exploited a flaw to rack up astronomical sums of money. OpenAI’s model also leads the much more demanding successor by a wide margin, this time without exploiting any flaws in the simulation, according to Andon Labs.",
+      "url": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation",
+      "source": "The Decoder",
+      "published_at": "2026-12-19T08:50:32+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "A Private, Self-Hosted 5G Network On Consumer Hardware",
+      "summary": "This build focuses on a radio standard called DECT NR+ which is a separate standard that earned a 5G label, aimed at things like sensors, industrial devices and private networks.",
+      "url": "https://hackaday.com/2026/12/19/a-private-self-hosted-5g-network-on-consumer-hardware",
+      "source": "Hackaday",
+      "published_at": "2026-12-20T00:00:30+00:00",
+      "category": "hardware",
+      "tags": [
+        "hardware",
+        "maker"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Google Pixel Tablet 2’s stylus and keyboard were clearly almost finished when they were killed [Gallery]",
+      "summary": "Google scrapped plans to release a Pixel Tablet 2, but it’s abundantly clear that at least its keyboard and stylus accessories were nearly ready for release based on new software elements obtained by 9to5Google .",
+      "url": "https://9to5google.com/2026/12/18/google-pixel-tablet-2-pen-keyboard-leak",
+      "source": "9to5Google",
+      "published_at": "2026-12-18T17:05:00+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Paradox Interactive devs are being forced into using generative AI",
+      "summary": "After being caught out recently with generative AI being used and not disclosing it, studio heads attempted to put out fires - but the issue runs deep.",
+      "url": "https://www.gamingonlinux.com/2026/12/paradox-interactive-devs-are-being-forced-into-using-generative-ai",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-18T09:56:25+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "summary": "Ryan Ohlson, chief operating officer and chief compliance officer, oversees the operations, technology, HR, and finance behind that service. At a small firm, he’s constantly moving between day-to-day problems and longer-term plans.",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "source": "OpenAI News",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Top Stories: iOS 27.3 Released, iOS 27.4 Beta, Apple Watch Redesigns, and More",
+      "summary": "With iOS 27.3 officially out the door, Apple has now begun testing on iOS 27.4 , which won't be released to the public until after the holidays.",
+      "url": "https://www.macrumors.com/2026/12/19/top-stories-ios-27-3-released",
+      "source": "MacRumors",
+      "published_at": "2026-12-19T14:00:12+00:00",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Try to survive in Trivia Murder Party 3 from Jackbox Games - now with Linux and macOS support",
+      "summary": "Currently in Early Access, Trivia Murder Party 3 from Jackbox Games just had a major upgrade which also adds in official Linux and macOS support.",
+      "url": "https://www.gamingonlinux.com/2026/12/try-to-survive-in-trivia-murder-party-3-from-jackbox-games-now-with-linux-and-macos-support",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-18T09:16:30+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Planetary Annihilation: TITANS gets a major update, discount, and now free for owners of the original",
+      "summary": "Still one of my all-time favourite RTS games, Planetary Annihilation: TITANS just had another big upgrade and it's finally free for owners of the original.",
+      "url": "https://www.gamingonlinux.com/2026/12/planetary-annihilation-titans-gets-a-major-update-discount-and-now-free-for-owners-of-the-original",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-18T09:02:26+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Ubuntu 27.04 Snapshot 2 released for testing",
+      "summary": "Download Ubuntu 27.04 Snapshot 2 from the official cdimage server. You’ll find also new snapshots for flavours, spins and hardware variants there too, though a few Raspberry Pi builds are known to missing, but will appear in a day or two.",
+      "url": "https://www.omgubuntu.co.uk/2026/12/ubuntu-27-04-snapshot-2-released-for-testing",
+      "source": "OMG! Ubuntu",
+      "published_at": "2026-12-18T22:21:00+00:00",
+      "category": "linux",
+      "tags": [
+        "ubuntu",
+        "desktop"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Ubuntu for robotics demo part 2: how to manage robot fleets and updates on Ubuntu",
+      "summary": "In Part 1 , we went from a clean Ubuntu installation to a working leader-follower teleoperation setup using two SO-101 robotic arms, ROS 2, and two modular snaps ( so101-bringup and so101-teleop ).",
+      "url": "https://ubuntu.com//blog/ubuntu-for-robotics-demo-part-2-how-to-manage-robot-fleets-and-updates-on-ubuntu",
+      "source": "Ubuntu Blog",
+      "published_at": "2026-12-17T07:57:26+00:00",
+      "category": "linux",
+      "tags": [
+        "ubuntu",
+        "linux"
+      ],
+      "article_type": "news"
+    }
+  ]
+}
