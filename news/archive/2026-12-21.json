@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "date": "2026-12-21",
-  "generated_at": "2026-12-21T12:50:50Z",
+  "generated_at": "2026-12-21T13:17:00Z",
   "count": 17,
   "articles": [
     {
@@ -44,6 +44,19 @@
       "article_type": "news"
     },
     {
+      "title": "Apple Released the Original AirPods Over 10 Years Ago",
+      "summary": "Saturday marked 10 years since the original AirPods reached customers, just six days before Christmas in 2016. Apple unveiled AirPods at its September 7 event, shortly after confirming that the iPhone 7 and iPhone 7 Plus would lack a headphone jack.",
+      "url": "https://www.macrumors.com/2026/12/21/apple-released-the-original-airpods-10-years-ago",
+      "source": "MacRumors",
+      "published_at": "2026-12-21T13:03:01+00:00",
+      "category": "hardware",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
       "title": "Halide developer weighs in on whether the iPhone Duo cameras are good enough",
       "summary": "These are very good cameras, which makes sense, as they’re about on-par with the iPhone 17 Pro [Also,] the Duo uses the first generation sensor shift stabilization, while the 18 Pro uses the second generation introduced way back in the 14 Pro.",
       "url": "https://9to5mac.com/2026/12/21/halide-developer-weighs-in-on-whether-the-iphone-duo-cameras-are-good-enough",
@@ -53,19 +66,6 @@
       "tags": [
         "apple",
         "devices"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Building the Smallest 3D-Printed Seven-Segment Display",
-      "summary": "A seven-segment LED display is one of the simplest ways to add a numerical display to a project. Still, it has a few disadvantages, a constant power draw and limited readability in bright light being the most prominent.",
-      "url": "https://hackaday.com/2026/12/21/building-the-smallest-3d-printed-seven-segment-display",
-      "source": "Hackaday",
-      "published_at": "2026-12-21T12:00:24+00:00",
-      "category": "hardware",
-      "tags": [
-        "hardware",
-        "maker"
       ],
       "article_type": "news"
     },
