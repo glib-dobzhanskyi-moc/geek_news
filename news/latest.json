@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "date": "2026-12-21",
-  "generated_at": "2026-12-21T12:21:27Z",
+  "generated_at": "2026-12-21T12:50:50Z",
   "count": 17,
   "articles": [
     {
@@ -44,6 +44,19 @@
       "article_type": "news"
     },
     {
+      "title": "Halide developer weighs in on whether the iPhone Duo cameras are good enough",
+      "summary": "These are very good cameras, which makes sense, as they’re about on-par with the iPhone 17 Pro [Also,] the Duo uses the first generation sensor shift stabilization, while the 18 Pro uses the second generation introduced way back in the 14 Pro.",
+      "url": "https://9to5mac.com/2026/12/21/halide-developer-weighs-in-on-whether-the-iphone-duo-cameras-are-good-enough",
+      "source": "9to5Mac",
+      "published_at": "2026-12-21T12:21:33+00:00",
+      "category": "hardware",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
       "title": "Building the Smallest 3D-Printed Seven-Segment Display",
       "summary": "A seven-segment LED display is one of the simplest ways to add a numerical display to a project. Still, it has a few disadvantages, a constant power draw and limited readability in bright light being the most prominent.",
       "url": "https://hackaday.com/2026/12/21/building-the-smallest-3d-printed-seven-segment-display",
@@ -53,19 +66,6 @@
       "tags": [
         "hardware",
         "maker"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Hands-on: Belkin’s leather iPhone Duo MagSafe wallet has a kickstand, fits 4 cards",
-      "summary": "While the wallet is shorter to fit the height of the iPhone Duo, it still fits up to 4 cards – at least with my usage of 3 credit cards and an ID.",
-      "url": "https://9to5mac.com/2026/12/20/belkin-magsafe-wallet-made-for-iphone-duo-hands-on",
-      "source": "9to5Mac",
-      "published_at": "2026-12-20T23:40:00+00:00",
-      "category": "hardware",
-      "tags": [
-        "apple",
-        "devices"
       ],
       "article_type": "news"
     },
@@ -122,19 +122,6 @@
       "article_type": "news"
     },
     {
-      "title": "iPhone Duo: Three iPad-inspired improvements I’d like to see with iOS 28",
-      "summary": "Lastly, I’d like to see split view in portrait orientation. On iPhone Duo, you can only use split view in landscape (except for picture-in-picture with video).",
-      "url": "https://9to5mac.com/2026/12/20/iphone-duo-ios-28-feature-suggestions-based-on-ipad",
-      "source": "9to5Mac",
-      "published_at": "2026-12-20T17:17:42+00:00",
-      "category": "ios",
-      "tags": [
-        "apple",
-        "devices"
-      ],
-      "article_type": "news"
-    },
-    {
       "title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
       "summary": "Some LLM self-modeling constructs vary strongly with scale, while others depend primarily on model family. A variety of previously published self-recognition and self-regarding disposition metrics are tested under a unified protocol over 60 models spanning 20 model families from 0.26B to 402B non-embedding parameters.",
       "url": "https://arxiv.org/abs/2612.29685",
@@ -146,6 +133,19 @@
         "research"
       ],
       "article_type": "research"
+    },
+    {
+      "title": "iPhone Duo: Three iPad-inspired improvements I’d like to see with iOS 28",
+      "summary": "Lastly, I’d like to see split view in portrait orientation. On iPhone Duo, you can only use split view in landscape (except for picture-in-picture with video).",
+      "url": "https://9to5mac.com/2026/12/20/iphone-duo-ios-28-feature-suggestions-based-on-ipad",
+      "source": "9to5Mac",
+      "published_at": "2026-12-20T17:17:42+00:00",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
     },
     {
       "title": "From Passive Observation to Natural Conversation with a Multimodal fMRI Foundation Model",
