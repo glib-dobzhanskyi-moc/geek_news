@@ -1,0 +1,139 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T05:03:34Z",
+  "count": 10,
+  "articles": [
+    {
+      "title": "Mac Classic Spends Two Years on a Hot Canadian Roof",
+      "summary": "[John] over at CelGenStudios wanted to test just how well a vintage Macintosh could withstand the elements . So he put one on his roof for two years.",
+      "url": "https://hackaday.com/2026/12/20/mac-classic-spends-two-years-on-a-hot-canadian-roof",
+      "source": "Hackaday",
+      "published_at": "2026-12-21T03:00:17+00:00",
+      "category": "hardware",
+      "tags": [
+        "hardware",
+        "maker"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Hands-on: Belkin’s leather iPhone Duo MagSafe wallet has a kickstand, fits 4 cards",
+      "summary": "While the wallet is shorter to fit the height of the iPhone Duo, it still fits up to 4 cards – at least with my usage of 3 credit cards and an ID.",
+      "url": "https://9to5mac.com/2026/12/20/belkin-magsafe-wallet-made-for-iphone-duo-hands-on",
+      "source": "9to5Mac",
+      "published_at": "2026-12-20T23:40:00+00:00",
+      "category": "hardware",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "iPhone Duo: Three iPad-inspired improvements I’d like to see with iOS 28",
+      "summary": "Lastly, I’d like to see split view in portrait orientation. On iPhone Duo, you can only use split view in landscape (except for picture-in-picture with video).",
+      "url": "https://9to5mac.com/2026/12/20/iphone-duo-ios-28-feature-suggestions-based-on-ipad",
+      "source": "9to5Mac",
+      "published_at": "2026-12-20T17:17:42+00:00",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Dig, Drive, and Discover: Indie Adventures is another good games bundle",
+      "summary": "Another good deal here for you in the Dig, Drive, and Discover: Indie Adventures Humble Bundle . As usual from GamingOnLinux, all of the details you could need are in the below table to make it easier for you to decide on it.",
+      "url": "https://www.gamingonlinux.com/2026/12/dig-drive-and-discover-indie-adventures-is-another-good-games-bundle",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-18T08:34:09+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "SteamOS 3.9.10 Beta and SteamOS 3.10.3 Preview bring bug fixes and performance improvements",
+      "summary": "Another two releases of SteamOS have been released for testing, with SteamOS 3.9.10 Beta and SteamOS 3.10.3 Preview . Yes, two, and different update branches too.",
+      "url": "https://www.gamingonlinux.com/2026/12/steamos-3-9-10-beta-and-steamos-3-10-3-preview-bring-bug-fixes-and-performance-improvements",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-18T08:17:55+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Steam Winter Sale 2026 is live - here's our picks for under £10",
+      "summary": "One of the biggest sale events of the year is here with the Steam Winter Sale 2026 , there's some ridiculously great deals to be found too.",
+      "url": "https://www.gamingonlinux.com/2026/12/steam-winter-sale-2026-is-live-heres-our-picks-for-under-10",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-18T08:09:40+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games",
+        "steam"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "HandBrake update adds 11 new audio filters, Intel VP9 encoder",
+      "summary": "HandBrake 1.12.0 is out, in time for any post-Christmas video transcoding tasks. This update to the open-source media conversion tool, the first since June 2026, adds 11 new audio filters, including a compressor, limiter, dialog enhancer and loudness normaliser.",
+      "url": "https://www.omgubuntu.co.uk/2026/12/handbrake-1-12-update",
+      "source": "OMG! Ubuntu",
+      "published_at": "2026-12-20T22:38:21+00:00",
+      "category": "linux",
+      "tags": [
+        "ubuntu",
+        "desktop"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Radxa X5 – new version of a cheap Intel-based Raspberry Pi rival",
+      "summary": "The $60 price tag was one of the more tempting things about the Radxa X4 , an Intel-powered analog to the Raspberry Pi – but will the new Radxa X5 upgrade match it?",
+      "url": "https://www.omgubuntu.co.uk/2026/12/radxa-x5-intel-n150-announced",
+      "source": "OMG! Ubuntu",
+      "published_at": "2026-12-20T20:38:45+00:00",
+      "category": "linux",
+      "tags": [
+        "ubuntu",
+        "desktop"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "CXL 3.0's Back-Invalidate \"BI\" & HDM-DB Features Ready For Linux 7.5",
+      "summary": "The Compute Express Link (CXL) subsystem updates have been submitted ahead of the Linux 7.5 merge window with the most notable addition being CXL 3.0 Back-Invalidate support.",
+      "url": "https://www.phoronix.com/news/CXL-3.0-Back-Invalidate-Linux",
+      "source": "Phoronix",
+      "published_at": "2026-12-20T15:02:14-05:00",
+      "category": "linux",
+      "tags": [
+        "linux",
+        "open-source"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "KSMBD Brings Some Very Nice Performance Improvements For Linux 7.5",
+      "summary": "For those making use of Linux's KSMBD as the in-kernel SMB/CIFS server implementation, in the new year with Linux 7.5 are some rather nice performance optimizations.",
+      "url": "https://www.phoronix.com/news/Linux-7.5-KSMBD",
+      "source": "Phoronix",
+      "published_at": "2026-12-20T13:55:57-05:00",
+      "category": "linux",
+      "tags": [
+        "linux",
+        "open-source"
+      ],
+      "article_type": "news"
+    }
+  ]
+}
