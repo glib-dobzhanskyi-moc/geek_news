@@ -1,28 +1,29 @@
 {
   "schema_version": 2,
-  "date": "2026-12-21",
-  "generated_at": "2026-12-21T13:17:00Z",
-  "count": 17,
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T06:21:56Z",
+  "count": 24,
   "articles": [
     {
-      "title": "First-person mystery adventure Dimhaven - The Lost Source gets a free Extended Edition",
-      "summary": "Coming from the team that made Quern, Dimhaven - The Lost Source is a first-person mystery adventure that's now bigger and better. Read the full article on GamingOnLinux .",
-      "url": "https://www.gamingonlinux.com/2026/12/first-person-mystery-adventure-dimhaven-the-lost-source-gets-a-free-extended-edition",
+      "title": "Save on VR titles for your Steam Frame with this new Fanatical bundle",
+      "summary": "Another nice selection here for you in the Fanatical Bundle your own VR Unleashed Bundle . Could be a good one for the Steam Frame.",
+      "url": "https://www.gamingonlinux.com/2026/12/save-on-vr-titles-for-your-steam-frame-with-this-new-fanatical-bundle",
       "source": "GamingOnLinux",
-      "published_at": "2026-12-21T11:03:07+00:00",
+      "published_at": "2026-12-21T15:07:03+00:00",
       "category": "linux",
       "tags": [
         "linux-gaming",
-        "games"
+        "games",
+        "steam"
       ],
       "article_type": "news"
     },
     {
-      "title": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
-      "summary": "OpenAI claims to have solved another Millennium Prize Problem. According to the company, one of its internal AI models has proposed a solution to the Birch and Swinnerton-Dyer conjecture , one of seven problems that each carry a $1 million prize from the Clay Mathematics Institute.",
-      "url": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics",
+      "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
+      "summary": "Anthropic highlights Opus 5.6's gains in visual understanding and spatial awareness, including on tasks that rely on its Computer Use feature. To show how much progress it's made, Anthropic gave Opus 5.6 and Opus 5.5 the same puzzle and the same time limit.",
+      "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning",
       "source": "The Decoder",
-      "published_at": "2026-12-20T11:15:08+00:00",
+      "published_at": "2026-12-21T21:06:47+00:00",
       "category": "ai",
       "tags": [
         "ai",
@@ -31,11 +32,11 @@
       "article_type": "news"
     },
     {
-      "title": "Lumacode Explained",
-      "summary": "I’ve been talking about Lumacode for almost two years now and I’m excited to finally have a full overview completed. This video should answer almost everyone’s questions about the project and help you decide if it’s the best fit for your setup.",
-      "url": "https://retrorgb.com/lumacode-explained.html",
+      "title": "Raspberry Pi GPIO Extender / Pin Riser",
+      "summary": "This is simply an extender/riser for full-sized Raspberry Pi GPIO pins, that appears to work fine. I'm always leery of stuff that could mess with signal integrity and didn't want to chance an extender \"cable\".",
+      "url": "https://retrorgb.com/raspberry-pi-gpio-extender-pin-riser.html",
       "source": "RetroRGB",
-      "published_at": "2026-12-20T14:20:35+00:00",
+      "published_at": "2026-12-21T16:23:10+00:00",
       "category": "retro_gaming",
       "tags": [
         "retro",
@@ -44,102 +45,37 @@
       "article_type": "news"
     },
     {
-      "title": "Apple Released the Original AirPods Over 10 Years Ago",
-      "summary": "Saturday marked 10 years since the original AirPods reached customers, just six days before Christmas in 2016. Apple unveiled AirPods at its September 7 event, shortly after confirming that the iPhone 7 and iPhone 7 Plus would lack a headphone jack.",
-      "url": "https://www.macrumors.com/2026/12/21/apple-released-the-original-airpods-10-years-ago",
-      "source": "MacRumors",
-      "published_at": "2026-12-21T13:03:01+00:00",
+      "title": "Used Motor Oil Is not an Ideal Fuel, But It Works",
+      "summary": "Diesel fuel is made of oil. Motor oil is oil. Can you run a diesel car on motor oil? That seems like one of those silly questions you get from a kid and then can’t explain why not.",
+      "url": "https://hackaday.com/2026/12/21/used-motor-oil-is-not-an-ideal-fuel-but-it-works",
+      "source": "Hackaday",
+      "published_at": "2026-12-22T06:00:01+00:00",
       "category": "hardware",
       "tags": [
-        "apple",
-        "devices"
+        "hardware",
+        "maker"
       ],
       "article_type": "news"
     },
     {
-      "title": "Halide developer weighs in on whether the iPhone Duo cameras are good enough",
-      "summary": "These are very good cameras, which makes sense, as they’re about on-par with the iPhone 17 Pro [Also,] the Duo uses the first generation sensor shift stabilization, while the 18 Pro uses the second generation introduced way back in the 14 Pro.",
-      "url": "https://9to5mac.com/2026/12/21/halide-developer-weighs-in-on-whether-the-iphone-duo-cameras-are-good-enough",
+      "title": "What’s new in Android’s December 2026 Google System Updates [U: Transitive Pairing]",
+      "summary": "The monthly “ Google System Release Notes ” primarily detail what’s new in Play services, Play Store, and Play system update across Android phones/tablets, Wear OS, Google/Android TV, Auto, and PC.",
+      "url": "https://9to5google.com/2026/12/21/december-2026-google-system-updates",
+      "source": "9to5Google",
+      "published_at": "2026-12-21T23:45:00+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "iOS 27’s Find My app adds convenient feature I’ve long wished for",
+      "summary": "iOS 27 is packed with new features, including several for the Find My app . One upgrade to Find My—custom sharing durations—grants a feature request I’ve had for years.",
+      "url": "https://9to5mac.com/2026/12/21/ios-27s-find-my-app-adds-convenient-feature-ive-long-wished-for",
       "source": "9to5Mac",
-      "published_at": "2026-12-21T12:21:33+00:00",
-      "category": "hardware",
-      "tags": [
-        "apple",
-        "devices"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Post-apocalyptic action-survival game Scavland drops Unity and comes to Linux",
-      "summary": "Another game has left Unity behind. Scavland is a interesting looking post-apocalyptic Soviet world where you can survive alone or with friends. In an announcement for the 0.9.0 update they revealed their new purpose-built \"Shadow Engine\", along with it now having Native Linux support as part of a bigger update to the game.",
-      "url": "https://www.gamingonlinux.com/2026/12/post-apocalyptic-action-survival-game-scavland-drops-unity-and-comes-to-linux",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-21T10:32:21+00:00",
-      "category": "linux",
-      "tags": [
-        "linux-gaming",
-        "games"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Consilient persona induction from observed behaviour for user simulation by language models",
-      "summary": "Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual descriptions of users induced from their behavioural history.",
-      "url": "https://arxiv.org/abs/2612.29581",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-21T00:00:00-05:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "research"
-      ],
-      "article_type": "research"
-    },
-    {
-      "title": "Linux kernel 7.4 is out now with AMD HDMI 2.1 enabled by default and more gaming handheld improvements",
-      "summary": "Linux kernel 7.4 is officially out now, and with it - thousands of improvements, many gamers will love to see too. Read the full article on GamingOnLinux .",
-      "url": "https://www.gamingonlinux.com/2026/12/linux-kernel-7-4-is-out-now-with-amd-hdmi-2-1-enabled-by-default-and-more-gaming-handheld-improvements",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-21T09:25:21+00:00",
-      "category": "linux",
-      "tags": [
-        "linux-gaming",
-        "games"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Marvel's Midnight Suns and STAR WARS: Squadrons had Denuvo removed",
-      "summary": "If you stay away from games with Denuvo, you have two new choices to grab with Marvel's Midnight Suns and STAR WARS: Squadrons. Read the full article on GamingOnLinux .",
-      "url": "https://www.gamingonlinux.com/2026/12/marvels-midnight-suns-and-star-wars-squadrons-had-denuvo-removed",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-21T08:57:13+00:00",
-      "category": "linux",
-      "tags": [
-        "linux-gaming",
-        "games"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
-      "summary": "Some LLM self-modeling constructs vary strongly with scale, while others depend primarily on model family. A variety of previously published self-recognition and self-regarding disposition metrics are tested under a unified protocol over 60 models spanning 20 model families from 0.26B to 402B non-embedding parameters.",
-      "url": "https://arxiv.org/abs/2612.29685",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-21T00:00:00-05:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "research"
-      ],
-      "article_type": "research"
-    },
-    {
-      "title": "iPhone Duo: Three iPad-inspired improvements I’d like to see with iOS 28",
-      "summary": "Lastly, I’d like to see split view in portrait orientation. On iPhone Duo, you can only use split view in landscape (except for picture-in-picture with video).",
-      "url": "https://9to5mac.com/2026/12/20/iphone-duo-ios-28-feature-suggestions-based-on-ipad",
-      "source": "9to5Mac",
-      "published_at": "2026-12-20T17:17:42+00:00",
+      "published_at": "2026-12-21T21:22:23+00:00",
       "category": "ios",
       "tags": [
         "apple",
@@ -148,38 +84,219 @@
       "article_type": "news"
     },
     {
-      "title": "From Passive Observation to Natural Conversation with a Multimodal fMRI Foundation Model",
-      "summary": "In live conversation, people alternate between listening and speaking, and what they say influences what they hear next. Whole-brain fMRI foundation models, however, are pretrained and evaluated almost exclusively on passive perception.",
-      "url": "https://arxiv.org/abs/2612.29697",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-21T00:00:00-05:00",
+      "title": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
+      "summary": "What surprised Brown most, though, was the research GPT-Ada did on its own. The model cracked a problem he'd given up on after six years of PhD research.",
+      "url": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years",
+      "source": "The Decoder",
+      "published_at": "2026-12-21T18:55:59+00:00",
       "category": "ai",
       "tags": [
         "ai",
-        "research",
         "models"
       ],
-      "article_type": "research"
+      "article_type": "news"
     },
     {
-      "title": "Encoding Move Recommendations using Hanabi Hints",
-      "summary": "Hanabi allows only rank and color hints. However, the choice among legitimate hints can carry a conventional message. We generalize Cox et al. (2015)'s Recommendation Strategy from 5-player only to 3-, 4-, and 5- player games without permitting non-official zero-card hints.",
-      "url": "https://arxiv.org/abs/2612.29698",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-21T00:00:00-05:00",
+      "title": "Claude Code v2.1.354",
+      "summary": "Changed Opus 5.5 and Sonnet 5.5 picks saved to your account to move to 5.6 (on Enterprise, once an admin allows it); model IDs in settings stay. To go back, use /model claude-opus-5-5.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+      "source": "Claude Code",
+      "published_at": "2026-12-21T19:35:06+00:00",
+      "category": "agent_tools",
+      "tags": [
+        "claude-code",
+        "ai-coding"
+      ],
+      "article_type": "release"
+    },
+    {
+      "title": "Making a Sub-250 Gram Long-Range Flying Wing Drone",
+      "summary": "There are many ways to build flying drones, each with its own advantages and limitations. For [Adam Hajek] the goal was to make a light-weight, long-range and ideally very cheap drone that could be flown for a very long time on a single battery charge.",
+      "url": "https://hackaday.com/2026/12/21/making-a-sub-250-gram-long-range-flying-wing-drone",
+      "source": "Hackaday",
+      "published_at": "2026-12-22T03:00:33+00:00",
+      "category": "hardware",
+      "tags": [
+        "hardware",
+        "maker"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Monday’s Android app deals and freebies: NARUTO, Harvest Moon, Dune, Reigns, more",
+      "summary": "On top of the ongoing all-time lows on Google’s latest Fitbit Air and Fitbit Edge , the $450 price drops on Google Pixel 11 Pro XL , and the best deal yet on HP’s latest 14-inch 3K OLED Googlebook , we have a fresh batch of Android game and app deals to check out today.",
+      "url": "https://9to5toys.com/2026/12/21/holiday-highlight-google-play-deals",
+      "source": "9to5Google",
+      "published_at": "2026-12-21T21:15:31+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "summary": "On Monday, OpenAI announced a new program called Voyager , designed to allow clients to access unreleased models. The model at the center of the program is GPT-Ada, an unreleased frontier model named after the pioneering mathematician Ada Lovelace, which appears to be among the most powerful LLMs yet developed.",
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-21T18:05:35+00:00",
       "category": "ai",
       "tags": [
         "ai",
-        "research"
+        "models"
       ],
-      "article_type": "research"
+      "article_type": "news"
     },
     {
-      "title": "Linux 7.5 Merges Optimization Yielding 18x Time Reduction For Landlock Operation",
-      "summary": "In addition to directory listings being 8~21% faster with already-merged VFS code for Linux 7.5, another one of the Virtual File-System pulls brought another heavy hitting optimization for those making use of the Landlock Linux Security Module (LSM).",
-      "url": "https://www.phoronix.com/news/Linux-7.5-Landlock-18x",
+      "title": "Apple releases macOS Golden Gate 27.3.1, alongside updates to older macOS versions [U]",
+      "summary": "Just a week after releasing macOS Golden Gate 27.3 , Apple is now rolling out macOS 27.3.1, alongside security updates for three older versions of macOS.",
+      "url": "https://9to5mac.com/2026/12/21/apple-releases-macos-golden-gate-27-3-1-alongside-updates-to-older-macos-versions",
+      "source": "9to5Mac",
+      "published_at": "2026-12-21T18:49:45+00:00",
+      "category": "macos",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners",
+      "summary": "That's why OpenAI is using Voyager to limit access, for now, to select partners working on clearly defined applications. The company plans to tighten its safeguards based on real-world experience before making those capabilities more widely available.",
+      "url": "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners",
+      "source": "The Decoder",
+      "published_at": "2026-12-21T17:38:31+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Samsung’s new mobile chief wants to focus on existing Galaxy owners first",
+      "summary": "Samsung has a new man in charge of its mobile division and, in a new letter, Won-Joon Choi outlines a vision for the future that primarily focuses on existing Galaxy owners.",
+      "url": "https://9to5google.com/2026/12/21/samsung-galaxy-owners-first-letter",
+      "source": "9to5Google",
+      "published_at": "2026-12-21T18:05:00+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Apple releases iOS 27.3.1 for iPhone, here’s what’s new",
+      "summary": "Last week Apple shipped iOS 27.3 to all users packed with many new features . But today another update has arrived that’s focused on improving security.",
+      "url": "https://9to5mac.com/2026/12/21/apple-releases-ios-27-3-1-for-iphone-heres-whats-new",
+      "source": "9to5Mac",
+      "published_at": "2026-12-21T18:39:21+00:00",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development",
+      "summary": "OpenAI has unveiled GPT-Ada, an experimental AI model designed to speed up the development of playable 3D worlds. The company says it built two games in two weeks to show off what the model can do: \"CRITTERZ\" and \"Bite Size Town.\" Studios can apply for access through OpenAI Voyager, a new early access program.",
+      "url": "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development",
+      "source": "The Decoder",
+      "published_at": "2026-12-21T17:09:23+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Update Now: iOS 27.3.1 Fixes Flaw Possibly Used in Attacks",
+      "summary": "iOS 27.3.1 and iPadOS 27.3.1 fix a vulnerability that Apple says may have been used in a sophisticated attack against targeted individuals on versions of iOS before iOS 27.3.",
+      "url": "https://www.macrumors.com/2026/12/21/ios-27-3-1-vulnerability-fix",
+      "source": "MacRumors",
+      "published_at": "2026-12-21T19:54:56+00:00",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "OpenTTD (Open Transport Tycoon Deluxe) version 16.0 out now with more goodies",
+      "summary": "Based on Transport Tycoon Deluxe, the excellent free and open source OpenTTD version 16.0 is out now with a whole lot of new goodies to play with.",
+      "url": "https://www.gamingonlinux.com/2026/12/openttd-open-transport-tycoon-deluxe-version-16-0-out-now-with-more-goodies",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-21T08:43:16+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Earendil releases Pi Roam, an open source agentic operating system",
+      "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-21T17:00:00+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Classic free and open source Worms clone Hedgewars 1.1.0 brings major new features",
+      "summary": "Hedgewars, what an absolute classic. Starting off as a clone of Worms, it's grown into one of the best retro free and open source games.",
+      "url": "https://www.gamingonlinux.com/2026/12/classic-free-and-open-source-worms-clone-hedgewars-1-1-0-brings-major-new-features",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-21T08:33:02+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Fans of arcade racers should keep NO PLATES on their radar",
+      "summary": "It took the developer a long time to make, but it looks like it was worth it as NO PLATES looks fantastic for fans of arcade racers.",
+      "url": "https://www.gamingonlinux.com/2026/12/fans-of-arcade-racers-should-keep-no-plates-on-their-radar",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-21T08:23:40+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Linux 7.4 is out with HDMI 2.1 for AMD, Apple M4 support + more",
+      "summary": "Linux 7.4 offers full support for HDMI 2.1 via AMD graphics cards, now that issues with the (shadowy-sounding) HDMI Forum, who had refused to allow open-source drivers to implement the spec, have been resolved.",
+      "url": "https://www.omgubuntu.co.uk/2026/12/linux-7-4-kernel-features",
+      "source": "OMG! Ubuntu",
+      "published_at": "2026-12-21T23:29:28+00:00",
+      "category": "linux",
+      "tags": [
+        "ubuntu",
+        "desktop"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Linux Now 2~3x Faster For Writing To Cheap USB Flash Drives With FAT32",
+      "summary": "For those using cheap USB 3.0 flash drives with the common FAT32 file-system default, writing to them can be much faster when moving to the Linux 7.5 kernel thanks to a now-merged optimization.",
+      "url": "https://www.phoronix.com/news/Linux-Faster-Writes-Cheap-Flash",
       "source": "Phoronix",
-      "published_at": "2026-12-21T06:07:20-05:00",
+      "published_at": "2026-12-21T15:06:31-05:00",
       "category": "linux",
       "tags": [
         "linux",
@@ -188,37 +305,11 @@
       "article_type": "news"
     },
     {
-      "title": "HandBrake update adds 11 new audio filters, Intel VP9 encoder",
-      "summary": "HandBrake 1.12.0 is out, in time for any post-Christmas video transcoding tasks. This update to the open-source media conversion tool, the first since June 2026, adds 11 new audio filters, including a compressor, limiter, dialog enhancer and loudness normaliser.",
-      "url": "https://www.omgubuntu.co.uk/2026/12/handbrake-1-12-update",
-      "source": "OMG! Ubuntu",
-      "published_at": "2026-12-20T22:38:21+00:00",
-      "category": "linux",
-      "tags": [
-        "ubuntu",
-        "desktop"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Radxa X5 – new version of a cheap Intel-based Raspberry Pi rival",
-      "summary": "The $60 price tag was one of the more tempting things about the Radxa X4 , an Intel-powered analog to the Raspberry Pi – but will the new Radxa X5 upgrade match it?",
-      "url": "https://www.omgubuntu.co.uk/2026/12/radxa-x5-intel-n150-announced",
-      "source": "OMG! Ubuntu",
-      "published_at": "2026-12-20T20:38:45+00:00",
-      "category": "linux",
-      "tags": [
-        "ubuntu",
-        "desktop"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "CXL 3.0's Back-Invalidate \"BI\" & HDM-DB Features Ready For Linux 7.5",
-      "summary": "The Compute Express Link (CXL) subsystem updates have been submitted ahead of the Linux 7.5 merge window with the most notable addition being CXL 3.0 Back-Invalidate support.",
-      "url": "https://www.phoronix.com/news/CXL-3.0-Back-Invalidate-Linux",
+      "title": "Faster 4K Direct I/O Reads With Linux 7.5",
+      "summary": "In addition to the 8~21% faster listing of big directories under Linux 7.5, another VFS change merged for this new kernel is providing faster 4K reads when using direct I/O.",
+      "url": "https://www.phoronix.com/news/Linux-7.5-Faster-4K-Direct-Read",
       "source": "Phoronix",
-      "published_at": "2026-12-20T15:02:14-05:00",
+      "published_at": "2026-12-21T12:39:53-05:00",
       "category": "linux",
       "tags": [
         "linux",
