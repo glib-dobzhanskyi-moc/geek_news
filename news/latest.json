@@ -1,29 +1,28 @@
 {
   "schema_version": 2,
   "date": "2026-12-22",
-  "generated_at": "2026-12-22T06:21:56Z",
-  "count": 24,
+  "generated_at": "2026-12-22T12:06:31Z",
+  "count": 25,
   "articles": [
     {
-      "title": "Save on VR titles for your Steam Frame with this new Fanatical bundle",
-      "summary": "Another nice selection here for you in the Fanatical Bundle your own VR Unleashed Bundle . Could be a good one for the Steam Frame.",
-      "url": "https://www.gamingonlinux.com/2026/12/save-on-vr-titles-for-your-steam-frame-with-this-new-fanatical-bundle",
+      "title": "Impressive automation game Sandustry adds an experimental lighting engine",
+      "summary": "For those who haven't seen Sandustry before - it's a factory automation game where every pixel is a resource waiting to be mined, mixed, processed, or destroyed.",
+      "url": "https://www.gamingonlinux.com/2026/12/impressive-automation-game-sandustry-adds-an-experimental-lighting-engine",
       "source": "GamingOnLinux",
-      "published_at": "2026-12-21T15:07:03+00:00",
+      "published_at": "2026-12-22T11:13:36+00:00",
       "category": "linux",
       "tags": [
         "linux-gaming",
-        "games",
-        "steam"
+        "games"
       ],
       "article_type": "news"
     },
     {
-      "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
-      "summary": "Anthropic highlights Opus 5.6's gains in visual understanding and spatial awareness, including on tasks that rely on its Computer Use feature. To show how much progress it's made, Anthropic gave Opus 5.6 and Opus 5.5 the same puzzle and the same time limit.",
-      "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning",
+      "title": "How to prompt Claude Opus 5.6 according to Anthropic's new guide",
+      "summary": "Anthropic has published a guide with sample prompts to accompany the launch of Claude Opus 5.6. The model tests its work more often than its predecessor, which can waste time on small tasks.",
+      "url": "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide",
       "source": "The Decoder",
-      "published_at": "2026-12-21T21:06:47+00:00",
+      "published_at": "2026-12-22T11:47:55+00:00",
       "category": "ai",
       "tags": [
         "ai",
@@ -45,11 +44,11 @@
       "article_type": "news"
     },
     {
-      "title": "Used Motor Oil Is not an Ideal Fuel, But It Works",
-      "summary": "Diesel fuel is made of oil. Motor oil is oil. Can you run a diesel car on motor oil? That seems like one of those silly questions you get from a kid and then can’t explain why not.",
-      "url": "https://hackaday.com/2026/12/21/used-motor-oil-is-not-an-ideal-fuel-but-it-works",
+      "title": "Making a 100 year old Airplane with 21st Century Technology",
+      "summary": "Making a Pietenpol is something of a labor of love, often taking over a decade to complete. The project is complicated by the fact that CAD didn’t exist 100 years ago and the plans aren’t exactly correct.",
+      "url": "https://hackaday.com/2026/12/22/making-a-100-year-old-airplane-with-21st-century-technology",
       "source": "Hackaday",
-      "published_at": "2026-12-22T06:00:01+00:00",
+      "published_at": "2026-12-22T12:00:13+00:00",
       "category": "hardware",
       "tags": [
         "hardware",
@@ -84,11 +83,24 @@
       "article_type": "news"
     },
     {
-      "title": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
-      "summary": "What surprised Brown most, though, was the research GPT-Ada did on its own. The model cracked a problem he'd given up on after six years of PhD research.",
-      "url": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years",
+      "title": "DWProton 11.0-20 released to fix Wuthering Waves after the 4.0 update",
+      "summary": "Wuthering Waves just had a big 4.0 update, which seems to be causing some issues on SteamOS / Linux, with a new dwproton release to fix it.",
+      "url": "https://www.gamingonlinux.com/2026/12/dwproton-11-0-20-released-to-fix-wuthering-waves-after-the-4-0-update",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-22T10:42:54+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Claude Code creator Boris Cherny says the \"software singularity\" has arrived",
+      "summary": "Boris Cherny, the creator of Claude Code, says we've reached the \"software singularity\": the point at which software becomes faster to build than to plan.",
+      "url": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived",
       "source": "The Decoder",
-      "published_at": "2026-12-21T18:55:59+00:00",
+      "published_at": "2026-12-22T09:40:04+00:00",
       "category": "ai",
       "tags": [
         "ai",
@@ -110,11 +122,11 @@
       "article_type": "release"
     },
     {
-      "title": "Making a Sub-250 Gram Long-Range Flying Wing Drone",
-      "summary": "There are many ways to build flying drones, each with its own advantages and limitations. For [Adam Hajek] the goal was to make a light-weight, long-range and ideally very cheap drone that could be flown for a very long time on a single battery charge.",
-      "url": "https://hackaday.com/2026/12/21/making-a-sub-250-gram-long-range-flying-wing-drone",
+      "title": "Bicycle Provides Power for Thresher",
+      "summary": "Ordinarily a thresher for a huge monoculture farm would be an extraordinarily expensive piece of specialty agricultural equipment, but for a small batch it’s possible to recreate simpler, less expensive methods for processing various self-grown agricultural products.",
+      "url": "https://hackaday.com/2026/12/22/bicycle-provides-power-for-thresher",
       "source": "Hackaday",
-      "published_at": "2026-12-22T03:00:33+00:00",
+      "published_at": "2026-12-22T09:00:32+00:00",
       "category": "hardware",
       "tags": [
         "hardware",
@@ -136,11 +148,24 @@
       "article_type": "news"
     },
     {
-      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "summary": "On Monday, OpenAI announced a new program called Voyager , designed to allow clients to access unreleased models. The model at the center of the program is GPT-Ada, an unreleased frontier model named after the pioneering mathematician Ada Lovelace, which appears to be among the most powerful LLMs yet developed.",
-      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-21T18:05:35+00:00",
+      "title": "Escape a dystopian mecha-city in the tactical roguelite Dog in the Machine",
+      "summary": "What exactly is it? Dog in the Machine is a tactical roguelite where you help an AutoDog escape a dystopian mecha-city and reunite with its exiled humans.",
+      "url": "https://www.gamingonlinux.com/2026/12/escape-a-dystopian-mecha-city-in-the-tactical-roguelite-dog-in-the-machine",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-22T10:11:06+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
+      "summary": "Anthropic highlights Opus 5.6's gains in visual understanding and spatial awareness, including on tasks that rely on its Computer Use feature. To show how much progress it's made, Anthropic gave Opus 5.6 and Opus 5.5 the same puzzle and the same time limit.",
+      "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning",
+      "source": "The Decoder",
+      "published_at": "2026-12-21T21:06:47+00:00",
       "category": "ai",
       "tags": [
         "ai",
@@ -162,11 +187,25 @@
       "article_type": "news"
     },
     {
-      "title": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners",
-      "summary": "That's why OpenAI is using Voyager to limit access, for now, to select partners working on clearly defined applications. The company plans to tighten its safeguards based on real-world experience before making those capabilities more widely available.",
-      "url": "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners",
+      "title": "The wonderful tycoon building sim Car Park Capital gets Steam Workshop support",
+      "summary": "Car Park Capital is a satirical take on building sims, with you covering the world in grey to make a tidy profit - and now with Steam Workshop support.",
+      "url": "https://www.gamingonlinux.com/2026/12/the-wonderful-tycoon-building-sim-car-park-capital-gets-steam-workshop-support",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-22T09:53:34+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games",
+        "steam"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
+      "summary": "What surprised Brown most, though, was the research GPT-Ada did on its own. The model cracked a problem he'd given up on after six years of PhD research.",
+      "url": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years",
       "source": "The Decoder",
-      "published_at": "2026-12-21T17:38:31+00:00",
+      "published_at": "2026-12-21T18:55:59+00:00",
       "category": "ai",
       "tags": [
         "ai",
@@ -201,11 +240,24 @@
       "article_type": "news"
     },
     {
-      "title": "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development",
-      "summary": "OpenAI has unveiled GPT-Ada, an experimental AI model designed to speed up the development of playable 3D worlds. The company says it built two games in two weeks to show off what the model can do: \"CRITTERZ\" and \"Bite Size Town.\" Studios can apply for access through OpenAI Voyager, a new early access program.",
-      "url": "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development",
-      "source": "The Decoder",
-      "published_at": "2026-12-21T17:09:23+00:00",
+      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "summary": "On Monday, OpenAI announced a new program called Voyager , designed to allow clients to access unreleased models. The model at the center of the program is GPT-Ada, an unreleased frontier model named after the pioneering mathematician Ada Lovelace, which appears to be among the most powerful LLMs yet developed.",
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-21T18:05:35+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Earendil releases Pi Roam, an open source agentic operating system",
+      "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-21T17:00:00+00:00",
       "category": "ai",
       "tags": [
         "ai",
@@ -227,54 +279,15 @@
       "article_type": "news"
     },
     {
-      "title": "OpenTTD (Open Transport Tycoon Deluxe) version 16.0 out now with more goodies",
-      "summary": "Based on Transport Tycoon Deluxe, the excellent free and open source OpenTTD version 16.0 is out now with a whole lot of new goodies to play with.",
-      "url": "https://www.gamingonlinux.com/2026/12/openttd-open-transport-tycoon-deluxe-version-16-0-out-now-with-more-goodies",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-21T08:43:16+00:00",
+      "title": "Mesa 26.3.3 Released As One Of Their Largest Point Releases Ever",
+      "summary": "As a Christmas gift to open-source Linux GPU driver users, Mesa 26.3.3 just released today for what is described as possibly the largest Mesa stable release ever.",
+      "url": "https://www.phoronix.com/news/Mesa-26.3.3-Released",
+      "source": "Phoronix",
+      "published_at": "2026-12-22T06:17:28-05:00",
       "category": "linux",
       "tags": [
-        "linux-gaming",
-        "games"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Earendil releases Pi Roam, an open source agentic operating system",
-      "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
-      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-21T17:00:00+00:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "models"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Classic free and open source Worms clone Hedgewars 1.1.0 brings major new features",
-      "summary": "Hedgewars, what an absolute classic. Starting off as a clone of Worms, it's grown into one of the best retro free and open source games.",
-      "url": "https://www.gamingonlinux.com/2026/12/classic-free-and-open-source-worms-clone-hedgewars-1-1-0-brings-major-new-features",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-21T08:33:02+00:00",
-      "category": "linux",
-      "tags": [
-        "linux-gaming",
-        "games"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Fans of arcade racers should keep NO PLATES on their radar",
-      "summary": "It took the developer a long time to make, but it looks like it was worth it as NO PLATES looks fantastic for fans of arcade racers.",
-      "url": "https://www.gamingonlinux.com/2026/12/fans-of-arcade-racers-should-keep-no-plates-on-their-radar",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-21T08:23:40+00:00",
-      "category": "linux",
-      "tags": [
-        "linux-gaming",
-        "games"
+        "linux",
+        "open-source"
       ],
       "article_type": "news"
     },
