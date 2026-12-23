@@ -1,15 +1,15 @@
 {
   "schema_version": 2,
-  "date": "2026-12-22",
-  "generated_at": "2026-12-22T12:06:31Z",
-  "count": 25,
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T05:41:20Z",
+  "count": 26,
   "articles": [
     {
-      "title": "Impressive automation game Sandustry adds an experimental lighting engine",
-      "summary": "For those who haven't seen Sandustry before - it's a factory automation game where every pixel is a resource waiting to be mined, mixed, processed, or destroyed.",
-      "url": "https://www.gamingonlinux.com/2026/12/impressive-automation-game-sandustry-adds-an-experimental-lighting-engine",
+      "title": "Merry Christmas, Happy Holidays and Happy New Year from GamingOnLinux",
+      "summary": "Whatever you're doing over the holiday season - I want to wish you a Merry Christmas, Happy Holidays and Happy New Year. Be safe and see you again soon.",
+      "url": "https://www.gamingonlinux.com/2026/12/merry-christmas-happy-holidays-and-happy-new-year-from-gamingonlinux",
       "source": "GamingOnLinux",
-      "published_at": "2026-12-22T11:13:36+00:00",
+      "published_at": "2026-12-22T12:53:23+00:00",
       "category": "linux",
       "tags": [
         "linux-gaming",
@@ -18,11 +18,24 @@
       "article_type": "news"
     },
     {
-      "title": "How to prompt Claude Opus 5.6 according to Anthropic's new guide",
-      "summary": "Anthropic has published a guide with sample prompts to accompany the launch of Claude Opus 5.6. The model tests its work more often than its predecessor, which can waste time on small tasks.",
-      "url": "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide",
+      "title": "What’s Fixed and Improved in PyCharm 2026.3.1",
+      "summary": "PyCharm 2026.3.1 is here! The first bug-fix release for PyCharm 2026.3 includes hundreds of fixes and improvements, with a particular focus on performance, Django support, type inference, and more reliable Python environments.",
+      "url": "https://blog.jetbrains.com/pycharm/2026/12/what-s-fixed-and-improved-in-pycharm-2026-3-1",
+      "source": "PyCharm Blog",
+      "published_at": "2026-12-22T15:30:15+00:00",
+      "category": "programming",
+      "tags": [
+        "python",
+        "developer-tools"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
+      "summary": "OpenAI's new GPT-6.2 Cyber model can find and fix security flaws in compiled software and device firmware with little human guidance, sometimes without readable source code.",
+      "url": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help",
       "source": "The Decoder",
-      "published_at": "2026-12-22T11:47:55+00:00",
+      "published_at": "2026-12-22T19:11:10+00:00",
       "category": "ai",
       "tags": [
         "ai",
@@ -31,24 +44,11 @@
       "article_type": "news"
     },
     {
-      "title": "Raspberry Pi GPIO Extender / Pin Riser",
-      "summary": "This is simply an extender/riser for full-sized Raspberry Pi GPIO pins, that appears to work fine. I'm always leery of stuff that could mess with signal integrity and didn't want to chance an extender \"cable\".",
-      "url": "https://retrorgb.com/raspberry-pi-gpio-extender-pin-riser.html",
-      "source": "RetroRGB",
-      "published_at": "2026-12-21T16:23:10+00:00",
-      "category": "retro_gaming",
-      "tags": [
-        "retro",
-        "gaming"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Making a 100 year old Airplane with 21st Century Technology",
-      "summary": "Making a Pietenpol is something of a labor of love, often taking over a decade to complete. The project is complicated by the fact that CAD didn’t exist 100 years ago and the plans aren’t exactly correct.",
-      "url": "https://hackaday.com/2026/12/22/making-a-100-year-old-airplane-with-21st-century-technology",
+      "title": "Chemical Identification by ATR-FTIR",
+      "summary": "[The Signal Path] showcases an unassuming device that provides both Raman spectroscopy and ATR-FTIR (attenuated total reflectance–Fourier transform infrared) spectroscopy. It isn’t inexpensive, but these devices may be as close to a tricorder as you’ll get in the near future.",
+      "url": "https://hackaday.com/2026/12/22/chemical-identification-by-atr-ftir",
       "source": "Hackaday",
-      "published_at": "2026-12-22T12:00:13+00:00",
+      "published_at": "2026-12-23T03:00:47+00:00",
       "category": "hardware",
       "tags": [
         "hardware",
@@ -57,11 +57,11 @@
       "article_type": "news"
     },
     {
-      "title": "What’s new in Android’s December 2026 Google System Updates [U: Transitive Pairing]",
-      "summary": "The monthly “ Google System Release Notes ” primarily detail what’s new in Play services, Play Store, and Play system update across Android phones/tablets, Wear OS, Google/Android TV, Auto, and PC.",
-      "url": "https://9to5google.com/2026/12/21/december-2026-google-system-updates",
+      "title": "Pixel Now Playing app rolling out ‘Tap to explore this song’",
+      "summary": "We’re seeing this with version 2026.12.10.x of Now Playing, which widely rolled out last week via the Play Store. This song explorer requires an additional server-side update and is only appearing on one Pixel we checked this evening.",
+      "url": "https://9to5google.com/2026/12/22/pixel-now-playing-explore",
       "source": "9to5Google",
-      "published_at": "2026-12-21T23:45:00+00:00",
+      "published_at": "2026-12-23T01:20:04+00:00",
       "category": "android",
       "tags": [
         "android",
@@ -70,11 +70,76 @@
       "article_type": "news"
     },
     {
-      "title": "iOS 27’s Find My app adds convenient feature I’ve long wished for",
-      "summary": "iOS 27 is packed with new features, including several for the Find My app . One upgrade to Find My—custom sharing durations—grants a feature request I’ve had for years.",
-      "url": "https://9to5mac.com/2026/12/21/ios-27s-find-my-app-adds-convenient-feature-ive-long-wished-for",
+      "title": "High frequency: Inside the ever-evolving world of *Wuthering Waves*",
+      "summary": "Xiao Qiang: Before every Wuthering Waves update, we run performance regression tests and graphics feature tests. These include shader precompilation compatibility tests, which cut down on the occasional stutter players might hit after they start playing.",
+      "url": "https://developer.apple.com/news/high-frequency-inside-the-ever-evolving-world-of-wuthering-waves",
+      "source": "Apple Developer",
+      "published_at": "2026-12-22T16:45:00-08:00",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "developers"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+      "summary": "This shift to AI-powered attacks has exposed where cyber defenses are thinnest. First, threat actors are focusing on staging, development, test, and quality assurance sites.",
+      "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks",
+      "source": "Cloudflare Blog",
+      "published_at": "2026-12-22T17:10:18+00:00",
+      "category": "cloud",
+      "tags": [
+        "cloud",
+        "infrastructure"
+      ],
+      "article_type": "technical_article"
+    },
+    {
+      "title": "Lossless Scaling frame generation 4.0 arrives on Linux with a big upgrade to lsfg-vk",
+      "summary": "The popular Lossless Scaling Windows app recently had a big 4.0 release, and the lsfg-vk project just got upgraded to bring the upgrades to Linux.",
+      "url": "https://www.gamingonlinux.com/2026/12/lossless-scaling-frame-generation-4-0-arrives-on-linux-with-a-big-upgrade-to-lsfg-vk",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-22T12:07:48+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "summary": "We’ve built a new financial search index on the same infrastructure that powers ChatGPT’s web search. Within ChatGPT for Financial Services, our models now spend more time processing and summarizing financial documents before users search them, making it easier for ChatGPT to find relevant information, including details buried in lengthy filings and footnotes.",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI News",
+      "published_at": "2026-12-22T19:00:00+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "A Singing Fruit Fly",
+      "summary": "Ever wonder what the world would be like if pigs could actually fly, and fruit flies could really sing? We get to have a glimpse of the latter, thanks to [StrelkoMania] creating a fruit fly musical instrument based on the real fruit fly brain!",
+      "url": "https://hackaday.com/2026/12/22/a-singing-fruit-fly",
+      "source": "Hackaday",
+      "published_at": "2026-12-23T00:00:51+00:00",
+      "category": "hardware",
+      "tags": [
+        "hardware",
+        "maker"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Apple expands Enhanced Safety Alerts to Canada with iOS 27.3",
+      "summary": "Apple has expanded Enhanced Safety Alerts to iPhone users in Canada with iOS 27.3 . The feature lets Apple warn you about emergencies like earthquakes and floods over Wi-Fi or cellular data.",
+      "url": "https://9to5mac.com/2026/12/22/ios-27-3-enhanced-safety-alerts-canada",
       "source": "9to5Mac",
-      "published_at": "2026-12-21T21:22:23+00:00",
+      "published_at": "2026-12-22T22:00:35+00:00",
       "category": "ios",
       "tags": [
         "apple",
@@ -83,24 +148,11 @@
       "article_type": "news"
     },
     {
-      "title": "DWProton 11.0-20 released to fix Wuthering Waves after the 4.0 update",
-      "summary": "Wuthering Waves just had a big 4.0 update, which seems to be causing some issues on SteamOS / Linux, with a new dwproton release to fix it.",
-      "url": "https://www.gamingonlinux.com/2026/12/dwproton-11-0-20-released-to-fix-wuthering-waves-after-the-4-0-update",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-22T10:42:54+00:00",
-      "category": "linux",
-      "tags": [
-        "linux-gaming",
-        "games"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Claude Code creator Boris Cherny says the \"software singularity\" has arrived",
-      "summary": "Boris Cherny, the creator of Claude Code, says we've reached the \"software singularity\": the point at which software becomes faster to build than to plan.",
-      "url": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived",
-      "source": "The Decoder",
-      "published_at": "2026-12-22T09:40:04+00:00",
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "summary": "Cognition is backed by investors including Founders Fund, General Catalyst, Lightspeed, Khosla Ventures, Avenir, Andreessen Horowitz, and Accel. The company said earlier this month that its annualized revenue run rate grew from nearly $900 million in September to more than $1.4 billion.",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-22T16:41:50+00:00",
       "category": "ai",
       "tags": [
         "ai",
@@ -109,37 +161,11 @@
       "article_type": "news"
     },
     {
-      "title": "Claude Code v2.1.354",
-      "summary": "Changed Opus 5.5 and Sonnet 5.5 picks saved to your account to move to 5.6 (on Enterprise, once an admin allows it); model IDs in settings stay. To go back, use /model claude-opus-5-5.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
-      "source": "Claude Code",
-      "published_at": "2026-12-21T19:35:06+00:00",
-      "category": "agent_tools",
-      "tags": [
-        "claude-code",
-        "ai-coding"
-      ],
-      "article_type": "release"
-    },
-    {
-      "title": "Bicycle Provides Power for Thresher",
-      "summary": "Ordinarily a thresher for a huge monoculture farm would be an extraordinarily expensive piece of specialty agricultural equipment, but for a small batch it’s possible to recreate simpler, less expensive methods for processing various self-grown agricultural products.",
-      "url": "https://hackaday.com/2026/12/22/bicycle-provides-power-for-thresher",
-      "source": "Hackaday",
-      "published_at": "2026-12-22T09:00:32+00:00",
-      "category": "hardware",
-      "tags": [
-        "hardware",
-        "maker"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Monday’s Android app deals and freebies: NARUTO, Harvest Moon, Dune, Reigns, more",
-      "summary": "On top of the ongoing all-time lows on Google’s latest Fitbit Air and Fitbit Edge , the $450 price drops on Google Pixel 11 Pro XL , and the best deal yet on HP’s latest 14-inch 3K OLED Googlebook , we have a fresh batch of Android game and app deals to check out today.",
-      "url": "https://9to5toys.com/2026/12/21/holiday-highlight-google-play-deals",
+      "title": "Today’s Android app deals and freebies: Exit Interview, Lumino City, Winter Burrow, more",
+      "summary": "Today’s best Google Play app and game deals are ready, including Death Road to Canada, Exit Interview: Roguelike, Another World – NPC Rewards, Paper Mayhem, Lumino City, Winter Burrow, 20 Minutes Till Dawn:Premium, Unreal Life, and more.",
+      "url": "https://9to5toys.com/2026/12/22/holiday-google-play-deals",
       "source": "9to5Google",
-      "published_at": "2026-12-21T21:15:31+00:00",
+      "published_at": "2026-12-22T18:56:54+00:00",
       "category": "android",
       "tags": [
         "android",
@@ -148,37 +174,37 @@
       "article_type": "news"
     },
     {
-      "title": "Escape a dystopian mecha-city in the tactical roguelite Dog in the Machine",
-      "summary": "What exactly is it? Dog in the Machine is a tactical roguelite where you help an AutoDog escape a dystopian mecha-city and reunite with its exiled humans.",
-      "url": "https://www.gamingonlinux.com/2026/12/escape-a-dystopian-mecha-city-in-the-tactical-roguelite-dog-in-the-machine",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-22T10:11:06+00:00",
-      "category": "linux",
+      "title": "Samsung CEO TM Roh teases agentic AI for TVs and appliances without naming products",
+      "summary": "On the announced side, Roh says Samsung is expanding agentic AI across its Device eXperience lineup, including TVs, home appliances, and – without specifying which models – mobile devices.",
+      "url": "https://9to5google.com/2026/12/22/samsung-ceo-tm-roh-teases-agentic-ai-for-tvs-and-appliances-without-naming-products",
+      "source": "9to5Google",
+      "published_at": "2026-12-22T15:25:36+00:00",
+      "category": "android",
       "tags": [
-        "linux-gaming",
-        "games"
+        "android",
+        "google"
       ],
       "article_type": "news"
     },
     {
-      "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
-      "summary": "Anthropic highlights Opus 5.6's gains in visual understanding and spatial awareness, including on tasks that rely on its Computer Use feature. To show how much progress it's made, Anthropic gave Opus 5.6 and Opus 5.5 the same puzzle and the same time limit.",
-      "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning",
-      "source": "The Decoder",
-      "published_at": "2026-12-21T21:06:47+00:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "models"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Apple releases macOS Golden Gate 27.3.1, alongside updates to older macOS versions [U]",
-      "summary": "Just a week after releasing macOS Golden Gate 27.3 , Apple is now rolling out macOS 27.3.1, alongside security updates for three older versions of macOS.",
-      "url": "https://9to5mac.com/2026/12/21/apple-releases-macos-golden-gate-27-3-1-alongside-updates-to-older-macos-versions",
+      "title": "iOS 27.3.1 fixes iPhone flaw linked to ‘extremely sophisticated attack’",
+      "summary": "Apple says an iPhone backup flaw may have been used in an “extremely sophisticated attack” against specific individuals. The fix arrived yesterday with iOS 27.3.1 and iPadOS 27.3.1.",
+      "url": "https://9to5mac.com/2026/12/22/ios-27-3-1-iphone-backup-flaw",
       "source": "9to5Mac",
-      "published_at": "2026-12-21T18:49:45+00:00",
+      "published_at": "2026-12-22T21:43:27+00:00",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Apple News+ subscribers just got a new perk with macOS 27.3",
+      "summary": "That changed last week with the release of macOS 27.3. Now, Apple News+ subscribers in supported regions can access a dedicated Audio section in the News app’s sidebar just below Search, Today, and News+, where they can browse recommended audio stories, pick up where they left off, and build and rearrange their Up Next queue.",
+      "url": "https://9to5mac.com/2026/12/22/apple-news-subscribers-just-got-a-new-perk-with-macos-27-3",
+      "source": "9to5Mac",
+      "published_at": "2026-12-22T21:39:27+00:00",
       "category": "macos",
       "tags": [
         "apple",
@@ -187,116 +213,89 @@
       "article_type": "news"
     },
     {
-      "title": "The wonderful tycoon building sim Car Park Capital gets Steam Workshop support",
-      "summary": "Car Park Capital is a satirical take on building sims, with you covering the world in grey to make a tidy profit - and now with Steam Workshop support.",
-      "url": "https://www.gamingonlinux.com/2026/12/the-wonderful-tycoon-building-sim-car-park-capital-gets-steam-workshop-support",
+      "title": "Devolver Digital to publish medieval zombie survival sim God Save Birmingham",
+      "summary": "God Save Birmingham is a very intriguing upcoming open world medieval zombie survival sim, that now has the backing of Devolver Digital. Set to come into Early Access in March 2027, it looks very promising.",
+      "url": "https://www.gamingonlinux.com/2026/12/devolver-digital-to-publish-medieval-zombie-survival-sim-god-save-birmingham",
       "source": "GamingOnLinux",
-      "published_at": "2026-12-22T09:53:34+00:00",
+      "published_at": "2026-12-22T09:23:41+00:00",
       "category": "linux",
       "tags": [
         "linux-gaming",
-        "games",
-        "steam"
+        "games"
       ],
       "article_type": "news"
     },
     {
-      "title": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
-      "summary": "What surprised Brown most, though, was the research GPT-Ada did on its own. The model cracked a problem he'd given up on after six years of PhD research.",
-      "url": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years",
-      "source": "The Decoder",
-      "published_at": "2026-12-21T18:55:59+00:00",
-      "category": "ai",
+      "title": "Public monitoring adds alerts for generic patterns",
+      "summary": "In your enterprise’s \"Public monitoring\" view, you can now see alerts for secrets that aren’t tied to a specific provider, such as private keys and database connection strings.",
+      "url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-22T17:03:34+00:00",
+      "category": "agent_tools",
       "tags": [
-        "ai",
-        "models"
+        "github",
+        "developer-tools"
       ],
       "article_type": "news"
     },
     {
-      "title": "Samsung’s new mobile chief wants to focus on existing Galaxy owners first",
-      "summary": "Samsung has a new man in charge of its mobile division and, in a new letter, Won-Joon Choi outlines a vision for the future that primarily focuses on existing Galaxy owners.",
-      "url": "https://9to5google.com/2026/12/21/samsung-galaxy-owners-first-letter",
-      "source": "9to5Google",
-      "published_at": "2026-12-21T18:05:00+00:00",
-      "category": "android",
-      "tags": [
-        "android",
-        "google"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Apple releases iOS 27.3.1 for iPhone, here’s what’s new",
-      "summary": "Last week Apple shipped iOS 27.3 to all users packed with many new features . But today another update has arrived that’s focused on improving security.",
-      "url": "https://9to5mac.com/2026/12/21/apple-releases-ios-27-3-1-for-iphone-heres-whats-new",
-      "source": "9to5Mac",
-      "published_at": "2026-12-21T18:39:21+00:00",
-      "category": "ios",
-      "tags": [
-        "apple",
-        "devices"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "summary": "On Monday, OpenAI announced a new program called Voyager , designed to allow clients to access unreleased models. The model at the center of the program is GPT-Ada, an unreleased frontier model named after the pioneering mathematician Ada Lovelace, which appears to be among the most powerful LLMs yet developed.",
-      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-21T18:05:35+00:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "models"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Earendil releases Pi Roam, an open source agentic operating system",
-      "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
-      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-21T17:00:00+00:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "models"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Update Now: iOS 27.3.1 Fixes Flaw Possibly Used in Attacks",
-      "summary": "iOS 27.3.1 and iPadOS 27.3.1 fix a vulnerability that Apple says may have been used in a sophisticated attack against targeted individuals on versions of iOS before iOS 27.3.",
-      "url": "https://www.macrumors.com/2026/12/21/ios-27-3-1-vulnerability-fix",
-      "source": "MacRumors",
-      "published_at": "2026-12-21T19:54:56+00:00",
-      "category": "ios",
-      "tags": [
-        "apple",
-        "devices"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Mesa 26.3.3 Released As One Of Their Largest Point Releases Ever",
-      "summary": "As a Christmas gift to open-source Linux GPU driver users, Mesa 26.3.3 just released today for what is described as possibly the largest Mesa stable release ever.",
-      "url": "https://www.phoronix.com/news/Mesa-26.3.3-Released",
-      "source": "Phoronix",
-      "published_at": "2026-12-22T06:17:28-05:00",
+      "title": "Mesa 26.3.3 Linux graphics drivers out now as \"possibly the largest Mesa stable release ever\"",
+      "summary": "Just in time for Christmas is (possibly) the largest Mesa stable release ever, Mesa 26.3.3! This beast weighs in at nearly 300 patches (more than that if we include the meta patches for stable maintenance!).",
+      "url": "https://www.gamingonlinux.com/2026/12/mesa-26-3-3-linux-graphics-drivers-out-now-as-possibly-the-largest-mesa-stable-release-ever",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-22T08:52:52+00:00",
       "category": "linux",
       "tags": [
-        "linux",
-        "open-source"
+        "linux-gaming",
+        "games"
       ],
       "article_type": "news"
     },
     {
-      "title": "Linux 7.4 is out with HDMI 2.1 for AMD, Apple M4 support + more",
-      "summary": "Linux 7.4 offers full support for HDMI 2.1 via AMD graphics cards, now that issues with the (shadowy-sounding) HDMI Forum, who had refused to allow open-source drivers to implement the spec, have been resolved.",
-      "url": "https://www.omgubuntu.co.uk/2026/12/linux-7-4-kernel-features",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "summary": "Accelerating scientific discovery is one of the most promising ways AI could benefit humanity. In two new preprints, physicists describe how they used GPT‑Ada, the first model available through the OpenAI Voyager ⁠ program, to make progress on problems that physicists have pursued for decades.",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "source": "OpenAI News",
+      "published_at": "2026-12-21T06:00:00+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "summary": "For Andoni Tsougarakis, Hebbia’s Head of Go-to-Market Strategy, one advantage of GPT‑6.3 Astra ⁠ is that investors can reach a verifiable answer in fewer steps.",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "source": "OpenAI News",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "summary": "We are introducing GPT‑6.2 Cyber, our strongest model for finding exploits, patching associated bugs, and redteaming the robustness of its own patches . We’re also expanding access to three of our most capable general-purpose models with fewer refusals for cybersecurity tasks like finding, validating, and patching zero-day vulnerabilities.",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "source": "OpenAI News",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Eolie web browser is back from the dead – thanks to AI",
+      "summary": "Remember Eolie, the WebKitGTK browser Cédric Bellegarde (of Lollypop music player fame) made back in 2017? You might not. Eolie was an interesting alternative to GNOME Web/Epiphany, offering unique (at the time) features like vertical tabs, bulk media downloads and Firefox sync, but it wasn’t packaged in Ubuntu (though it had a PPA).",
+      "url": "https://www.omgubuntu.co.uk/2026/12/eolie-web-browser-is-back-from-the-dead-thanks-to-ai",
       "source": "OMG! Ubuntu",
-      "published_at": "2026-12-21T23:29:28+00:00",
+      "published_at": "2026-12-23T03:29:14+00:00",
       "category": "linux",
       "tags": [
         "ubuntu",
@@ -305,11 +304,11 @@
       "article_type": "news"
     },
     {
-      "title": "Linux Now 2~3x Faster For Writing To Cheap USB Flash Drives With FAT32",
-      "summary": "For those using cheap USB 3.0 flash drives with the common FAT32 file-system default, writing to them can be much faster when moving to the Linux 7.5 kernel thanks to a now-merged optimization.",
-      "url": "https://www.phoronix.com/news/Linux-Faster-Writes-Cheap-Flash",
+      "title": "Linux 7.5 Makes Dynamic Debug Many Times Faster",
+      "summary": "For those making use of Linux's Dynamic Debug 'dyndbg' feature for dynamically enabling/disabling certain kernel code for additional debug information at run-time, the upcoming Linux 7.5 kernel is set to provide a significant speed boost.",
+      "url": "https://www.phoronix.com/news/Linux-7.5-Dynamic-Debug",
       "source": "Phoronix",
-      "published_at": "2026-12-21T15:06:31-05:00",
+      "published_at": "2026-12-22T16:45:00-05:00",
       "category": "linux",
       "tags": [
         "linux",
@@ -318,11 +317,24 @@
       "article_type": "news"
     },
     {
-      "title": "Faster 4K Direct I/O Reads With Linux 7.5",
-      "summary": "In addition to the 8~21% faster listing of big directories under Linux 7.5, another VFS change merged for this new kernel is providing faster 4K reads when using direct I/O.",
-      "url": "https://www.phoronix.com/news/Linux-7.5-Faster-4K-Direct-Read",
+      "title": "Geary mail client is back from the dead – no AI involved",
+      "summary": "Geary 51.0 still uses GTK3 and still has its fixed-width sidebar. Still, the update is a sign of life for a client whose absence has this year (2026) inspired a spate of AI-aided imitators, such as Convey and Hylki .",
+      "url": "https://www.omgubuntu.co.uk/2026/12/geary-51-update-back-from-the-dead",
+      "source": "OMG! Ubuntu",
+      "published_at": "2026-12-22T21:32:14+00:00",
+      "category": "linux",
+      "tags": [
+        "ubuntu",
+        "desktop"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Linux 7.3 Confirmed As This Year's LTS Kernel",
+      "summary": "While Linux 7.4 made it out ahead of the end of year, Linux 7.3 is now officially declared as the 2026 Long Term Support 'LTS' kernel version.",
+      "url": "https://www.phoronix.com/news/Linux-7.3-LTS-Confirmed",
       "source": "Phoronix",
-      "published_at": "2026-12-21T12:39:53-05:00",
+      "published_at": "2026-12-22T09:44:02-05:00",
       "category": "linux",
       "tags": [
         "linux",
