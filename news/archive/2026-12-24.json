@@ -1,0 +1,285 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T05:44:38Z",
+  "count": 21,
+  "articles": [
+    {
+      "title": "Zellij Release v0.46.2",
+      "summary": "Otherwise, plugin authors might need to make some small adjustments when compiling against the newer zellij-tile due to some dependency upgrades. Existing compiled plugins should continue working as normal. If you have trouble, please do not hesitate to use our support channels (Discord/Matrix).",
+      "url": "https://github.com/zellij-org/zellij/releases/tag/v0.46.2",
+      "source": "Zellij",
+      "published_at": "2026-12-23T09:49:36+00:00",
+      "category": "open_source",
+      "tags": [
+        "tui",
+        "terminal"
+      ],
+      "article_type": "release"
+    },
+    {
+      "title": "Proton Experimental gets fixes for Steam Frame, Metro Redux and more",
+      "summary": "A small holiday treat from Valve here with a fresh build of Proton Experimental to play with. This update arrived on December 22nd . The last update before this was December 11th .",
+      "url": "https://www.gamingonlinux.com/2026/12/proton-experimental-gets-fixes-for-steam-frame-metro-redux-and-more",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-23T09:17:57+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games",
+        "steam",
+        "proton"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Claude Code v2.1.358",
+      "summary": "Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf * , instead of asking or refusing.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+      "source": "Claude Code",
+      "published_at": "2026-12-24T03:55:01+00:00",
+      "category": "agent_tools",
+      "tags": [
+        "claude-code",
+        "ai-coding"
+      ],
+      "article_type": "release"
+    },
+    {
+      "title": "SCART Cable with USB Voltage for PAL CRT Users",
+      "summary": "Robert from RetroORK is now selling a high quality SCART to SCART cable, that includes USB power for PAL CRT’s – Simply plug the end with the USB cable attached into your PAL CRT and the proper voltage will be applied.",
+      "url": "https://retrorgb.com/scart-cable-with-usb-voltage-for-pal-crt-users.html",
+      "source": "RetroRGB",
+      "published_at": "2026-12-23T11:50:26+00:00",
+      "category": "retro_gaming",
+      "tags": [
+        "retro",
+        "gaming"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "How Animal Cells Encode Their Position in the Body",
+      "summary": "During the development of an animal from a single cell into a conglomeration of many cell and tissue types, there are a number of mechanisms in play that orchestrate the development along strict positional lines.",
+      "url": "https://hackaday.com/2026/12/23/how-animal-cells-encode-their-position-in-the-body",
+      "source": "Hackaday",
+      "published_at": "2026-12-24T03:00:48+00:00",
+      "category": "hardware",
+      "tags": [
+        "hardware",
+        "maker"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Motorola’s recently released MA2 wireless Android Auto adapter is already discounted",
+      "summary": "The MA2 is Motorola’s second-generation wireless Android Auto adapter, so you can throw the cable in the glovebox and connect immediately. It’s a good option among the wireless adapters released over the last couple of years.",
+      "url": "https://9to5google.com/2026/12/23/motorola-ma2-wireless-android-auto-discount",
+      "source": "9to5Google",
+      "published_at": "2026-12-23T19:40:09+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Overengineering a Router to Show off to Friends",
+      "summary": "Routers are one of the most important aspects of home networking. Concerned by that the aging Google WiFi router would become unsupported [Made By Dennis] decided to get a new one.",
+      "url": "https://hackaday.com/2026/12/23/overengineering-a-router-to-show-off-to-friends",
+      "source": "Hackaday",
+      "published_at": "2026-12-24T00:00:07+00:00",
+      "category": "hardware",
+      "tags": [
+        "hardware",
+        "maker"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Why macOS 27.3 has a scary new warning for Logitech mouse and keyboard users",
+      "summary": "Why does the software for your mouse need permission to access your photos, messages, and browsing history? Logitech is addressing a new privacy warning that Mac users may encounter when setting up or updating Logi Options+ on macOS 27.3.",
+      "url": "https://9to5mac.com/2026/12/23/why-macos-27-3-has-a-scary-new-warning-for-logitech-mouse-and-keyboard-users",
+      "source": "9to5Mac",
+      "published_at": "2026-12-23T19:05:42+00:00",
+      "category": "macos",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Lawnchair, the Pixel Launcher for everyone, gets major update with M3E, tablet & foldable support, more",
+      "summary": "Google’s Pixel Launcher is a clean experience, but whether you just want more from it or want to use it on another device, Lawnchair has been the go-to option in the Android community and, today, the developers are announcing a major new update.",
+      "url": "https://9to5google.com/2026/12/23/lawnchair-16-launcher-update",
+      "source": "9to5Google",
+      "published_at": "2026-12-23T19:15:00+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "iOS 27 gave AirPods Pro a convenient new setting, here’s how to use it",
+      "summary": "iOS 27 gave AirPods Pro a variety of new features , but there’s another addition that’s easy to miss: a convenient new setting in Control Center for Adaptive Audio.",
+      "url": "https://9to5mac.com/2026/12/23/ios-27-gave-airpods-pro-convenient-new-setting-heres-how-to-use-it",
+      "source": "9to5Mac",
+      "published_at": "2026-12-23T18:58:42+00:00",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Pixel 11 Pro extended look: Patience somewhat pays off if you want a samey Pixel [Video]",
+      "summary": "My preferred device in the Pro lineup is the smaller 11 Pro. The Pixel 11 Pro XL needs some tweaks, in my opinion, for the UI scaling to be “comfortable,” but it is still a better phone if you want the “optimum” Pixel experience.",
+      "url": "https://9to5google.com/2026/12/23/pixel-11-pro-extended-look",
+      "source": "9to5Google",
+      "published_at": "2026-12-23T17:00:00+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Age assurance frameworks and updates",
+      "summary": "Age assurance laws and related requirements continue to evolve across regions. Follow the latest developments and find new resources we’re adding to help you plan for the obligations that apply to your apps and games.",
+      "url": "https://developer.apple.com/news/age-assurance-frameworks-and-updates",
+      "source": "Apple Developer",
+      "published_at": "2026-12-23T09:00:45-08:00",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "developers"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "(Why) Are AI Models Dishonest?",
+      "summary": "Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training that rewards agreeable responses, but leaves open which contextual features lead a model to lie.",
+      "url": "https://arxiv.org/abs/2612.37768",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-24T00:00:00-05:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "article_type": "research"
+    },
+    {
+      "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+      "summary": "AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations unevaluated.",
+      "url": "https://arxiv.org/abs/2612.37838",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-24T00:00:00-05:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "article_type": "research"
+    },
+    {
+      "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+      "summary": "Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, and handoffs between organizations alter the build, the operating context, or the dependencies of a claim.",
+      "url": "https://arxiv.org/abs/2612.37840",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-24T00:00:00-05:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "research",
+        "models"
+      ],
+      "article_type": "research"
+    },
+    {
+      "title": "SteamOS 3.9.10 and SteamOS 3.10.3 Beta released with major upgrades",
+      "summary": "Valve just released SteamOS 3.9.10 as a Stable update, along with bringing SteamOS 3.10.3 Beta to be ready for some more testing. Looks like some fun holiday testing ahead, as the SteamOS 3.10 release is another big one.",
+      "url": "https://www.gamingonlinux.com/2026/12/steamos-3-9-10-and-steamos-3-10-3-beta-released-with-major-upgrades",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-22T08:42:15+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Save on VR titles for your Steam Frame with this new Fanatical bundle",
+      "summary": "Another nice selection here for you in the Fanatical Bundle your own VR Unleashed Bundle . Could be a good one for the Steam Frame.",
+      "url": "https://www.gamingonlinux.com/2026/12/save-on-vr-titles-for-your-steam-frame-with-this-new-fanatical-bundle",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-21T15:07:03+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games",
+        "steam"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
+      "summary": "While large language models have achieved remarkable success on formal benchmarks, from winning mathematical Olympiads to solving challenging coding competitions, their ability to reason through multi-constraint logic problems grounded in naturalistic contexts remains underexplored.",
+      "url": "https://arxiv.org/abs/2612.37882",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-24T00:00:00-05:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "article_type": "research"
+    },
+    {
+      "title": "Firefox crashes on launch in Ubuntu 26.10 after kernel update",
+      "summary": "Some Ubuntu 26.10 users report that Firefox (and other browsers based on it) no longer open with the latest 7.3 kernel update. Affected users say Firefox, Zen Browser and LibreWolf are among browsers crash on launch after applying and booting the recent 7.3.0-23-generic kernel update.",
+      "url": "https://www.omgubuntu.co.uk/2026/12/firefox-crash-on-launch-ubuntu",
+      "source": "OMG! Ubuntu",
+      "published_at": "2026-12-24T01:09:11+00:00",
+      "category": "linux",
+      "tags": [
+        "ubuntu",
+        "desktop"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Running Linux On The Apple M6 Mac Mini Is Surprisingly Successful",
+      "summary": "Well, consider me surprised and impressed. The Apple M6 Mac Mini that just released in September is now up and running on Linux just three months later!",
+      "url": "https://www.phoronix.com/review/apple-m6-mac-mini-linux",
+      "source": "Phoronix",
+      "published_at": "2026-12-23T14:12:07-05:00",
+      "category": "linux",
+      "tags": [
+        "linux",
+        "open-source"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Windows 11 Arm64 vs. Linux Performance On The Qualcomm Snapdragon X2 Elite Extreme",
+      "summary": "With Qualcomm partners shipping Snapdragon X2 laptops so far using Windows 11 Arm64, there is a lot of curiosity for how Linux performs relative to it.",
+      "url": "https://www.phoronix.com/review/windows-linux-arm64-snapdragon-x2",
+      "source": "Phoronix",
+      "published_at": "2026-12-23T09:25:10-05:00",
+      "category": "linux",
+      "tags": [
+        "linux",
+        "open-source"
+      ],
+      "article_type": "news"
+    }
+  ]
+}
