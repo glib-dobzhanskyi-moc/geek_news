@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "date": "2026-12-24",
-  "generated_at": "2026-12-24T05:44:38Z",
-  "count": 21,
+  "generated_at": "2026-12-24T11:57:09Z",
+  "count": 24,
   "articles": [
     {
       "title": "Zellij Release v0.46.2",
@@ -33,6 +33,19 @@
       "article_type": "news"
     },
     {
+      "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
+      "summary": "Google's new AI model for cyber defense, Gemini Helium for cyber, is designed to coordinate multiple subagents in parallel. Google says it patched security vulnerabilities nearly as well as the larger Neon model on CWE-Bench v2 at half the cost.",
+      "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense",
+      "source": "The Decoder",
+      "published_at": "2026-12-24T11:46:27+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
       "title": "Claude Code v2.1.358",
       "summary": "Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf * , instead of asking or refusing.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
@@ -59,19 +72,6 @@
       "article_type": "news"
     },
     {
-      "title": "How Animal Cells Encode Their Position in the Body",
-      "summary": "During the development of an animal from a single cell into a conglomeration of many cell and tissue types, there are a number of mechanisms in play that orchestrate the development along strict positional lines.",
-      "url": "https://hackaday.com/2026/12/23/how-animal-cells-encode-their-position-in-the-body",
-      "source": "Hackaday",
-      "published_at": "2026-12-24T03:00:48+00:00",
-      "category": "hardware",
-      "tags": [
-        "hardware",
-        "maker"
-      ],
-      "article_type": "news"
-    },
-    {
       "title": "Motorola’s recently released MA2 wireless Android Auto adapter is already discounted",
       "summary": "The MA2 is Motorola’s second-generation wireless Android Auto adapter, so you can throw the cable in the glovebox and connect immediately. It’s a good option among the wireless adapters released over the last couple of years.",
       "url": "https://9to5google.com/2026/12/23/motorola-ma2-wireless-android-auto-discount",
@@ -85,11 +85,24 @@
       "article_type": "news"
     },
     {
-      "title": "Overengineering a Router to Show off to Friends",
-      "summary": "Routers are one of the most important aspects of home networking. Concerned by that the aging Google WiFi router would become unsupported [Made By Dennis] decided to get a new one.",
-      "url": "https://hackaday.com/2026/12/23/overengineering-a-router-to-show-off-to-friends",
+      "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
+      "summary": "Anthropic's Exploration Grant Program requires applicants to waive any claim arising from similarities with research the company pursues independently. Nothing in the terms obliges Anthropic to hold back from independent work in any field.",
+      "url": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research",
+      "source": "The Decoder",
+      "published_at": "2026-12-24T11:23:16+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Fixture Based 3D Printing for No Supports",
+      "summary": "Imo the problem with supports is that multi-material printing wasted years on the single-hotend path. At least in this context I feel that even simple IDEX printers invariably advance experimentation with low adhesion filament combinations, which then lead to non-planar print surfaces and likely also fixture approaches.",
+      "url": "https://hackaday.com/2026/12/24/fixture-based-3d-printing-for-no-supports",
       "source": "Hackaday",
-      "published_at": "2026-12-24T00:00:07+00:00",
+      "published_at": "2026-12-24T09:00:07+00:00",
       "category": "hardware",
       "tags": [
         "hardware",
@@ -120,6 +133,19 @@
       "tags": [
         "android",
         "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Merry Christmascene!",
+      "summary": "Christmascene is what you get when chemists from the International Iberian Nanotechnology Laboratory (INL), in Portugal, Empa in Switzerland, TU Dresden , and the Max Planck Institute of Microstructure Physics in Germany get together over the design for a Christmas card.",
+      "url": "https://hackaday.com/2026/12/23/merry-christmascene",
+      "source": "Hackaday",
+      "published_at": "2026-12-24T06:00:38+00:00",
+      "category": "hardware",
+      "tags": [
+        "hardware",
+        "maker"
       ],
       "article_type": "news"
     },
@@ -226,6 +252,19 @@
         "linux-gaming",
         "games",
         "steam"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Linux 7.5 Adds Ability To Dump Data To SPI Memory During Kernel Panic",
+      "summary": "In addition to making Dynamic Debug faster and an option to make kernel stack traces always more useful, the in-development Linux 7.5 kernel is adding another debugging improvement in now supporting dumping data to SPI memory during kernel panics.",
+      "url": "https://www.phoronix.com/news/Linux-7.5-SPI",
+      "source": "Phoronix",
+      "published_at": "2026-12-24T06:12:57-05:00",
+      "category": "linux",
+      "tags": [
+        "linux",
+        "open-source"
       ],
       "article_type": "news"
     },
