@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "date": "2026-12-24",
-  "generated_at": "2026-12-24T11:57:09Z",
+  "generated_at": "2026-12-24T12:38:24Z",
   "count": 24,
   "articles": [
     {
@@ -72,6 +72,19 @@
       "article_type": "news"
     },
     {
+      "title": "Would a ‘spec reduction’ for the iPhone 20 Pro even matter?",
+      "summary": "Bloomberg’s Mark Gurman yesterday said there has been “a spec reduction” for next year’s 20th anniversary iPhone . This echoed a somewhat confusing report back in August that suggested Apple had cancelled plans for the long-expected “single slab of glass” design.",
+      "url": "https://9to5mac.com/2026/12/24/would-a-spec-reduction-for-the-iphone-20-pro-even-matter",
+      "source": "9to5Mac",
+      "published_at": "2026-12-24T12:32:38+00:00",
+      "category": "hardware",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
       "title": "Motorola’s recently released MA2 wireless Android Auto adapter is already discounted",
       "summary": "The MA2 is Motorola’s second-generation wireless Android Auto adapter, so you can throw the cable in the glovebox and connect immediately. It’s a good option among the wireless adapters released over the last couple of years.",
       "url": "https://9to5google.com/2026/12/23/motorola-ma2-wireless-android-auto-discount",
@@ -98,28 +111,15 @@
       "article_type": "news"
     },
     {
-      "title": "Fixture Based 3D Printing for No Supports",
-      "summary": "Imo the problem with supports is that multi-material printing wasted years on the single-hotend path. At least in this context I feel that even simple IDEX printers invariably advance experimentation with low adhesion filament combinations, which then lead to non-planar print surfaces and likely also fixture approaches.",
-      "url": "https://hackaday.com/2026/12/24/fixture-based-3d-printing-for-no-supports",
+      "title": "The Voyager 1 Spacecraft Returns Science Data Again",
+      "summary": "On November 14 of this year the Voyager 1 spacecraft abruptly ceased sending science and engineering data, leaving only the carrier signal as the sole sign that the spacecraft was still functional.",
+      "url": "https://hackaday.com/2026/12/24/the-voyager-1-spacecraft-returns-science-data-again",
       "source": "Hackaday",
-      "published_at": "2026-12-24T09:00:07+00:00",
+      "published_at": "2026-12-24T12:00:43+00:00",
       "category": "hardware",
       "tags": [
         "hardware",
         "maker"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Why macOS 27.3 has a scary new warning for Logitech mouse and keyboard users",
-      "summary": "Why does the software for your mouse need permission to access your photos, messages, and browsing history? Logitech is addressing a new privacy warning that Mac users may encounter when setting up or updating Logi Options+ on macOS 27.3.",
-      "url": "https://9to5mac.com/2026/12/23/why-macos-27-3-has-a-scary-new-warning-for-logitech-mouse-and-keyboard-users",
-      "source": "9to5Mac",
-      "published_at": "2026-12-23T19:05:42+00:00",
-      "category": "macos",
-      "tags": [
-        "apple",
-        "devices"
       ],
       "article_type": "news"
     },
@@ -137,25 +137,12 @@
       "article_type": "news"
     },
     {
-      "title": "Merry Christmascene!",
-      "summary": "Christmascene is what you get when chemists from the International Iberian Nanotechnology Laboratory (INL), in Portugal, Empa in Switzerland, TU Dresden , and the Max Planck Institute of Microstructure Physics in Germany get together over the design for a Christmas card.",
-      "url": "https://hackaday.com/2026/12/23/merry-christmascene",
-      "source": "Hackaday",
-      "published_at": "2026-12-24T06:00:38+00:00",
-      "category": "hardware",
-      "tags": [
-        "hardware",
-        "maker"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "iOS 27 gave AirPods Pro a convenient new setting, here’s how to use it",
-      "summary": "iOS 27 gave AirPods Pro a variety of new features , but there’s another addition that’s easy to miss: a convenient new setting in Control Center for Adaptive Audio.",
-      "url": "https://9to5mac.com/2026/12/23/ios-27-gave-airpods-pro-convenient-new-setting-heres-how-to-use-it",
+      "title": "Why macOS 27.3 has a scary new warning for Logitech mouse and keyboard users",
+      "summary": "Why does the software for your mouse need permission to access your photos, messages, and browsing history? Logitech is addressing a new privacy warning that Mac users may encounter when setting up or updating Logi Options+ on macOS 27.3.",
+      "url": "https://9to5mac.com/2026/12/23/why-macos-27-3-has-a-scary-new-warning-for-logitech-mouse-and-keyboard-users",
       "source": "9to5Mac",
-      "published_at": "2026-12-23T18:58:42+00:00",
-      "category": "ios",
+      "published_at": "2026-12-23T19:05:42+00:00",
+      "category": "macos",
       "tags": [
         "apple",
         "devices"
@@ -172,6 +159,19 @@
       "tags": [
         "android",
         "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "iOS 27 gave AirPods Pro a convenient new setting, here’s how to use it",
+      "summary": "iOS 27 gave AirPods Pro a variety of new features , but there’s another addition that’s easy to miss: a convenient new setting in Control Center for Adaptive Audio.",
+      "url": "https://9to5mac.com/2026/12/23/ios-27-gave-airpods-pro-convenient-new-setting-heres-how-to-use-it",
+      "source": "9to5Mac",
+      "published_at": "2026-12-23T18:58:42+00:00",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "devices"
       ],
       "article_type": "news"
     },
