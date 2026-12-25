@@ -1,15 +1,15 @@
 {
   "schema_version": 2,
   "date": "2026-12-25",
-  "generated_at": "2026-12-25T05:34:33Z",
-  "count": 14,
+  "generated_at": "2026-12-25T12:24:42Z",
+  "count": 15,
   "articles": [
     {
-      "title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
-      "summary": "Claude Code creator Boris Cherny does 95% of his work in the cloud. Instead of spelling out every step, he hands off entire chunks of work to independent sessions running in auto mode.",
-      "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool",
+      "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
+      "summary": "A new benchmark from Google Deepmind puts 12 AI models to work in replicas of Gmail, Slack, and other services. Even the best model fails at nearly a third of the tasks.",
+      "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds",
       "source": "The Decoder",
-      "published_at": "2026-12-24T15:01:33+00:00",
+      "published_at": "2026-12-25T08:00:10+00:00",
       "category": "ai",
       "tags": [
         "ai",
@@ -31,11 +31,11 @@
       "article_type": "news"
     },
     {
-      "title": "Extracting Time From Broadcast TV",
-      "summary": "Clocks and time are so ubiquitous in society and human existence that we often take for granted the amount of effort that goes into coordinating a worldwide time standard.",
-      "url": "https://hackaday.com/2026/12/24/extracting-time-from-broadcast-tv",
+      "title": "MASS-ively Skeumorphic Interface Makes Digital Music Fun Again",
+      "summary": "It does precisely what it says on the tin: serves as an unofficial front-end to Music Assistant that displays your albums as CDs sitting on a shelf for you to select and play through that service.",
+      "url": "https://hackaday.com/2026/12/25/mass-ively-skeumorphic-interface-makes-digital-music-fun-again",
       "source": "Hackaday",
-      "published_at": "2026-12-25T03:00:25+00:00",
+      "published_at": "2026-12-25T12:00:48+00:00",
       "category": "hardware",
       "tags": [
         "hardware",
@@ -70,11 +70,11 @@
       "article_type": "technical_article"
     },
     {
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "summary": "Things , a popular to-do app and Apple’s 2026 Mac App of the Year , is opening its doors to AI assistants. The company announced this week its support for Model Context Protocol (MCP) in public beta, allowing users to connect their AI apps and assistants to the Things app.",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-24T15:00:00+00:00",
+      "title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
+      "summary": "Claude Code creator Boris Cherny does 95% of his work in the cloud. Instead of spelling out every step, he hands off entire chunks of work to independent sessions running in auto mode.",
+      "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool",
+      "source": "The Decoder",
+      "published_at": "2026-12-24T15:01:33+00:00",
       "category": "ai",
       "tags": [
         "ai",
@@ -109,6 +109,32 @@
       "article_type": "news"
     },
     {
+      "title": "SVT-AV2 v0.1 Tagged As First Official Release",
+      "summary": "Following the recent open-source availability of SVT-AV2 as a performance-focused, CPU-based encoder for the new AV2 video format, SVT-AV2 v0.1 is now available as the first official version.",
+      "url": "https://www.phoronix.com/news/SVT-AV2-0.1",
+      "source": "Phoronix",
+      "published_at": "2026-12-25T02:00:00-05:00",
+      "category": "linux",
+      "tags": [
+        "linux",
+        "open-source"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "summary": "Things , a popular to-do app and Apple’s 2026 Mac App of the Year , is opening its doors to AI assistants. The company announced this week its support for Model Context Protocol (MCP) in public beta, allowing users to connect their AI apps and assistants to the Things app.",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-24T15:00:00+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
       "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
       "summary": "Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including which organisms contributed sequences, which task it learned and which motifs it recognises.",
       "url": "https://arxiv.org/abs/2612.39780",
@@ -136,32 +162,6 @@
       "article_type": "research"
     },
     {
-      "title": "Design and Analysis of Nano Medical Foundation Models",
-      "summary": "This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question answering (QA). The workflow integrates synthetic data generation, architectural hyperparameter tuning, and a three-level evaluation methodology measuring training-set memorization, paraphrase generalization, and knowledge-based generalization.",
-      "url": "https://arxiv.org/abs/2612.39824",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-25T00:00:00-05:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "research"
-      ],
-      "article_type": "research"
-    },
-    {
-      "title": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels",
-      "summary": "Rolling-horizon satellite scheduling for moving vessels requires observation opportunities to be updated as automatic identification system (AIS) reports and imaging requests change. This letter develops dependency-aware incremental maintenance (DAIM) for geometric visibility windows and request-constrained execution envelopes.",
-      "url": "https://arxiv.org/abs/2612.39826",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-25T00:00:00-05:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "research"
-      ],
-      "article_type": "research"
-    },
-    {
       "title": "CachyOS Ending 2026 With Some Performance Improvements, Some Regressions",
       "summary": "In being curious about the performance impact of their new Linux 7.4 kernel and other recent package upgrades in ending out 2026, I ran some benchmarks of the latest CachyOS state as of 22 December compared to some prior benchmarks done on 5 November.",
       "url": "https://www.phoronix.com/review/cachyos-december-2026",
@@ -173,6 +173,19 @@
         "open-source"
       ],
       "article_type": "news"
+    },
+    {
+      "title": "Design and Analysis of Nano Medical Foundation Models",
+      "summary": "This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question answering (QA). The workflow integrates synthetic data generation, architectural hyperparameter tuning, and a three-level evaluation methodology measuring training-set memorization, paraphrase generalization, and knowledge-based generalization.",
+      "url": "https://arxiv.org/abs/2612.39824",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-25T00:00:00-05:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "article_type": "research"
     },
     {
       "title": "Linux 7.5 Lands Improvement For File Deduplication Tools",
