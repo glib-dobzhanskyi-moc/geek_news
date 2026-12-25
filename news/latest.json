@@ -1,43 +1,15 @@
 {
   "schema_version": 2,
-  "date": "2026-12-24",
-  "generated_at": "2026-12-24T12:38:24Z",
-  "count": 24,
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T05:34:33Z",
+  "count": 14,
   "articles": [
     {
-      "title": "Zellij Release v0.46.2",
-      "summary": "Otherwise, plugin authors might need to make some small adjustments when compiling against the newer zellij-tile due to some dependency upgrades. Existing compiled plugins should continue working as normal. If you have trouble, please do not hesitate to use our support channels (Discord/Matrix).",
-      "url": "https://github.com/zellij-org/zellij/releases/tag/v0.46.2",
-      "source": "Zellij",
-      "published_at": "2026-12-23T09:49:36+00:00",
-      "category": "open_source",
-      "tags": [
-        "tui",
-        "terminal"
-      ],
-      "article_type": "release"
-    },
-    {
-      "title": "Proton Experimental gets fixes for Steam Frame, Metro Redux and more",
-      "summary": "A small holiday treat from Valve here with a fresh build of Proton Experimental to play with. This update arrived on December 22nd . The last update before this was December 11th .",
-      "url": "https://www.gamingonlinux.com/2026/12/proton-experimental-gets-fixes-for-steam-frame-metro-redux-and-more",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-23T09:17:57+00:00",
-      "category": "linux",
-      "tags": [
-        "linux-gaming",
-        "games",
-        "steam",
-        "proton"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
-      "summary": "Google's new AI model for cyber defense, Gemini Helium for cyber, is designed to coordinate multiple subagents in parallel. Google says it patched security vulnerabilities nearly as well as the larger Neon model on CWE-Bench v2 at half the cost.",
-      "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense",
+      "title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
+      "summary": "Claude Code creator Boris Cherny does 95% of his work in the cloud. Instead of spelling out every step, he hands off entire chunks of work to independent sessions running in auto mode.",
+      "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool",
       "source": "The Decoder",
-      "published_at": "2026-12-24T11:46:27+00:00",
+      "published_at": "2026-12-24T15:01:33+00:00",
       "category": "ai",
       "tags": [
         "ai",
@@ -46,24 +18,11 @@
       "article_type": "news"
     },
     {
-      "title": "Claude Code v2.1.358",
-      "summary": "Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf * , instead of asking or refusing.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
-      "source": "Claude Code",
-      "published_at": "2026-12-24T03:55:01+00:00",
-      "category": "agent_tools",
-      "tags": [
-        "claude-code",
-        "ai-coding"
-      ],
-      "article_type": "release"
-    },
-    {
-      "title": "SCART Cable with USB Voltage for PAL CRT Users",
-      "summary": "Robert from RetroORK is now selling a high quality SCART to SCART cable, that includes USB power for PAL CRT’s – Simply plug the end with the USB cable attached into your PAL CRT and the proper voltage will be applied.",
-      "url": "https://retrorgb.com/scart-cable-with-usb-voltage-for-pal-crt-users.html",
+      "title": "OSSC Composite & S-Video Support Updated",
+      "summary": "Developer manfredi90 has just posted an update to his alternate firmware for the original OSSC that adds composite and S-Video support. This update improves compatibility with all displays and capture cards, including CRT’s.",
+      "url": "https://retrorgb.com/ossc-composite-s-video-support-updated.html",
       "source": "RetroRGB",
-      "published_at": "2026-12-23T11:50:26+00:00",
+      "published_at": "2026-12-24T21:07:54+00:00",
       "category": "retro_gaming",
       "tags": [
         "retro",
@@ -72,50 +31,11 @@
       "article_type": "news"
     },
     {
-      "title": "Would a ‘spec reduction’ for the iPhone 20 Pro even matter?",
-      "summary": "Bloomberg’s Mark Gurman yesterday said there has been “a spec reduction” for next year’s 20th anniversary iPhone . This echoed a somewhat confusing report back in August that suggested Apple had cancelled plans for the long-expected “single slab of glass” design.",
-      "url": "https://9to5mac.com/2026/12/24/would-a-spec-reduction-for-the-iphone-20-pro-even-matter",
-      "source": "9to5Mac",
-      "published_at": "2026-12-24T12:32:38+00:00",
-      "category": "hardware",
-      "tags": [
-        "apple",
-        "devices"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Motorola’s recently released MA2 wireless Android Auto adapter is already discounted",
-      "summary": "The MA2 is Motorola’s second-generation wireless Android Auto adapter, so you can throw the cable in the glovebox and connect immediately. It’s a good option among the wireless adapters released over the last couple of years.",
-      "url": "https://9to5google.com/2026/12/23/motorola-ma2-wireless-android-auto-discount",
-      "source": "9to5Google",
-      "published_at": "2026-12-23T19:40:09+00:00",
-      "category": "android",
-      "tags": [
-        "android",
-        "google"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
-      "summary": "Anthropic's Exploration Grant Program requires applicants to waive any claim arising from similarities with research the company pursues independently. Nothing in the terms obliges Anthropic to hold back from independent work in any field.",
-      "url": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research",
-      "source": "The Decoder",
-      "published_at": "2026-12-24T11:23:16+00:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "models"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "The Voyager 1 Spacecraft Returns Science Data Again",
-      "summary": "On November 14 of this year the Voyager 1 spacecraft abruptly ceased sending science and engineering data, leaving only the carrier signal as the sole sign that the spacecraft was still functional.",
-      "url": "https://hackaday.com/2026/12/24/the-voyager-1-spacecraft-returns-science-data-again",
+      "title": "Extracting Time From Broadcast TV",
+      "summary": "Clocks and time are so ubiquitous in society and human existence that we often take for granted the amount of effort that goes into coordinating a worldwide time standard.",
+      "url": "https://hackaday.com/2026/12/24/extracting-time-from-broadcast-tv",
       "source": "Hackaday",
-      "published_at": "2026-12-24T12:00:43+00:00",
+      "published_at": "2026-12-25T03:00:25+00:00",
       "category": "hardware",
       "tags": [
         "hardware",
@@ -124,25 +44,12 @@
       "article_type": "news"
     },
     {
-      "title": "Lawnchair, the Pixel Launcher for everyone, gets major update with M3E, tablet & foldable support, more",
-      "summary": "Google’s Pixel Launcher is a clean experience, but whether you just want more from it or want to use it on another device, Lawnchair has been the go-to option in the Android community and, today, the developers are announcing a major new update.",
-      "url": "https://9to5google.com/2026/12/23/lawnchair-16-launcher-update",
-      "source": "9to5Google",
-      "published_at": "2026-12-23T19:15:00+00:00",
-      "category": "android",
-      "tags": [
-        "android",
-        "google"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Why macOS 27.3 has a scary new warning for Logitech mouse and keyboard users",
-      "summary": "Why does the software for your mouse need permission to access your photos, messages, and browsing history? Logitech is addressing a new privacy warning that Mac users may encounter when setting up or updating Logi Options+ on macOS 27.3.",
-      "url": "https://9to5mac.com/2026/12/23/why-macos-27-3-has-a-scary-new-warning-for-logitech-mouse-and-keyboard-users",
+      "title": "iPhone 20 Pro leak offers a closer look at rumored quad-curved glass",
+      "summary": "Apple has big plans for the iPhone 20 Pro series launching next year, including a dramatic redesign with quad-curved glass. A new leak today allegedly reveals a closer look at one of the components that will enable the bezel-free design.",
+      "url": "https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak",
       "source": "9to5Mac",
-      "published_at": "2026-12-23T19:05:42+00:00",
-      "category": "macos",
+      "published_at": "2026-12-25T01:33:46+00:00",
+      "category": "hardware",
       "tags": [
         "apple",
         "devices"
@@ -150,24 +57,50 @@
       "article_type": "news"
     },
     {
-      "title": "Pixel 11 Pro extended look: Patience somewhat pays off if you want a samey Pixel [Video]",
-      "summary": "My preferred device in the Pro lineup is the smaller 11 Pro. The Pixel 11 Pro XL needs some tweaks, in my opinion, for the UI scaling to be “comfortable,” but it is still a better phone if you want the “optimum” Pixel experience.",
-      "url": "https://9to5google.com/2026/12/23/pixel-11-pro-extended-look",
-      "source": "9to5Google",
-      "published_at": "2026-12-23T17:00:00+00:00",
-      "category": "android",
+      "title": "Announcing Rust 1.101.0",
+      "summary": "The Rust team is happy to announce a new version of Rust, 1.101.0. Rust is a programming language empowering everyone to build reliable and efficient software.",
+      "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0",
+      "source": "Rust Blog",
+      "published_at": "2026-12-24T00:00:00+00:00",
+      "category": "programming",
       "tags": [
-        "android",
-        "google"
+        "rust",
+        "language"
+      ],
+      "article_type": "technical_article"
+    },
+    {
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "summary": "Things , a popular to-do app and Apple’s 2026 Mac App of the Year , is opening its doors to AI assistants. The company announced this week its support for Model Context Protocol (MCP) in public beta, allowing users to connect their AI apps and assistants to the Things app.",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-24T15:00:00+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
       ],
       "article_type": "news"
     },
     {
-      "title": "iOS 27 gave AirPods Pro a convenient new setting, here’s how to use it",
-      "summary": "iOS 27 gave AirPods Pro a variety of new features , but there’s another addition that’s easy to miss: a convenient new setting in Control Center for Adaptive Audio.",
-      "url": "https://9to5mac.com/2026/12/23/ios-27-gave-airpods-pro-convenient-new-setting-heres-how-to-use-it",
+      "title": "Super ZSNES v0.4 Released",
+      "summary": "Developer zsKnight has just released the latest update to the Super ZSNES emulator. This version includes a 120Hz “fluidity” mode, as well as new visual and audio enhancements.",
+      "url": "https://retrorgb.com/super-zsnes-v0-4-released.html",
+      "source": "RetroRGB",
+      "published_at": "2026-12-24T20:51:31+00:00",
+      "category": "retro_gaming",
+      "tags": [
+        "retro",
+        "gaming"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "iOS 27 added a handy iCloud Photos feature that’s perfect for the holidays",
+      "summary": "The Photos app has long offered the ability to manually resume iCloud syncing when it’s paused. However, iOS 27 adds a new option that goes a step further: you can tell your iPhone to prioritize uploading everything you capture for the rest of the day.",
+      "url": "https://9to5mac.com/2026/12/24/ios-27-icloud-photos-sync-immediately",
       "source": "9to5Mac",
-      "published_at": "2026-12-23T18:58:42+00:00",
+      "published_at": "2026-12-24T21:04:38+00:00",
       "category": "ios",
       "tags": [
         "apple",
@@ -176,50 +109,11 @@
       "article_type": "news"
     },
     {
-      "title": "Age assurance frameworks and updates",
-      "summary": "Age assurance laws and related requirements continue to evolve across regions. Follow the latest developments and find new resources we’re adding to help you plan for the obligations that apply to your apps and games.",
-      "url": "https://developer.apple.com/news/age-assurance-frameworks-and-updates",
-      "source": "Apple Developer",
-      "published_at": "2026-12-23T09:00:45-08:00",
-      "category": "ios",
-      "tags": [
-        "apple",
-        "developers"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "(Why) Are AI Models Dishonest?",
-      "summary": "Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training that rewards agreeable responses, but leaves open which contextual features lead a model to lie.",
-      "url": "https://arxiv.org/abs/2612.37768",
+      "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+      "summary": "Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including which organisms contributed sequences, which task it learned and which motifs it recognises.",
+      "url": "https://arxiv.org/abs/2612.39780",
       "source": "arXiv cs.AI",
-      "published_at": "2026-12-24T00:00:00-05:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "research"
-      ],
-      "article_type": "research"
-    },
-    {
-      "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
-      "summary": "AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations unevaluated.",
-      "url": "https://arxiv.org/abs/2612.37838",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-24T00:00:00-05:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "research"
-      ],
-      "article_type": "research"
-    },
-    {
-      "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
-      "summary": "Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, and handoffs between organizations alter the build, the operating context, or the dependencies of a claim.",
-      "url": "https://arxiv.org/abs/2612.37840",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-24T00:00:00-05:00",
+      "published_at": "2026-12-25T00:00:00-05:00",
       "category": "ai",
       "tags": [
         "ai",
@@ -229,51 +123,11 @@
       "article_type": "research"
     },
     {
-      "title": "SteamOS 3.9.10 and SteamOS 3.10.3 Beta released with major upgrades",
-      "summary": "Valve just released SteamOS 3.9.10 as a Stable update, along with bringing SteamOS 3.10.3 Beta to be ready for some more testing. Looks like some fun holiday testing ahead, as the SteamOS 3.10 release is another big one.",
-      "url": "https://www.gamingonlinux.com/2026/12/steamos-3-9-10-and-steamos-3-10-3-beta-released-with-major-upgrades",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-22T08:42:15+00:00",
-      "category": "linux",
-      "tags": [
-        "linux-gaming",
-        "games"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Save on VR titles for your Steam Frame with this new Fanatical bundle",
-      "summary": "Another nice selection here for you in the Fanatical Bundle your own VR Unleashed Bundle . Could be a good one for the Steam Frame.",
-      "url": "https://www.gamingonlinux.com/2026/12/save-on-vr-titles-for-your-steam-frame-with-this-new-fanatical-bundle",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-21T15:07:03+00:00",
-      "category": "linux",
-      "tags": [
-        "linux-gaming",
-        "games",
-        "steam"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Linux 7.5 Adds Ability To Dump Data To SPI Memory During Kernel Panic",
-      "summary": "In addition to making Dynamic Debug faster and an option to make kernel stack traces always more useful, the in-development Linux 7.5 kernel is adding another debugging improvement in now supporting dumping data to SPI memory during kernel panics.",
-      "url": "https://www.phoronix.com/news/Linux-7.5-SPI",
-      "source": "Phoronix",
-      "published_at": "2026-12-24T06:12:57-05:00",
-      "category": "linux",
-      "tags": [
-        "linux",
-        "open-source"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
-      "summary": "While large language models have achieved remarkable success on formal benchmarks, from winning mathematical Olympiads to solving challenging coding competitions, their ability to reason through multi-constraint logic problems grounded in naturalistic contexts remains underexplored.",
-      "url": "https://arxiv.org/abs/2612.37882",
+      "title": "Safe Automated Research",
+      "summary": "As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superalignment problem from controlling superintelligence to creating trustworthy automated research assistants who can work thousands of hours on alignment problems.",
+      "url": "https://arxiv.org/abs/2612.39815",
       "source": "arXiv cs.AI",
-      "published_at": "2026-12-24T00:00:00-05:00",
+      "published_at": "2026-12-25T00:00:00-05:00",
       "category": "ai",
       "tags": [
         "ai",
@@ -282,24 +136,37 @@
       "article_type": "research"
     },
     {
-      "title": "Firefox crashes on launch in Ubuntu 26.10 after kernel update",
-      "summary": "Some Ubuntu 26.10 users report that Firefox (and other browsers based on it) no longer open with the latest 7.3 kernel update. Affected users say Firefox, Zen Browser and LibreWolf are among browsers crash on launch after applying and booting the recent 7.3.0-23-generic kernel update.",
-      "url": "https://www.omgubuntu.co.uk/2026/12/firefox-crash-on-launch-ubuntu",
-      "source": "OMG! Ubuntu",
-      "published_at": "2026-12-24T01:09:11+00:00",
-      "category": "linux",
+      "title": "Design and Analysis of Nano Medical Foundation Models",
+      "summary": "This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question answering (QA). The workflow integrates synthetic data generation, architectural hyperparameter tuning, and a three-level evaluation methodology measuring training-set memorization, paraphrase generalization, and knowledge-based generalization.",
+      "url": "https://arxiv.org/abs/2612.39824",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-25T00:00:00-05:00",
+      "category": "ai",
       "tags": [
-        "ubuntu",
-        "desktop"
+        "ai",
+        "research"
       ],
-      "article_type": "news"
+      "article_type": "research"
     },
     {
-      "title": "Running Linux On The Apple M6 Mac Mini Is Surprisingly Successful",
-      "summary": "Well, consider me surprised and impressed. The Apple M6 Mac Mini that just released in September is now up and running on Linux just three months later!",
-      "url": "https://www.phoronix.com/review/apple-m6-mac-mini-linux",
+      "title": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels",
+      "summary": "Rolling-horizon satellite scheduling for moving vessels requires observation opportunities to be updated as automatic identification system (AIS) reports and imaging requests change. This letter develops dependency-aware incremental maintenance (DAIM) for geometric visibility windows and request-constrained execution envelopes.",
+      "url": "https://arxiv.org/abs/2612.39826",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-25T00:00:00-05:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "article_type": "research"
+    },
+    {
+      "title": "CachyOS Ending 2026 With Some Performance Improvements, Some Regressions",
+      "summary": "In being curious about the performance impact of their new Linux 7.4 kernel and other recent package upgrades in ending out 2026, I ran some benchmarks of the latest CachyOS state as of 22 December compared to some prior benchmarks done on 5 November.",
+      "url": "https://www.phoronix.com/review/cachyos-december-2026",
       "source": "Phoronix",
-      "published_at": "2026-12-23T14:12:07-05:00",
+      "published_at": "2026-12-24T10:18:15-05:00",
       "category": "linux",
       "tags": [
         "linux",
@@ -308,11 +175,11 @@
       "article_type": "news"
     },
     {
-      "title": "Windows 11 Arm64 vs. Linux Performance On The Qualcomm Snapdragon X2 Elite Extreme",
-      "summary": "With Qualcomm partners shipping Snapdragon X2 laptops so far using Windows 11 Arm64, there is a lot of curiosity for how Linux performs relative to it.",
-      "url": "https://www.phoronix.com/review/windows-linux-arm64-snapdragon-x2",
+      "title": "Linux 7.5 Lands Improvement For File Deduplication Tools",
+      "summary": "Merged earlier this week as part of the VFS improvements for Linux 7.5 is a new flag for the FIDEDUPERANGE ioctl used by user-space file deduplication tools.",
+      "url": "https://www.phoronix.com/news/Linux-7.5-File-Dedupe",
       "source": "Phoronix",
-      "published_at": "2026-12-23T09:25:10-05:00",
+      "published_at": "2026-12-24T08:50:36-05:00",
       "category": "linux",
       "tags": [
         "linux",
