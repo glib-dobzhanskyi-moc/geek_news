@@ -1,15 +1,28 @@
 {
   "schema_version": 2,
-  "date": "2026-12-25",
-  "generated_at": "2026-12-25T12:24:42Z",
-  "count": 15,
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T11:16:55Z",
+  "count": 10,
   "articles": [
     {
-      "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
-      "summary": "A new benchmark from Google Deepmind puts 12 AI models to work in replicas of Gmail, Slack, and other services. Even the best model fails at nearly a third of the tasks.",
-      "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds",
+      "title": "Lazygit v0.69.0",
+      "summary": "Lazygit now has a builtin diff renderer similar to delta, so you get a pleasing visual appearance out of the box without having to install and configure an external diff renderer. Using delta might still be useful for users who want syntax highlighting, which the builtin one doesn't have, or side-by-side diffs.",
+      "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.69.0",
+      "source": "Lazygit",
+      "published_at": "2026-12-25T13:48:44+00:00",
+      "category": "open_source",
+      "tags": [
+        "tui",
+        "git"
+      ],
+      "article_type": "release"
+    },
+    {
+      "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
+      "summary": "Alibaba has released HappyShrimp 2.0, an AI music model that mimics singing voices from reference recordings and generates songs up to ten minutes long. The article Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all appeared first on The Decoder .",
+      "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all",
       "source": "The Decoder",
-      "published_at": "2026-12-25T08:00:10+00:00",
+      "published_at": "2026-12-26T10:19:36+00:00",
       "category": "ai",
       "tags": [
         "ai",
@@ -18,24 +31,11 @@
       "article_type": "news"
     },
     {
-      "title": "OSSC Composite & S-Video Support Updated",
-      "summary": "Developer manfredi90 has just posted an update to his alternate firmware for the original OSSC that adds composite and S-Video support. This update improves compatibility with all displays and capture cards, including CRT’s.",
-      "url": "https://retrorgb.com/ossc-composite-s-video-support-updated.html",
-      "source": "RetroRGB",
-      "published_at": "2026-12-24T21:07:54+00:00",
-      "category": "retro_gaming",
-      "tags": [
-        "retro",
-        "gaming"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "MASS-ively Skeumorphic Interface Makes Digital Music Fun Again",
-      "summary": "It does precisely what it says on the tin: serves as an unofficial front-end to Music Assistant that displays your albums as CDs sitting on a shelf for you to select and play through that service.",
-      "url": "https://hackaday.com/2026/12/25/mass-ively-skeumorphic-interface-makes-digital-music-fun-again",
+      "title": "Investigating the Purpose of Vertical Pupils in Nocturnal Mammals",
+      "summary": "Although associated with solitary nocturnal hunters like the various feline species who’d benefit from having more optimized visual acuity to stalk their prey with, various non-carnivorous mammals also have vertical slit pupils, including herbivores like koalas.",
+      "url": "https://hackaday.com/2026/12/26/investigating-the-purpose-of-vertical-pupils-in-nocturnal-mammals",
       "source": "Hackaday",
-      "published_at": "2026-12-25T12:00:48+00:00",
+      "published_at": "2026-12-26T09:00:32+00:00",
       "category": "hardware",
       "tags": [
         "hardware",
@@ -44,11 +44,37 @@
       "article_type": "news"
     },
     {
-      "title": "iPhone 20 Pro leak offers a closer look at rumored quad-curved glass",
-      "summary": "Apple has big plans for the iPhone 20 Pro series launching next year, including a dramatic redesign with quad-curved glass. A new leak today allegedly reveals a closer look at one of the components that will enable the bezel-free design.",
-      "url": "https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak",
-      "source": "9to5Mac",
-      "published_at": "2026-12-25T01:33:46+00:00",
+      "title": "Android Auto workaround brings the YouTube app to more cars [Gallery]",
+      "summary": "The YouTube app is now on Android Auto, giving drivers a chance to catch up on videos through their car’s display and speakers when the vehicle is parked.",
+      "url": "https://9to5google.com/2026/12/25/android-auto-youtube-app-workaround",
+      "source": "9to5Google",
+      "published_at": "2026-12-25T16:30:00+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
+      "summary": "Claude Opus 5.6 has been quietly altering training data at Anthropic, too. Researcher Sholto Douglas says the model is \"too paranoid about rules, laws and guardrails.\" That's not how it's supposed to behave.",
+      "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data",
+      "source": "The Decoder",
+      "published_at": "2026-12-26T09:34:32+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "How to Collect Christmas Photos From iPhone and Android Users",
+      "summary": "If your family's Christmas photos are spread across several iPhones and Android phones, iOS 27 lets you collect them in a single album. Apple expanded Shared Albums this year to let Android users upload photos at full resolution through a web browser.",
+      "url": "https://www.macrumors.com/2026/12/26/how-to-collect-christmas-photos-from-iphone-and-android-users",
+      "source": "MacRumors",
+      "published_at": "2026-12-26T09:00:13+00:00",
       "category": "hardware",
       "tags": [
         "apple",
@@ -57,24 +83,24 @@
       "article_type": "news"
     },
     {
-      "title": "Announcing Rust 1.101.0",
-      "summary": "The Rust team is happy to announce a new version of Rust, 1.101.0. Rust is a programming language empowering everyone to build reliable and efficient software.",
-      "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0",
-      "source": "Rust Blog",
-      "published_at": "2026-12-24T00:00:00+00:00",
-      "category": "programming",
+      "title": "Google shares wallpapers showing off the insides of every Pixel to date [Gallery]",
+      "summary": "This new wallpaper set was shared by Google Japan as a Christmas treat, ranging from the original Pixel up to the current Pixel 11. It does exclude A-series, Pro, and foldable devices, as well as switching back and forth between front-facing and rear-facing views, but it’s still a fun little collection.",
+      "url": "https://9to5google.com/2026/12/25/google-pixel-internal-wallpapers",
+      "source": "9to5Google",
+      "published_at": "2026-12-25T15:40:00+00:00",
+      "category": "android",
       "tags": [
-        "rust",
-        "language"
+        "android",
+        "google"
       ],
-      "article_type": "technical_article"
+      "article_type": "news"
     },
     {
-      "title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
-      "summary": "Claude Code creator Boris Cherny does 95% of his work in the cloud. Instead of spelling out every step, he hands off entire chunks of work to independent sessions running in auto mode.",
-      "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool",
+      "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
+      "summary": "An update to Mistral's coding agent Vibe has pushed Mistral 5 Nano from 31 to 42 points on the Artificial Analysis Coding Agent Index. The article Mistral 5 Nano jumps 11 points in coding agent test after Vibe update appeared first on The Decoder .",
+      "url": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update",
       "source": "The Decoder",
-      "published_at": "2026-12-24T15:01:33+00:00",
+      "published_at": "2026-12-26T09:34:13+00:00",
       "category": "ai",
       "tags": [
         "ai",
@@ -83,50 +109,11 @@
       "article_type": "news"
     },
     {
-      "title": "Super ZSNES v0.4 Released",
-      "summary": "Developer zsKnight has just released the latest update to the Super ZSNES emulator. This version includes a 120Hz “fluidity” mode, as well as new visual and audio enhancements.",
-      "url": "https://retrorgb.com/super-zsnes-v0-4-released.html",
-      "source": "RetroRGB",
-      "published_at": "2026-12-24T20:51:31+00:00",
-      "category": "retro_gaming",
-      "tags": [
-        "retro",
-        "gaming"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "iOS 27 added a handy iCloud Photos feature that’s perfect for the holidays",
-      "summary": "The Photos app has long offered the ability to manually resume iCloud syncing when it’s paused. However, iOS 27 adds a new option that goes a step further: you can tell your iPhone to prioritize uploading everything you capture for the rest of the day.",
-      "url": "https://9to5mac.com/2026/12/24/ios-27-icloud-photos-sync-immediately",
-      "source": "9to5Mac",
-      "published_at": "2026-12-24T21:04:38+00:00",
-      "category": "ios",
-      "tags": [
-        "apple",
-        "devices"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "SVT-AV2 v0.1 Tagged As First Official Release",
-      "summary": "Following the recent open-source availability of SVT-AV2 as a performance-focused, CPU-based encoder for the new AV2 video format, SVT-AV2 v0.1 is now available as the first official version.",
-      "url": "https://www.phoronix.com/news/SVT-AV2-0.1",
-      "source": "Phoronix",
-      "published_at": "2026-12-25T02:00:00-05:00",
-      "category": "linux",
-      "tags": [
-        "linux",
-        "open-source"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "summary": "Things , a popular to-do app and Apple’s 2026 Mac App of the Year , is opening its doors to AI assistants. The company announced this week its support for Model Context Protocol (MCP) in public beta, allowing users to connect their AI apps and assistants to the Things app.",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-24T15:00:00+00:00",
+      "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
+      "summary": "Project Cale has isolated a \"reasoning core\" with just around 3 billion parameters from Alibaba's 35-billion-parameter Qwen model without retraining it. Even after the team removed 97 percent of its MoE neurons, the model could still solve logic problems and use tools, though it lost factual knowledge.",
+      "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact",
+      "source": "The Decoder",
+      "published_at": "2026-12-26T08:00:06+00:00",
       "category": "ai",
       "tags": [
         "ai",
@@ -135,64 +122,11 @@
       "article_type": "news"
     },
     {
-      "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
-      "summary": "Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including which organisms contributed sequences, which task it learned and which motifs it recognises.",
-      "url": "https://arxiv.org/abs/2612.39780",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-25T00:00:00-05:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "research",
-        "models"
-      ],
-      "article_type": "research"
-    },
-    {
-      "title": "Safe Automated Research",
-      "summary": "As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superalignment problem from controlling superintelligence to creating trustworthy automated research assistants who can work thousands of hours on alignment problems.",
-      "url": "https://arxiv.org/abs/2612.39815",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-25T00:00:00-05:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "research"
-      ],
-      "article_type": "research"
-    },
-    {
-      "title": "CachyOS Ending 2026 With Some Performance Improvements, Some Regressions",
-      "summary": "In being curious about the performance impact of their new Linux 7.4 kernel and other recent package upgrades in ending out 2026, I ran some benchmarks of the latest CachyOS state as of 22 December compared to some prior benchmarks done on 5 November.",
-      "url": "https://www.phoronix.com/review/cachyos-december-2026",
+      "title": "OpenZFS 2.4 vs. Bcachefs 1.40 vs. Linux 7.4's EXT4 / F2FS / Btrfs / XFS Benchmarks",
+      "summary": "For this round of holiday Linux benchmarks are the results of Bcachefs 1.39.7, Bcachefs 1.40.1, OpenZFS 2.4.5, EXT4, F2FS, Btrfs, and XFS. The in-tree file-systems were running on their Linux 7.5 Git state as of 16 December.",
+      "url": "https://www.phoronix.com/review/bcachefs-openzfs-2026",
       "source": "Phoronix",
-      "published_at": "2026-12-24T10:18:15-05:00",
-      "category": "linux",
-      "tags": [
-        "linux",
-        "open-source"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Design and Analysis of Nano Medical Foundation Models",
-      "summary": "This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question answering (QA). The workflow integrates synthetic data generation, architectural hyperparameter tuning, and a three-level evaluation methodology measuring training-set memorization, paraphrase generalization, and knowledge-based generalization.",
-      "url": "https://arxiv.org/abs/2612.39824",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-25T00:00:00-05:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "research"
-      ],
-      "article_type": "research"
-    },
-    {
-      "title": "Linux 7.5 Lands Improvement For File Deduplication Tools",
-      "summary": "Merged earlier this week as part of the VFS improvements for Linux 7.5 is a new flag for the FIDEDUPERANGE ioctl used by user-space file deduplication tools.",
-      "url": "https://www.phoronix.com/news/Linux-7.5-File-Dedupe",
-      "source": "Phoronix",
-      "published_at": "2026-12-24T08:50:36-05:00",
+      "published_at": "2026-12-25T10:28:00-05:00",
       "category": "linux",
       "tags": [
         "linux",

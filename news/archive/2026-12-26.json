@@ -1,0 +1,138 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T11:16:55Z",
+  "count": 10,
+  "articles": [
+    {
+      "title": "Lazygit v0.69.0",
+      "summary": "Lazygit now has a builtin diff renderer similar to delta, so you get a pleasing visual appearance out of the box without having to install and configure an external diff renderer. Using delta might still be useful for users who want syntax highlighting, which the builtin one doesn't have, or side-by-side diffs.",
+      "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.69.0",
+      "source": "Lazygit",
+      "published_at": "2026-12-25T13:48:44+00:00",
+      "category": "open_source",
+      "tags": [
+        "tui",
+        "git"
+      ],
+      "article_type": "release"
+    },
+    {
+      "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
+      "summary": "Alibaba has released HappyShrimp 2.0, an AI music model that mimics singing voices from reference recordings and generates songs up to ten minutes long. The article Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all appeared first on The Decoder .",
+      "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all",
+      "source": "The Decoder",
+      "published_at": "2026-12-26T10:19:36+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Investigating the Purpose of Vertical Pupils in Nocturnal Mammals",
+      "summary": "Although associated with solitary nocturnal hunters like the various feline species who’d benefit from having more optimized visual acuity to stalk their prey with, various non-carnivorous mammals also have vertical slit pupils, including herbivores like koalas.",
+      "url": "https://hackaday.com/2026/12/26/investigating-the-purpose-of-vertical-pupils-in-nocturnal-mammals",
+      "source": "Hackaday",
+      "published_at": "2026-12-26T09:00:32+00:00",
+      "category": "hardware",
+      "tags": [
+        "hardware",
+        "maker"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Android Auto workaround brings the YouTube app to more cars [Gallery]",
+      "summary": "The YouTube app is now on Android Auto, giving drivers a chance to catch up on videos through their car’s display and speakers when the vehicle is parked.",
+      "url": "https://9to5google.com/2026/12/25/android-auto-youtube-app-workaround",
+      "source": "9to5Google",
+      "published_at": "2026-12-25T16:30:00+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
+      "summary": "Claude Opus 5.6 has been quietly altering training data at Anthropic, too. Researcher Sholto Douglas says the model is \"too paranoid about rules, laws and guardrails.\" That's not how it's supposed to behave.",
+      "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data",
+      "source": "The Decoder",
+      "published_at": "2026-12-26T09:34:32+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "How to Collect Christmas Photos From iPhone and Android Users",
+      "summary": "If your family's Christmas photos are spread across several iPhones and Android phones, iOS 27 lets you collect them in a single album. Apple expanded Shared Albums this year to let Android users upload photos at full resolution through a web browser.",
+      "url": "https://www.macrumors.com/2026/12/26/how-to-collect-christmas-photos-from-iphone-and-android-users",
+      "source": "MacRumors",
+      "published_at": "2026-12-26T09:00:13+00:00",
+      "category": "hardware",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Google shares wallpapers showing off the insides of every Pixel to date [Gallery]",
+      "summary": "This new wallpaper set was shared by Google Japan as a Christmas treat, ranging from the original Pixel up to the current Pixel 11. It does exclude A-series, Pro, and foldable devices, as well as switching back and forth between front-facing and rear-facing views, but it’s still a fun little collection.",
+      "url": "https://9to5google.com/2026/12/25/google-pixel-internal-wallpapers",
+      "source": "9to5Google",
+      "published_at": "2026-12-25T15:40:00+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
+      "summary": "An update to Mistral's coding agent Vibe has pushed Mistral 5 Nano from 31 to 42 points on the Artificial Analysis Coding Agent Index. The article Mistral 5 Nano jumps 11 points in coding agent test after Vibe update appeared first on The Decoder .",
+      "url": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update",
+      "source": "The Decoder",
+      "published_at": "2026-12-26T09:34:13+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
+      "summary": "Project Cale has isolated a \"reasoning core\" with just around 3 billion parameters from Alibaba's 35-billion-parameter Qwen model without retraining it. Even after the team removed 97 percent of its MoE neurons, the model could still solve logic problems and use tools, though it lost factual knowledge.",
+      "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact",
+      "source": "The Decoder",
+      "published_at": "2026-12-26T08:00:06+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "OpenZFS 2.4 vs. Bcachefs 1.40 vs. Linux 7.4's EXT4 / F2FS / Btrfs / XFS Benchmarks",
+      "summary": "For this round of holiday Linux benchmarks are the results of Bcachefs 1.39.7, Bcachefs 1.40.1, OpenZFS 2.4.5, EXT4, F2FS, Btrfs, and XFS. The in-tree file-systems were running on their Linux 7.5 Git state as of 16 December.",
+      "url": "https://www.phoronix.com/review/bcachefs-openzfs-2026",
+      "source": "Phoronix",
+      "published_at": "2026-12-25T10:28:00-05:00",
+      "category": "linux",
+      "tags": [
+        "linux",
+        "open-source"
+      ],
+      "article_type": "news"
+    }
+  ]
+}
