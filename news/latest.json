@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "date": "2026-12-26",
-  "generated_at": "2026-12-26T11:16:55Z",
-  "count": 10,
+  "generated_at": "2026-12-26T11:47:59Z",
+  "count": 11,
   "articles": [
     {
       "title": "Lazygit v0.69.0",
@@ -16,6 +16,19 @@
         "git"
       ],
       "article_type": "release"
+    },
+    {
+      "title": "Mesa's ACO Compiler Begins Seeing AMD GFX13 / RDNA5 Enablement",
+      "summary": "ACO, the shader compiler originally started by Valve's developers as a speedier alternative to the AMDGPU LLVM back-end and now used by default for the RADV and RadeonSI drivers, is the latest component seeing GFX13 enablement for next-generation RDNA5 graphics processors.",
+      "url": "https://www.phoronix.com/news/ACO-AMD-GFX13-Enablement",
+      "source": "Phoronix",
+      "published_at": "2026-12-26T06:28:09-05:00",
+      "category": "hardware",
+      "tags": [
+        "linux",
+        "open-source"
+      ],
+      "article_type": "news"
     },
     {
       "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
@@ -57,6 +70,19 @@
       "article_type": "news"
     },
     {
+      "title": "Linux 7.5 Introduces New Drivers For Logitech & HP HyperX Headsets",
+      "summary": "The HID subsystem changes were merged this week for Linux 7.5 and bring keyboard fixes, new drawing tablet support, and also more driver work around wireless headsets to provide for battery reporting and connection status under Linux.",
+      "url": "https://www.phoronix.com/news/Linux-7.5-HID",
+      "source": "Phoronix",
+      "published_at": "2026-12-26T06:15:55-05:00",
+      "category": "linux",
+      "tags": [
+        "linux",
+        "open-source"
+      ],
+      "article_type": "news"
+    },
+    {
       "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
       "summary": "Claude Opus 5.6 has been quietly altering training data at Anthropic, too. Researcher Sholto Douglas says the model is \"too paranoid about rules, laws and guardrails.\" That's not how it's supposed to behave.",
       "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data",
@@ -66,19 +92,6 @@
       "tags": [
         "ai",
         "models"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "How to Collect Christmas Photos From iPhone and Android Users",
-      "summary": "If your family's Christmas photos are spread across several iPhones and Android phones, iOS 27 lets you collect them in a single album. Apple expanded Shared Albums this year to let Android users upload photos at full resolution through a web browser.",
-      "url": "https://www.macrumors.com/2026/12/26/how-to-collect-christmas-photos-from-iphone-and-android-users",
-      "source": "MacRumors",
-      "published_at": "2026-12-26T09:00:13+00:00",
-      "category": "hardware",
-      "tags": [
-        "apple",
-        "devices"
       ],
       "article_type": "news"
     },
