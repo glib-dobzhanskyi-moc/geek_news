@@ -1,9 +1,22 @@
 {
   "schema_version": 2,
   "date": "2026-12-27",
-  "generated_at": "2026-12-27T11:27:09Z",
+  "generated_at": "2026-12-27T11:54:58Z",
   "count": 11,
   "articles": [
+    {
+      "title": "Early Linux 7.5 Benchmarks Showing Some Nice Performance Gains On AMD Strix Halo",
+      "summary": "While the Linux 7.5 merge window is only half-way through, curiosity got the best of me over the holidays to begin some early Linux 7.5 kernel benchmarking for seeing how the performance is looking relative to the current Linux 7.4 stable series.",
+      "url": "https://www.phoronix.com/news/Linux-7.5-Early-Benchmarks",
+      "source": "Phoronix",
+      "published_at": "2026-12-27T06:37:41-05:00",
+      "category": "hardware",
+      "tags": [
+        "linux",
+        "open-source"
+      ],
+      "article_type": "news"
+    },
     {
       "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
       "summary": "Anthropic's internal AI model, \"Model 7,\" produces mathematical proofs, cracks tricky crosswords, and can write attack code in fewer than 320 characters. A safety evaluation by the research organization METR shows why the model's ability to do all this without spelling out its reasoning could make AI harder to monitor.",
@@ -53,19 +66,6 @@
       "tags": [
         "android",
         "google"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Upgrade to Apple Watch Series 12 or Ultra 4? Here’s how to get the most out of it",
-      "summary": "If you got an Apple Watch Series 12 or Ultra 4 for Christmas, you can put your live heart rate and step count on your watch face right away.",
-      "url": "https://9to5mac.com/2026/12/26/upgrade-to-apple-watch-series-12-or-ultra-4-heres-how-to-get-the-most-out-of-it",
-      "source": "9to5Mac",
-      "published_at": "2026-12-26T21:45:50+00:00",
-      "category": "hardware",
-      "tags": [
-        "apple",
-        "devices"
       ],
       "article_type": "news"
     },
