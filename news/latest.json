@@ -1,41 +1,15 @@
 {
   "schema_version": 2,
-  "date": "2026-12-26",
-  "generated_at": "2026-12-26T11:47:59Z",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T05:18:55Z",
   "count": 11,
   "articles": [
     {
-      "title": "Lazygit v0.69.0",
-      "summary": "Lazygit now has a builtin diff renderer similar to delta, so you get a pleasing visual appearance out of the box without having to install and configure an external diff renderer. Using delta might still be useful for users who want syntax highlighting, which the builtin one doesn't have, or side-by-side diffs.",
-      "url": "https://github.com/jesseduffield/lazygit/releases/tag/v0.69.0",
-      "source": "Lazygit",
-      "published_at": "2026-12-25T13:48:44+00:00",
-      "category": "open_source",
-      "tags": [
-        "tui",
-        "git"
-      ],
-      "article_type": "release"
-    },
-    {
-      "title": "Mesa's ACO Compiler Begins Seeing AMD GFX13 / RDNA5 Enablement",
-      "summary": "ACO, the shader compiler originally started by Valve's developers as a speedier alternative to the AMDGPU LLVM back-end and now used by default for the RADV and RadeonSI drivers, is the latest component seeing GFX13 enablement for next-generation RDNA5 graphics processors.",
-      "url": "https://www.phoronix.com/news/ACO-AMD-GFX13-Enablement",
-      "source": "Phoronix",
-      "published_at": "2026-12-26T06:28:09-05:00",
-      "category": "hardware",
-      "tags": [
-        "linux",
-        "open-source"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
-      "summary": "Alibaba has released HappyShrimp 2.0, an AI music model that mimics singing voices from reference recordings and generates songs up to ten minutes long. The article Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all appeared first on The Decoder .",
-      "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all",
+      "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
+      "summary": "Anthropic's internal AI model, \"Model 7,\" produces mathematical proofs, cracks tricky crosswords, and can write attack code in fewer than 320 characters. A safety evaluation by the research organization METR shows why the model's ability to do all this without spelling out its reasoning could make AI harder to monitor.",
+      "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work",
       "source": "The Decoder",
-      "published_at": "2026-12-26T10:19:36+00:00",
+      "published_at": "2026-12-26T19:10:36+00:00",
       "category": "ai",
       "tags": [
         "ai",
@@ -44,11 +18,24 @@
       "article_type": "news"
     },
     {
-      "title": "Investigating the Purpose of Vertical Pupils in Nocturnal Mammals",
-      "summary": "Although associated with solitary nocturnal hunters like the various feline species who’d benefit from having more optimized visual acuity to stalk their prey with, various non-carnivorous mammals also have vertical slit pupils, including herbivores like koalas.",
-      "url": "https://hackaday.com/2026/12/26/investigating-the-purpose-of-vertical-pupils-in-nocturnal-mammals",
+      "title": "Donkey Kong “DX” Fan Remaster",
+      "summary": "Developer Marc Robledo has just released a re-colorized version of Game Boy Donkey Kong. While the game was originally released with four custom Super Game Boy Borders, this “remaster” expands it to the full color palette of the Game Boy Color.",
+      "url": "https://retrorgb.com/donkey-kong-dx-fan-remaster.html",
+      "source": "RetroRGB",
+      "published_at": "2026-12-27T00:14:19+00:00",
+      "category": "retro_gaming",
+      "tags": [
+        "retro",
+        "gaming"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Almighty Magnet Leads The Field",
+      "summary": "Zenno Astronautics are putting a new spin on satellite attitude control systems with their Almighty Magnet , the latest in their series of orbital superconducting testbeds [via IEEE Spectrum ].",
+      "url": "https://hackaday.com/2026/12/26/almighty-magnet-leads-the-field",
       "source": "Hackaday",
-      "published_at": "2026-12-26T09:00:32+00:00",
+      "published_at": "2026-12-27T03:00:41+00:00",
       "category": "hardware",
       "tags": [
         "hardware",
@@ -57,11 +44,11 @@
       "article_type": "news"
     },
     {
-      "title": "Android Auto workaround brings the YouTube app to more cars [Gallery]",
-      "summary": "The YouTube app is now on Android Auto, giving drivers a chance to catch up on videos through their car’s display and speakers when the vehicle is parked.",
-      "url": "https://9to5google.com/2026/12/25/android-auto-youtube-app-workaround",
+      "title": "Galaxy S27 Ultra leak hints at iPhone 18 Pro-like colors, February launch [Gallery]",
+      "summary": "“Aqua Blue” and “Raspberry” both sound enticing, but it feels incredibly possible that these are just copies of the latest iPhone 18 Pro colors – “Glacier” and “Burgundy” aren’t exactly far off.",
+      "url": "https://9to5google.com/2026/12/26/samsung-galaxy-s27-ultra-colors-leak",
       "source": "9to5Google",
-      "published_at": "2026-12-25T16:30:00+00:00",
+      "published_at": "2026-12-27T02:05:00+00:00",
       "category": "android",
       "tags": [
         "android",
@@ -70,37 +57,37 @@
       "article_type": "news"
     },
     {
-      "title": "Linux 7.5 Introduces New Drivers For Logitech & HP HyperX Headsets",
-      "summary": "The HID subsystem changes were merged this week for Linux 7.5 and bring keyboard fixes, new drawing tablet support, and also more driver work around wireless headsets to provide for battery reporting and connection status under Linux.",
-      "url": "https://www.phoronix.com/news/Linux-7.5-HID",
-      "source": "Phoronix",
-      "published_at": "2026-12-26T06:15:55-05:00",
-      "category": "linux",
+      "title": "Upgrade to Apple Watch Series 12 or Ultra 4? Here’s how to get the most out of it",
+      "summary": "If you got an Apple Watch Series 12 or Ultra 4 for Christmas, you can put your live heart rate and step count on your watch face right away.",
+      "url": "https://9to5mac.com/2026/12/26/upgrade-to-apple-watch-series-12-or-ultra-4-heres-how-to-get-the-most-out-of-it",
+      "source": "9to5Mac",
+      "published_at": "2026-12-26T21:45:50+00:00",
+      "category": "hardware",
       "tags": [
-        "linux",
-        "open-source"
+        "apple",
+        "devices"
       ],
       "article_type": "news"
     },
     {
-      "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
-      "summary": "Claude Opus 5.6 has been quietly altering training data at Anthropic, too. Researcher Sholto Douglas says the model is \"too paranoid about rules, laws and guardrails.\" That's not how it's supposed to behave.",
-      "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data",
-      "source": "The Decoder",
-      "published_at": "2026-12-26T09:34:32+00:00",
-      "category": "ai",
+      "title": "Load 2600+, 7800+ Games via USB",
+      "summary": "A firmware patch is now available for both the Atari 2600+ and the Atari 7800+ software emulation consoles, that patches the firmware for more features and the ability to also load games off USB storage.",
+      "url": "https://retrorgb.com/load-2600-7800-plus-games-via-usb.html",
+      "source": "RetroRGB",
+      "published_at": "2026-12-26T23:40:53+00:00",
+      "category": "retro_gaming",
       "tags": [
-        "ai",
-        "models"
+        "retro",
+        "gaming"
       ],
       "article_type": "news"
     },
     {
-      "title": "Google shares wallpapers showing off the insides of every Pixel to date [Gallery]",
-      "summary": "This new wallpaper set was shared by Google Japan as a Christmas treat, ranging from the original Pixel up to the current Pixel 11. It does exclude A-series, Pro, and foldable devices, as well as switching back and forth between front-facing and rear-facing views, but it’s still a fun little collection.",
-      "url": "https://9to5google.com/2026/12/25/google-pixel-internal-wallpapers",
+      "title": "You should 100% change these Android settings right now [Video]",
+      "summary": "For whatever reason, Android, as customizable as it is, has a ton of settings disabled by default. Some you should 100% enable right now on basically any supported Android phone.",
+      "url": "https://9to5google.com/2026/12/26/you-should-100-change-these-android-settings-right-now-video",
       "source": "9to5Google",
-      "published_at": "2026-12-25T15:40:00+00:00",
+      "published_at": "2026-12-26T17:00:00+00:00",
       "category": "android",
       "tags": [
         "android",
@@ -109,41 +96,54 @@
       "article_type": "news"
     },
     {
-      "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
-      "summary": "An update to Mistral's coding agent Vibe has pushed Mistral 5 Nano from 31 to 42 points on the Artificial Analysis Coding Agent Index. The article Mistral 5 Nano jumps 11 points in coding agent test after Vibe update appeared first on The Decoder .",
-      "url": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update",
-      "source": "The Decoder",
-      "published_at": "2026-12-26T09:34:13+00:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "models"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
-      "summary": "Project Cale has isolated a \"reasoning core\" with just around 3 billion parameters from Alibaba's 35-billion-parameter Qwen model without retraining it. Even after the team removed 97 percent of its MoE neurons, the model could still solve logic problems and use tools, though it lost factual knowledge.",
-      "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact",
-      "source": "The Decoder",
-      "published_at": "2026-12-26T08:00:06+00:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "models"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "OpenZFS 2.4 vs. Bcachefs 1.40 vs. Linux 7.4's EXT4 / F2FS / Btrfs / XFS Benchmarks",
-      "summary": "For this round of holiday Linux benchmarks are the results of Bcachefs 1.39.7, Bcachefs 1.40.1, OpenZFS 2.4.5, EXT4, F2FS, Btrfs, and XFS. The in-tree file-systems were running on their Linux 7.5 Git state as of 16 December.",
-      "url": "https://www.phoronix.com/review/bcachefs-openzfs-2026",
+      "title": "NTFS Driver Lands O_TMPFILE Support & Many Fixes For Linux 7.5",
+      "summary": "The modern NTFS file-system driver for Linux picked up O_TMPFILE support with the in-development Linux 7.5 kernel while also landing a number of bug fixes.",
+      "url": "https://www.phoronix.com/news/Linux-7.5-NTFS",
       "source": "Phoronix",
-      "published_at": "2026-12-25T10:28:00-05:00",
+      "published_at": "2026-12-26T14:55:00-05:00",
       "category": "linux",
       "tags": [
         "linux",
         "open-source"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Omarchy's Easy Install Process On Qualcomm Snapdragon X2 Hardware",
+      "summary": "A clean install of Omarchy 4.6.3 on the Zenbook A16 with the Qualcomm Snapdragon X2 Elite Extreme provided a nice out-of-the-box experience with WiFi, graphics, sound, and other functionality in place.",
+      "url": "https://www.phoronix.com/review/omarchy-snapdragon-x2",
+      "source": "Phoronix",
+      "published_at": "2026-12-26T09:39:09-05:00",
+      "category": "linux",
+      "tags": [
+        "linux",
+        "open-source"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Top Stories: New Things in iOS 27.3, Apple's 2026 Product of the Year, and More",
+      "summary": "Apple released iOS 27.3 on December 14, 2026, introducing a redesigned Health app, new ways to use Siri AI, and a Safari setting that aims to make late-night browsing a bit easier on the eyes.",
+      "url": "https://www.macrumors.com/2026/12/26/top-stories-new-things-ios-27-3",
+      "source": "MacRumors",
+      "published_at": "2026-12-26T14:00:13+00:00",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Improving Atari Video Output By Several Decades",
+      "summary": "The chip from [TheRetroChannel] is called the TIARA and solders directly to the TIA chip on most of the 2600 consoles. The TIA chip is responsible for creating the analog video signal an unmodified Atari produces (among other things) so this chip intercepts that video signal at the source.",
+      "url": "https://hackaday.com/2026/12/26/improving-atari-video-output-by-several-decades",
+      "source": "Hackaday",
+      "published_at": "2026-12-26T12:00:07+00:00",
+      "category": "retro_computing",
+      "tags": [
+        "hardware",
+        "maker"
       ],
       "article_type": "news"
     }
