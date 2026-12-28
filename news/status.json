@@ -1,0 +1,24 @@
+{
+  "route": "github-actions-deterministic",
+  "date": "2026-12-28",
+  "candidates": 51,
+  "selected": 7,
+  "selected_sources": {
+    "Phoronix": 1,
+    "TechCrunch AI": 1,
+    "RetroRGB": 1,
+    "Hackaday": 1,
+    "9to5Google": 1,
+    "The Decoder": 2
+  },
+  "rejected": {
+    "no relevant 25-word source-authored lead": 8,
+    "excluded topic": 1,
+    "source or category cap": 15,
+    "duplicate or recent archive": 17,
+    "unconfirmed hardware rumor": 3
+  },
+  "source_errors": [
+    "NetBSD Blog: ParseError: mismatched tag: line 19, column 2"
+  ]
+}
