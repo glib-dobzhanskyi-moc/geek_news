@@ -1,20 +1,19 @@
 {
   "schema_version": 2,
   "date": "2026-12-29",
-  "generated_at": "2026-12-29T06:49:04Z",
-  "count": 19,
+  "generated_at": "2026-12-29T13:05:33Z",
+  "count": 23,
   "articles": [
     {
-      "title": "USB4STREAM Improvements For Linux 7.5, LLM Bots Dig Into The \"Gadget Driver Mess\"",
-      "summary": "Along with the unusual staging pull request for Linux 7.5 given its uncertainty moving forward, Greg Kroah-Hartman also today submitted all of the USB/Thunderbolt updates for this next version of the Linux kernel.",
-      "url": "https://www.phoronix.com/news/Linux-7.5-USB",
-      "source": "Phoronix",
-      "published_at": "2026-12-28T20:47:58-05:00",
+      "title": "Torpedia is a new submarine colony management game from RocketWerkz",
+      "summary": "RocketWerkz are making some pretty interesting stuff including GRUNTZ, Kitten Space Agency and now Torpedia being the latest. What is it? Torpedia is a single-player crew management game where you build and control your own submarine.",
+      "url": "https://www.gamingonlinux.com/2026/12/torpedia-is-a-new-submarine-colony-management-game-from-rocketwerkz",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-29T12:52:22+00:00",
       "category": "linux",
       "tags": [
-        "linux",
-        "open-source",
-        "models"
+        "linux-gaming",
+        "games"
       ],
       "article_type": "news"
     },
@@ -45,19 +44,6 @@
       "article_type": "news"
     },
     {
-      "title": "DIY Drone Blaster from Microwave Oven Parts",
-      "summary": "This microwave drone weapon is firmly in the “Don’t Try This At Home” category, however it is very educational. It’s not [Tech Ingredients] first venture into directive energy devices.",
-      "url": "https://hackaday.com/2026/12/28/diy-drone-blaster-from-microwave-oven-parts",
-      "source": "Hackaday",
-      "published_at": "2026-12-29T06:00:42+00:00",
-      "category": "hardware",
-      "tags": [
-        "hardware",
-        "maker"
-      ],
-      "article_type": "news"
-    },
-    {
       "title": "ChatGPT now lets you prototype iPhone apps right on your iPhone",
       "summary": "You can now build and preview iPhone apps from your iPhone 📱 On desktop or mobile, describe the iOS app you want to build in Codex Cloud, interact with a live preview right alongside your chat, and iterate as you go.",
       "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews",
@@ -71,15 +57,15 @@
       "article_type": "news"
     },
     {
-      "title": "Linux music widget CoverGloobus recreated as a GNOME extension",
-      "summary": "If you were using Ubuntu in the early 2010s you might remember CoverGloobus , a themeable widget that put album art, player controls and track info on the desktop.",
-      "url": "https://www.omgubuntu.co.uk/2026/12/platter-covergloobus-gnome-extension",
-      "source": "OMG! Ubuntu",
-      "published_at": "2026-12-29T01:14:12+00:00",
+      "title": "Grow and automate a farm in the upcoming incremental The Farm Must Grow",
+      "summary": "The developer said to think of The Farm Must Grow a bit like Factorio meets Cookie Clicker, and they have sold me on it already.",
+      "url": "https://www.gamingonlinux.com/2026/12/grow-and-automate-a-farm-in-the-upcoming-incremental-the-farm-must-grow",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-29T12:40:26+00:00",
       "category": "linux",
       "tags": [
-        "ubuntu",
-        "desktop"
+        "linux-gaming",
+        "games"
       ],
       "article_type": "news"
     },
@@ -106,6 +92,33 @@
       "tags": [
         "retro",
         "gaming"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Just unwrap a new iPhone? These are my favorite MagSafe accessories",
+      "summary": "If you just unwrapped a new iPhone this holiday season, it’s time to shop for new accessories. There’s a robust ecosystem of MagSafe accessories for iPhone on the market, and these are some of my favorites.",
+      "url": "https://9to5mac.com/2026/12/28/just-get-a-new-iphone-here-are-my-favorite-magsafe-accessories",
+      "source": "9to5Mac",
+      "published_at": "2026-12-28T18:02:00+00:00",
+      "category": "hardware",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "JSAUX revealed the Steam Machine Chargeplate",
+      "summary": "Based on a design from the community (with full approval) JSAUX recently revealed the upcoming Steam Machine Chargeplate. This could be a useful little space-saver, especially if you have more than one controller or just like things to be all together.",
+      "url": "https://www.gamingonlinux.com/2026/12/jsaux-revealed-the-steam-machine-chargeplate",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-29T10:32:10+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games",
+        "steam"
       ],
       "article_type": "news"
     },
@@ -149,30 +162,30 @@
       "article_type": "news"
     },
     {
-      "title": "Linux Performance Very Competitive To macOS On Apple M6 With Aurora Silicon",
-      "summary": "The macOS 27.3.1 performance was evaluated for the latest version of Apple's operating system. Following that Aurora Silicon using its Fedora 45 Remix was tested for seeing the performance potential on this brand new Apple M6 Linux support in the downstream Aurora Silicon code.",
-      "url": "https://www.phoronix.com/review/apple-m6-macos-linux",
-      "source": "Phoronix",
-      "published_at": "2026-12-28T11:51:43-05:00",
+      "title": "PESTBOUND looks like Project Zomboid with a destructible voxel world",
+      "summary": "PESTBOUND seems like one to watch for fans of survival games like Project Zomboid, with a voxel-based destructible world I'm super keen for this one.",
+      "url": "https://www.gamingonlinux.com/2026/12/pestbound-looks-like-project-zomboid-with-a-destructible-voxel-world",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-29T09:54:05+00:00",
       "category": "linux",
       "tags": [
-        "linux",
-        "open-source"
+        "linux-gaming",
+        "games"
       ],
       "article_type": "news"
     },
     {
-      "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
-      "summary": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increasing the risk of attacks on widely used encryption methods.",
-      "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption",
-      "source": "The Decoder",
-      "published_at": "2026-12-27T18:35:03+00:00",
+      "title": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
+      "summary": "Mamba language models make autoregressive decoding efficient, but prefill still processes every prompt token through every layer. We propose ReBound, a training-free readout-aware boundary pruning method that runs the selected Mamba layer at full length and then removes low-impact boundary representations before downstream layers.",
+      "url": "https://arxiv.org/abs/2612.41482",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-29T00:00:00-05:00",
       "category": "ai",
       "tags": [
         "ai",
-        "models"
+        "research"
       ],
-      "article_type": "news"
+      "article_type": "research"
     },
     {
       "title": "Samsung takes notes from Google Pixel with AI photo history in One UI 9.5",
@@ -188,30 +201,17 @@
       "article_type": "news"
     },
     {
-      "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
-      "summary": "In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74 percent of the time. AI models tended to have the edge in originality and wordplay but fell short on brevity and clarity.",
-      "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont",
-      "source": "The Decoder",
-      "published_at": "2026-12-27T15:09:44+00:00",
+      "title": "Penelope Chess: Two Paths to Victory",
+      "summary": "Penelope Chess, originally introduced as Kiss Chess on 14 February 2013, is a chess variant in which the initial positions of the queens are exchanged, the queens are non-capturing and invulnerable, and a queen's mobility depends on its distance from the opposing king.",
+      "url": "https://arxiv.org/abs/2612.41516",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-29T00:00:00-05:00",
       "category": "ai",
       "tags": [
         "ai",
-        "models"
+        "research"
       ],
-      "article_type": "news"
-    },
-    {
-      "title": "The iOS 27 Home Screen Upgrades You Didn't Get",
-      "summary": "iOS 27 is hiding massive upgrades to Home Screen editing. Here are 10 changes Apple tested in early betas but never released: 1. A floating toolbar in Edit mode.",
-      "url": "https://www.macrumors.com/2026/12/28/ios-27-unreleased-home-screen-changes",
-      "source": "MacRumors",
-      "published_at": "2026-12-28T18:26:01+00:00",
-      "category": "ios",
-      "tags": [
-        "apple",
-        "devices"
-      ],
-      "article_type": "news"
+      "article_type": "research"
     },
     {
       "title": "Galaxy Buds Active leak with a more traditional over-ear design",
@@ -227,11 +227,37 @@
       "article_type": "news"
     },
     {
-      "title": "The Many Great Graphics Driver Additions In Linux 7.5 From RDNA5 To Crescent Island",
-      "summary": "The Linux 7.5 DRM changes were merged last week and as usual the Direct Rendering Manager updates for the kernel graphics drivers and AI/NPU hardware are quite heavy.",
-      "url": "https://www.phoronix.com/news/Linux-7.5-DRM-Graphics",
+      "title": "An Exact Positivstellensatz Certificate, Equality Characterization, and Lean 4 Formal Proof of a Cyclic Inequality: A Case Study of Capability-Driven Upgrades to the DMVK Verification Kernel",
+      "summary": "We present a rigorous proof of the cyclic inequality (x+y)/(4+yz) + (y+z)/(4+xz) + (x+z)/(4+xy) >= 3/2 for nonnegative reals x, y, z satisfying x^2+y^2+z^2=12. The proof uses a constrained Positivstellensatz certificate after normalizing to the first octant of the sphere.",
+      "url": "https://arxiv.org/abs/2612.41536",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-29T00:00:00-05:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "article_type": "research"
+    },
+    {
+      "title": "The iOS 27 Home Screen Upgrades You Didn't Get",
+      "summary": "iOS 27 is hiding massive upgrades to Home Screen editing. Here are 10 changes Apple tested in early betas but never released: 1. A floating toolbar in Edit mode.",
+      "url": "https://www.macrumors.com/2026/12/28/ios-27-unreleased-home-screen-changes",
+      "source": "MacRumors",
+      "published_at": "2026-12-28T18:26:01+00:00",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Linux 7.5 Speeding Up IOremap, vmalloc & vmap With Contiguous Memory",
+      "summary": "In addition to the Core MM pull last week introducing MGLRU-FG for better performance, there was another interesting memory management change also benefiting performance for Linux 7.5 that I initially had overlooked.",
+      "url": "https://www.phoronix.com/news/Linux-7.5-ioremap-vmalloc-vmap",
       "source": "Phoronix",
-      "published_at": "2026-12-28T08:24:40-05:00",
+      "published_at": "2026-12-29T05:45:06-05:00",
       "category": "linux",
       "tags": [
         "linux",
@@ -240,11 +266,38 @@
       "article_type": "news"
     },
     {
-      "title": "AV2 Decoder Being Written In Rust With Vulkan Compute Shaders",
-      "summary": "It will still be a while before seeing native AV2 GPU-accelerated video decoding with the AV2 v1.0 specification having just been finalized earlier this year, but there is now an open-source project working on AV2 decoding using Vulkan compute shaders.",
-      "url": "https://www.phoronix.com/news/AV2-Vulkan",
+      "title": "USB4STREAM Improvements For Linux 7.5, LLM Bots Dig Into The \"Gadget Driver Mess\"",
+      "summary": "Along with the unusual staging pull request for Linux 7.5 given its uncertainty moving forward, Greg Kroah-Hartman also today submitted all of the USB/Thunderbolt updates for this next version of the Linux kernel.",
+      "url": "https://www.phoronix.com/news/Linux-7.5-USB",
       "source": "Phoronix",
-      "published_at": "2026-12-28T06:22:35-05:00",
+      "published_at": "2026-12-28T20:47:58-05:00",
+      "category": "linux",
+      "tags": [
+        "linux",
+        "open-source",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Linux music widget CoverGloobus recreated as a GNOME extension",
+      "summary": "If you were using Ubuntu in the early 2010s you might remember CoverGloobus , a themeable widget that put album art, player controls and track info on the desktop.",
+      "url": "https://www.omgubuntu.co.uk/2026/12/platter-covergloobus-gnome-extension",
+      "source": "OMG! Ubuntu",
+      "published_at": "2026-12-29T01:14:12+00:00",
+      "category": "linux",
+      "tags": [
+        "ubuntu",
+        "desktop"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Linux Performance Very Competitive To macOS On Apple M6 With Aurora Silicon",
+      "summary": "The macOS 27.3.1 performance was evaluated for the latest version of Apple's operating system. Following that Aurora Silicon using its Fedora 45 Remix was tested for seeing the performance potential on this brand new Apple M6 Linux support in the downstream Aurora Silicon code.",
+      "url": "https://www.phoronix.com/review/apple-m6-macos-linux",
+      "source": "Phoronix",
+      "published_at": "2026-12-28T11:51:43-05:00",
       "category": "linux",
       "tags": [
         "linux",
