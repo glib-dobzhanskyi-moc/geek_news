@@ -1,0 +1,256 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T06:49:04Z",
+  "count": 19,
+  "articles": [
+    {
+      "title": "USB4STREAM Improvements For Linux 7.5, LLM Bots Dig Into The \"Gadget Driver Mess\"",
+      "summary": "Along with the unusual staging pull request for Linux 7.5 given its uncertainty moving forward, Greg Kroah-Hartman also today submitted all of the USB/Thunderbolt updates for this next version of the Linux kernel.",
+      "url": "https://www.phoronix.com/news/Linux-7.5-USB",
+      "source": "Phoronix",
+      "published_at": "2026-12-28T20:47:58-05:00",
+      "category": "linux",
+      "tags": [
+        "linux",
+        "open-source",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+      "summary": "Vibe coding with vague prompts is all the rage, but on a new benchmark built around realistic tasks for senior developers, AI agents fare far better with specific instructions.",
+      "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows",
+      "source": "The Decoder",
+      "published_at": "2026-12-28T18:41:12+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "How Do Video Game Consoles Work?",
+      "summary": "The Branch Education YouTube channel just posted a very cool video discussing how video game consoles work and how they differ from PC’s. I thought they picked some excellent examples and thought the visual effects matched nicely.",
+      "url": "https://retrorgb.com/how-do-video-game-consoles-work.html",
+      "source": "RetroRGB",
+      "published_at": "2026-12-28T16:18:50+00:00",
+      "category": "retro_gaming",
+      "tags": [
+        "retro",
+        "gaming"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "DIY Drone Blaster from Microwave Oven Parts",
+      "summary": "This microwave drone weapon is firmly in the “Don’t Try This At Home” category, however it is very educational. It’s not [Tech Ingredients] first venture into directive energy devices.",
+      "url": "https://hackaday.com/2026/12/28/diy-drone-blaster-from-microwave-oven-parts",
+      "source": "Hackaday",
+      "published_at": "2026-12-29T06:00:42+00:00",
+      "category": "hardware",
+      "tags": [
+        "hardware",
+        "maker"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "ChatGPT now lets you prototype iPhone apps right on your iPhone",
+      "summary": "You can now build and preview iPhone apps from your iPhone 📱 On desktop or mobile, describe the iOS app you want to build in Codex Cloud, interact with a live preview right alongside your chat, and iterate as you go.",
+      "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews",
+      "source": "9to5Mac",
+      "published_at": "2026-12-28T18:52:22+00:00",
+      "category": "hardware",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Linux music widget CoverGloobus recreated as a GNOME extension",
+      "summary": "If you were using Ubuntu in the early 2010s you might remember CoverGloobus , a themeable widget that put album art, player controls and track info on the desktop.",
+      "url": "https://www.omgubuntu.co.uk/2026/12/platter-covergloobus-gnome-extension",
+      "source": "OMG! Ubuntu",
+      "published_at": "2026-12-29T01:14:12+00:00",
+      "category": "linux",
+      "tags": [
+        "ubuntu",
+        "desktop"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Anthropic faces criticism over hidden data collection in Claude apps",
+      "summary": "Anthropic has disabled a device verification feature built into Claude Desktop called \"Umber Finch.\" X user WildVariable01 detailed how the module worked after testing the Windows version of the app offline.",
+      "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps",
+      "source": "The Decoder",
+      "published_at": "2026-12-28T15:38:17+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "M64 “AV Adapter” Tested",
+      "summary": "I just did a livestream testing out Modretro’s “AV Adapter” – An HDMI to analog device designed to allow their FPGA-based N64 to connect to CRT’s.",
+      "url": "https://retrorgb.com/m64-av-adapter-tested.html",
+      "source": "RetroRGB",
+      "published_at": "2026-12-28T16:17:52+00:00",
+      "category": "retro_gaming",
+      "tags": [
+        "retro",
+        "gaming"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "summary": "Today, Google said it’s adding new guardrails as a result of “extensive discussions with defenders and engagement with the U.S. government.” That includes updating the company’s generative AI policy to “make it even more explicit that using our models to reduce the security of widely used cryptography is prohibited.”",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+      "source": "TechCrunch AI",
+      "published_at": "2026-12-27T19:32:22+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Portta AH180 Scaler Review",
+      "summary": "I just did a livestream reviewing a new scaler from the company Portta- Their AH180 “4 in 1 RetroSync Video Converter”. I went into the stream knowing what to expect, but I honestly tried to find ways to like it, as the current $80 price point is nice.",
+      "url": "https://retrorgb.com/portta-ah180-scaler-review.html",
+      "source": "RetroRGB",
+      "published_at": "2026-12-27T22:29:44+00:00",
+      "category": "retro_gaming",
+      "tags": [
+        "retro",
+        "gaming"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Galaxy Z Fold 9 seems likely to revive S Pen support, Samsung app hints",
+      "summary": "Another list suggests Samsung will not only revive S Pen support in the Galaxy Z Fold 9, but improve it compared to prior foldables. “F98” is listed alongside model numbers for Galaxy S25 Ultra, S26 Ultra, and S27 Ultra, which support Unbuffered Dispatch Touch, a method of reducing latency.",
+      "url": "https://9to5google.com/2026/12/28/galaxy-z-fold-9-seems-likely-to-revive-s-pen-support-samsung-app-hints",
+      "source": "9to5Google",
+      "published_at": "2026-12-28T18:30:00+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Linux Performance Very Competitive To macOS On Apple M6 With Aurora Silicon",
+      "summary": "The macOS 27.3.1 performance was evaluated for the latest version of Apple's operating system. Following that Aurora Silicon using its Fedora 45 Remix was tested for seeing the performance potential on this brand new Apple M6 Linux support in the downstream Aurora Silicon code.",
+      "url": "https://www.phoronix.com/review/apple-m6-macos-linux",
+      "source": "Phoronix",
+      "published_at": "2026-12-28T11:51:43-05:00",
+      "category": "linux",
+      "tags": [
+        "linux",
+        "open-source"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+      "summary": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increasing the risk of attacks on widely used encryption methods.",
+      "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption",
+      "source": "The Decoder",
+      "published_at": "2026-12-27T18:35:03+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Samsung takes notes from Google Pixel with AI photo history in One UI 9.5",
+      "summary": "New software leaks suggest that Samsung’s One UI 9.5 update will add a new way to identify the history of a photo, helping users to tell if AI was involved in what they’re seeing.",
+      "url": "https://9to5google.com/2026/12/28/samsung-galaxy-ai-photos-content-credentials-one-ui-9-5",
+      "source": "9to5Google",
+      "published_at": "2026-12-28T17:45:00+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
+      "summary": "In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74 percent of the time. AI models tended to have the edge in originality and wordplay but fell short on brevity and clarity.",
+      "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont",
+      "source": "The Decoder",
+      "published_at": "2026-12-27T15:09:44+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "The iOS 27 Home Screen Upgrades You Didn't Get",
+      "summary": "iOS 27 is hiding massive upgrades to Home Screen editing. Here are 10 changes Apple tested in early betas but never released: 1. A floating toolbar in Edit mode.",
+      "url": "https://www.macrumors.com/2026/12/28/ios-27-unreleased-home-screen-changes",
+      "source": "MacRumors",
+      "published_at": "2026-12-28T18:26:01+00:00",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Galaxy Buds Active leak with a more traditional over-ear design",
+      "summary": "It can’t be said that Samsung isn’t experimenting with new audio form factors, but the latest leak is hardly a new innovation. The Galaxy Buds Active take an over-ear approach for a more secure fit – a fit those who are doing hard training would need.",
+      "url": "https://9to5google.com/2026/12/28/galaxy-buds-active-leaks-over-ear-design",
+      "source": "9to5Google",
+      "published_at": "2026-12-28T17:25:53+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "The Many Great Graphics Driver Additions In Linux 7.5 From RDNA5 To Crescent Island",
+      "summary": "The Linux 7.5 DRM changes were merged last week and as usual the Direct Rendering Manager updates for the kernel graphics drivers and AI/NPU hardware are quite heavy.",
+      "url": "https://www.phoronix.com/news/Linux-7.5-DRM-Graphics",
+      "source": "Phoronix",
+      "published_at": "2026-12-28T08:24:40-05:00",
+      "category": "linux",
+      "tags": [
+        "linux",
+        "open-source"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "AV2 Decoder Being Written In Rust With Vulkan Compute Shaders",
+      "summary": "It will still be a while before seeing native AV2 GPU-accelerated video decoding with the AV2 v1.0 specification having just been finalized earlier this year, but there is now an open-source project working on AV2 decoding using Vulkan compute shaders.",
+      "url": "https://www.phoronix.com/news/AV2-Vulkan",
+      "source": "Phoronix",
+      "published_at": "2026-12-28T06:22:35-05:00",
+      "category": "linux",
+      "tags": [
+        "linux",
+        "open-source"
+      ],
+      "article_type": "news"
+    }
+  ]
+}
