@@ -1,15 +1,15 @@
 {
   "schema_version": 2,
   "date": "2026-12-29",
-  "generated_at": "2026-12-29T13:05:33Z",
+  "generated_at": "2026-12-29T13:44:54Z",
   "count": 23,
   "articles": [
     {
-      "title": "Torpedia is a new submarine colony management game from RocketWerkz",
-      "summary": "RocketWerkz are making some pretty interesting stuff including GRUNTZ, Kitten Space Agency and now Torpedia being the latest. What is it? Torpedia is a single-player crew management game where you build and control your own submarine.",
-      "url": "https://www.gamingonlinux.com/2026/12/torpedia-is-a-new-submarine-colony-management-game-from-rocketwerkz",
+      "title": "Ludusavi can now automatically back up your saves when you quit a game, plus better Wine support",
+      "summary": "Ludusavi is a free and open source backup tool for PC game saves, and with the latest main release it's now quite a lot smarter and even more useful.",
+      "url": "https://www.gamingonlinux.com/2026/12/ludusavi-can-now-automatically-back-up-your-saves-when-you-quit-a-game-plus-better-wine-support",
       "source": "GamingOnLinux",
-      "published_at": "2026-12-29T12:52:22+00:00",
+      "published_at": "2026-12-29T13:19:02+00:00",
       "category": "linux",
       "tags": [
         "linux-gaming",
@@ -57,11 +57,11 @@
       "article_type": "news"
     },
     {
-      "title": "Grow and automate a farm in the upcoming incremental The Farm Must Grow",
-      "summary": "The developer said to think of The Farm Must Grow a bit like Factorio meets Cookie Clicker, and they have sold me on it already.",
-      "url": "https://www.gamingonlinux.com/2026/12/grow-and-automate-a-farm-in-the-upcoming-incremental-the-farm-must-grow",
+      "title": "Torpedia is a new submarine colony management game from RocketWerkz",
+      "summary": "RocketWerkz are making some pretty interesting stuff including GRUNTZ, Kitten Space Agency and now Torpedia being the latest. What is it? Torpedia is a single-player crew management game where you build and control your own submarine.",
+      "url": "https://www.gamingonlinux.com/2026/12/torpedia-is-a-new-submarine-colony-management-game-from-rocketwerkz",
       "source": "GamingOnLinux",
-      "published_at": "2026-12-29T12:40:26+00:00",
+      "published_at": "2026-12-29T12:52:22+00:00",
       "category": "linux",
       "tags": [
         "linux-gaming",
@@ -109,16 +109,15 @@
       "article_type": "news"
     },
     {
-      "title": "JSAUX revealed the Steam Machine Chargeplate",
-      "summary": "Based on a design from the community (with full approval) JSAUX recently revealed the upcoming Steam Machine Chargeplate. This could be a useful little space-saver, especially if you have more than one controller or just like things to be all together.",
-      "url": "https://www.gamingonlinux.com/2026/12/jsaux-revealed-the-steam-machine-chargeplate",
+      "title": "Grow and automate a farm in the upcoming incremental The Farm Must Grow",
+      "summary": "The developer said to think of The Farm Must Grow a bit like Factorio meets Cookie Clicker, and they have sold me on it already.",
+      "url": "https://www.gamingonlinux.com/2026/12/grow-and-automate-a-farm-in-the-upcoming-incremental-the-farm-must-grow",
       "source": "GamingOnLinux",
-      "published_at": "2026-12-29T10:32:10+00:00",
+      "published_at": "2026-12-29T12:40:26+00:00",
       "category": "linux",
       "tags": [
         "linux-gaming",
-        "games",
-        "steam"
+        "games"
       ],
       "article_type": "news"
     },
@@ -162,15 +161,16 @@
       "article_type": "news"
     },
     {
-      "title": "PESTBOUND looks like Project Zomboid with a destructible voxel world",
-      "summary": "PESTBOUND seems like one to watch for fans of survival games like Project Zomboid, with a voxel-based destructible world I'm super keen for this one.",
-      "url": "https://www.gamingonlinux.com/2026/12/pestbound-looks-like-project-zomboid-with-a-destructible-voxel-world",
+      "title": "JSAUX revealed the Steam Machine Chargeplate",
+      "summary": "Based on a design from the community (with full approval) JSAUX recently revealed the upcoming Steam Machine Chargeplate. This could be a useful little space-saver, especially if you have more than one controller or just like things to be all together.",
+      "url": "https://www.gamingonlinux.com/2026/12/jsaux-revealed-the-steam-machine-chargeplate",
       "source": "GamingOnLinux",
-      "published_at": "2026-12-29T09:54:05+00:00",
+      "published_at": "2026-12-29T10:32:10+00:00",
       "category": "linux",
       "tags": [
         "linux-gaming",
-        "games"
+        "games",
+        "steam"
       ],
       "article_type": "news"
     },
@@ -253,6 +253,19 @@
       "article_type": "news"
     },
     {
+      "title": "NTFS3 Driver Sees Fixes & New Improvements With Linux 7.5",
+      "summary": "Following the merge request last week for improvements to the modern NTFS kernel driver for Linux 7.5, merged this week are improvements to the existing NTFS3 read/write kernel driver maintained by Paragon Software.",
+      "url": "https://www.phoronix.com/news/Linux-7.5-NTFS3",
+      "source": "Phoronix",
+      "published_at": "2026-12-29T08:13:40-05:00",
+      "category": "linux",
+      "tags": [
+        "linux",
+        "open-source"
+      ],
+      "article_type": "news"
+    },
+    {
       "title": "Linux 7.5 Speeding Up IOremap, vmalloc & vmap With Contiguous Memory",
       "summary": "In addition to the Core MM pull last week introducing MGLRU-FG for better performance, there was another interesting memory management change also benefiting performance for Linux 7.5 that I initially had overlooked.",
       "url": "https://www.phoronix.com/news/Linux-7.5-ioremap-vmalloc-vmap",
@@ -289,19 +302,6 @@
       "tags": [
         "ubuntu",
         "desktop"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Linux Performance Very Competitive To macOS On Apple M6 With Aurora Silicon",
-      "summary": "The macOS 27.3.1 performance was evaluated for the latest version of Apple's operating system. Following that Aurora Silicon using its Fedora 45 Remix was tested for seeing the performance potential on this brand new Apple M6 Linux support in the downstream Aurora Silicon code.",
-      "url": "https://www.phoronix.com/review/apple-m6-macos-linux",
-      "source": "Phoronix",
-      "published_at": "2026-12-28T11:51:43-05:00",
-      "category": "linux",
-      "tags": [
-        "linux",
-        "open-source"
       ],
       "article_type": "news"
     }
