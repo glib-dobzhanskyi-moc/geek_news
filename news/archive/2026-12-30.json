@@ -1,0 +1,257 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T05:52:41Z",
+  "count": 19,
+  "articles": [
+    {
+      "title": "Hacker steals code from two of Google's Gemini AI models",
+      "summary": "An attacker broke into one of Google's cloud testing environments and stole code for two of its Gemini AI models. According to Google , the attacker exploited a vulnerability involving an employee's credentials to gain access to a standalone testing environment on December 24 and 25, 2026.",
+      "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models",
+      "source": "The Decoder",
+      "published_at": "2026-12-29T17:35:23+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Analog Robot Tracks, Gathers Light",
+      "summary": "To track the brightest light source, the tiny robot uses a 74AC240 chip which is a package with a set of inverters. In this machine they are configured as a bicore, with some of the inverter outputs driving the motor that rotates the head and another set of inverters driving the “pummer” circuit.",
+      "url": "https://hackaday.com/2026/12/29/analog-robot-tracks-gathers-light",
+      "source": "Hackaday",
+      "published_at": "2026-12-30T03:00:12+00:00",
+      "category": "hardware",
+      "tags": [
+        "hardware",
+        "maker"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Bizarre AirPods Pro 3 bug may be stealing your iPhone storage",
+      "summary": "A bizarre firmware bug affecting some AirPods Pro 3 appears to be filling up iPhone storage with repeated downloads of an update that can’t be installed.",
+      "url": "https://9to5mac.com/2026/12/29/airpods-pro-3-storage-bug-iphone",
+      "source": "9to5Mac",
+      "published_at": "2026-12-29T23:11:35+00:00",
+      "category": "hardware",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Samsung’s latest Galaxy Buds Pro update introduces hearing aid support",
+      "summary": "This update adds three new tools to Galaxy Buds Pro 3 and Pro 4: Hearing Aid, Hearing Test, and Hearing Protection. Samsung’s Hearing Aid function is exactly what it sounds like, transforming your existing earbuds into hearing aids cleared for the equivalent of OTC use cases by the FDA.",
+      "url": "https://9to5google.com/2026/12/29/samsungs-latest-galaxy-buds-pro-update-introduces-hearing-aid-support",
+      "source": "9to5Google",
+      "published_at": "2026-12-29T17:10:00+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge.",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+      "source": "GitHub AI",
+      "published_at": "2026-12-29T16:00:00+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "developer-tools"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Pixel Watch 5 long-term review: Maybe this ain’t for me anymore [Video]",
+      "summary": "Maybe the reason I haven’t had so many problems or real love for this product is due to the reduction of time I’ve spent with the Pixel Watch 5 in recent months.",
+      "url": "https://9to5google.com/2026/12/29/pixel-watch-5-long-term-review-maybe-this-aint-for-me-anymore-video",
+      "source": "9to5Google",
+      "published_at": "2026-12-29T17:00:00+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "The latest AI news we announced in December 2026",
+      "summary": "Get sharper, faster answers in Gemini Notebook . Upgraded with our latest Gemini models, Gemini Notebook now cuts hallucinations by 93%, improves citations and calculations across big research libraries, and finishes queries up to 33% faster — even continuing in the background if you disconnect.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
+      "source": "Google AI Blog",
+      "published_at": "2026-12-29T15:00:00+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Galaxy S27 Ultra’s replacement for missing 3x telephoto camera sounds bad",
+      "summary": "Samsung’s Galaxy S27 Ultra is bringing some notable changes, but one of those is the removal of its 3x telephoto camera and the replacement, according to one leaker, sounds pretty… bad .",
+      "url": "https://9to5google.com/2026/12/29/samsung-galaxy-s27-ultra-3x-telephoto-camera-leak",
+      "source": "9to5Google",
+      "published_at": "2026-12-29T16:30:00+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+      "summary": "Anthropic has publicly apologized for secretly collecting data in its Claude apps . In a post on X, Addy Osmani, who works on Claude Code at Anthropic , said the company should have been far more open about its use of system fingerprinting, a technique that identifies a device by its technical characteristics.",
+      "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it",
+      "source": "The Decoder",
+      "published_at": "2026-12-29T14:02:07+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "PESTBOUND looks like Project Zomboid with a destructible voxel world",
+      "summary": "PESTBOUND seems like one to watch for fans of survival games like Project Zomboid, with a voxel-based destructible world I'm super keen for this one.",
+      "url": "https://www.gamingonlinux.com/2026/12/pestbound-looks-like-project-zomboid-with-a-destructible-voxel-world",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-29T09:54:05+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "OpenMW 0.52.0 lets Morrowind modders create new skills, weather and schools of magic",
+      "summary": "OpenMW 0.52.0 is out now for the incredible open source Morrowind game engine remake, bringing even more advanced modding features. Read the full article on GamingOnLinux .",
+      "url": "https://www.gamingonlinux.com/2026/12/openmw-0-52-0-lets-morrowind-modders-create-new-skills-weather-and-schools-of-magic",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-29T09:44:54+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Brotato workshop gets disabled due to the rise of malicious mods",
+      "summary": "Oh dear, modding games is getting increasingly risky due to people adding malicious code - with the Brotato developers suspending Steam Workshop for now. They're certainly not the first this has happened to, and they won't be the last.",
+      "url": "https://www.gamingonlinux.com/2026/12/brotato-workshop-gets-disabled-due-to-the-rise-of-malicious-mods",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-29T09:34:52+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "GE-Proton 11-20 brings improvements for classic Blizzard games plus fixes for Wayland and X11",
+      "summary": "GE-Proton 11-20 released during my holiday break bringing another big set of upgrades for running more Windows games on Linux / SteamOS. Read the full article on GamingOnLinux .",
+      "url": "https://www.gamingonlinux.com/2026/12/ge-proton-11-20-brings-improvements-for-classic-blizzard-games-plus-fixes-for-wayland-and-x11",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-29T09:26:04+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games",
+        "proton"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
+      "summary": "Elicitation procedures in multi-criteria decision aid infer the parameters of a method from the answers of a decision maker to a few questions. The method is usually fixed before the elicitation starts, and the answers serve only to set its parameters.",
+      "url": "https://arxiv.org/abs/2612.45468",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-30T00:00:00-05:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "article_type": "research"
+    },
+    {
+      "title": "iOS 27 has five new iPhone features I’ve been really loving",
+      "summary": "iOS 27 launched this fall packed with lots of upgrades for iPhone. Here are five of my favorite new features after using iOS 27 for many months.",
+      "url": "https://9to5mac.com/2026/12/29/ios-27-has-five-new-iphone-features-ive-been-really-loving",
+      "source": "9to5Mac",
+      "published_at": "2026-12-29T15:05:42+00:00",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
+      "summary": "With the rapid increase in sub-agents (tools, or skills), routing at scale becomes a critical bottleneck in building effective multi-agent systems. Listing all sub-agents in the native function-calling interface or prompts fails at scale due to limited context length, attention degradation, and prohibitive latency and cost.",
+      "url": "https://arxiv.org/abs/2612.45484",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-30T00:00:00-05:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "research",
+        "models"
+      ],
+      "article_type": "research"
+    },
+    {
+      "title": "Linux Performance Very Competitive To macOS On Apple M6 With Aurora Silicon",
+      "summary": "The macOS 27.3.1 performance was evaluated for the latest version of Apple's operating system. Following that Aurora Silicon using its Fedora 45 Remix was tested for seeing the performance potential on this brand new Apple M6 Linux support in the downstream Aurora Silicon code.",
+      "url": "https://www.phoronix.com/review/apple-m6-macos-linux",
+      "source": "Phoronix",
+      "published_at": "2026-12-28T11:51:43-05:00",
+      "category": "linux",
+      "tags": [
+        "linux",
+        "open-source"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "The Many Great Graphics Driver Additions In Linux 7.5 From RDNA5 To Crescent Island",
+      "summary": "The Linux 7.5 DRM changes were merged last week and as usual the Direct Rendering Manager updates for the kernel graphics drivers and AI/NPU hardware are quite heavy.",
+      "url": "https://www.phoronix.com/news/Linux-7.5-DRM-Graphics",
+      "source": "Phoronix",
+      "published_at": "2026-12-28T08:24:40-05:00",
+      "category": "linux",
+      "tags": [
+        "linux",
+        "open-source"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "AV2 Decoder Being Written In Rust With Vulkan Compute Shaders",
+      "summary": "It will still be a while before seeing native AV2 GPU-accelerated video decoding with the AV2 v1.0 specification having just been finalized earlier this year, but there is now an open-source project working on AV2 decoding using Vulkan compute shaders.",
+      "url": "https://www.phoronix.com/news/AV2-Vulkan",
+      "source": "Phoronix",
+      "published_at": "2026-12-28T06:22:35-05:00",
+      "category": "linux",
+      "tags": [
+        "linux",
+        "open-source"
+      ],
+      "article_type": "news"
+    }
+  ]
+}

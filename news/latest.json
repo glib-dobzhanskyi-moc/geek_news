@@ -1,28 +1,15 @@
 {
   "schema_version": 2,
-  "date": "2026-12-29",
-  "generated_at": "2026-12-29T13:44:54Z",
-  "count": 23,
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T05:52:41Z",
+  "count": 19,
   "articles": [
     {
-      "title": "Ludusavi can now automatically back up your saves when you quit a game, plus better Wine support",
-      "summary": "Ludusavi is a free and open source backup tool for PC game saves, and with the latest main release it's now quite a lot smarter and even more useful.",
-      "url": "https://www.gamingonlinux.com/2026/12/ludusavi-can-now-automatically-back-up-your-saves-when-you-quit-a-game-plus-better-wine-support",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-29T13:19:02+00:00",
-      "category": "linux",
-      "tags": [
-        "linux-gaming",
-        "games"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
-      "summary": "Vibe coding with vague prompts is all the rage, but on a new benchmark built around realistic tasks for senior developers, AI agents fare far better with specific instructions.",
-      "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows",
+      "title": "Hacker steals code from two of Google's Gemini AI models",
+      "summary": "An attacker broke into one of Google's cloud testing environments and stole code for two of its Gemini AI models. According to Google , the attacker exploited a vulnerability involving an employee's credentials to gain access to a standalone testing environment on December 24 and 25, 2026.",
+      "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models",
       "source": "The Decoder",
-      "published_at": "2026-12-28T18:41:12+00:00",
+      "published_at": "2026-12-29T17:35:23+00:00",
       "category": "ai",
       "tags": [
         "ai",
@@ -31,24 +18,24 @@
       "article_type": "news"
     },
     {
-      "title": "How Do Video Game Consoles Work?",
-      "summary": "The Branch Education YouTube channel just posted a very cool video discussing how video game consoles work and how they differ from PC’s. I thought they picked some excellent examples and thought the visual effects matched nicely.",
-      "url": "https://retrorgb.com/how-do-video-game-consoles-work.html",
-      "source": "RetroRGB",
-      "published_at": "2026-12-28T16:18:50+00:00",
-      "category": "retro_gaming",
+      "title": "Analog Robot Tracks, Gathers Light",
+      "summary": "To track the brightest light source, the tiny robot uses a 74AC240 chip which is a package with a set of inverters. In this machine they are configured as a bicore, with some of the inverter outputs driving the motor that rotates the head and another set of inverters driving the “pummer” circuit.",
+      "url": "https://hackaday.com/2026/12/29/analog-robot-tracks-gathers-light",
+      "source": "Hackaday",
+      "published_at": "2026-12-30T03:00:12+00:00",
+      "category": "hardware",
       "tags": [
-        "retro",
-        "gaming"
+        "hardware",
+        "maker"
       ],
       "article_type": "news"
     },
     {
-      "title": "ChatGPT now lets you prototype iPhone apps right on your iPhone",
-      "summary": "You can now build and preview iPhone apps from your iPhone 📱 On desktop or mobile, describe the iOS app you want to build in Codex Cloud, interact with a live preview right alongside your chat, and iterate as you go.",
-      "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews",
+      "title": "Bizarre AirPods Pro 3 bug may be stealing your iPhone storage",
+      "summary": "A bizarre firmware bug affecting some AirPods Pro 3 appears to be filling up iPhone storage with repeated downloads of an update that can’t be installed.",
+      "url": "https://9to5mac.com/2026/12/29/airpods-pro-3-storage-bug-iphone",
       "source": "9to5Mac",
-      "published_at": "2026-12-28T18:52:22+00:00",
+      "published_at": "2026-12-29T23:11:35+00:00",
       "category": "hardware",
       "tags": [
         "apple",
@@ -57,102 +44,11 @@
       "article_type": "news"
     },
     {
-      "title": "Torpedia is a new submarine colony management game from RocketWerkz",
-      "summary": "RocketWerkz are making some pretty interesting stuff including GRUNTZ, Kitten Space Agency and now Torpedia being the latest. What is it? Torpedia is a single-player crew management game where you build and control your own submarine.",
-      "url": "https://www.gamingonlinux.com/2026/12/torpedia-is-a-new-submarine-colony-management-game-from-rocketwerkz",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-29T12:52:22+00:00",
-      "category": "linux",
-      "tags": [
-        "linux-gaming",
-        "games"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Anthropic faces criticism over hidden data collection in Claude apps",
-      "summary": "Anthropic has disabled a device verification feature built into Claude Desktop called \"Umber Finch.\" X user WildVariable01 detailed how the module worked after testing the Windows version of the app offline.",
-      "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps",
-      "source": "The Decoder",
-      "published_at": "2026-12-28T15:38:17+00:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "models"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "M64 “AV Adapter” Tested",
-      "summary": "I just did a livestream testing out Modretro’s “AV Adapter” – An HDMI to analog device designed to allow their FPGA-based N64 to connect to CRT’s.",
-      "url": "https://retrorgb.com/m64-av-adapter-tested.html",
-      "source": "RetroRGB",
-      "published_at": "2026-12-28T16:17:52+00:00",
-      "category": "retro_gaming",
-      "tags": [
-        "retro",
-        "gaming"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Just unwrap a new iPhone? These are my favorite MagSafe accessories",
-      "summary": "If you just unwrapped a new iPhone this holiday season, it’s time to shop for new accessories. There’s a robust ecosystem of MagSafe accessories for iPhone on the market, and these are some of my favorites.",
-      "url": "https://9to5mac.com/2026/12/28/just-get-a-new-iphone-here-are-my-favorite-magsafe-accessories",
-      "source": "9to5Mac",
-      "published_at": "2026-12-28T18:02:00+00:00",
-      "category": "hardware",
-      "tags": [
-        "apple",
-        "devices"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Grow and automate a farm in the upcoming incremental The Farm Must Grow",
-      "summary": "The developer said to think of The Farm Must Grow a bit like Factorio meets Cookie Clicker, and they have sold me on it already.",
-      "url": "https://www.gamingonlinux.com/2026/12/grow-and-automate-a-farm-in-the-upcoming-incremental-the-farm-must-grow",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-29T12:40:26+00:00",
-      "category": "linux",
-      "tags": [
-        "linux-gaming",
-        "games"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "summary": "Today, Google said it’s adding new guardrails as a result of “extensive discussions with defenders and engagement with the U.S. government.” That includes updating the company’s generative AI policy to “make it even more explicit that using our models to reduce the security of widely used cryptography is prohibited.”",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
-      "source": "TechCrunch AI",
-      "published_at": "2026-12-27T19:32:22+00:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "models"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Portta AH180 Scaler Review",
-      "summary": "I just did a livestream reviewing a new scaler from the company Portta- Their AH180 “4 in 1 RetroSync Video Converter”. I went into the stream knowing what to expect, but I honestly tried to find ways to like it, as the current $80 price point is nice.",
-      "url": "https://retrorgb.com/portta-ah180-scaler-review.html",
-      "source": "RetroRGB",
-      "published_at": "2026-12-27T22:29:44+00:00",
-      "category": "retro_gaming",
-      "tags": [
-        "retro",
-        "gaming"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Galaxy Z Fold 9 seems likely to revive S Pen support, Samsung app hints",
-      "summary": "Another list suggests Samsung will not only revive S Pen support in the Galaxy Z Fold 9, but improve it compared to prior foldables. “F98” is listed alongside model numbers for Galaxy S25 Ultra, S26 Ultra, and S27 Ultra, which support Unbuffered Dispatch Touch, a method of reducing latency.",
-      "url": "https://9to5google.com/2026/12/28/galaxy-z-fold-9-seems-likely-to-revive-s-pen-support-samsung-app-hints",
+      "title": "Samsung’s latest Galaxy Buds Pro update introduces hearing aid support",
+      "summary": "This update adds three new tools to Galaxy Buds Pro 3 and Pro 4: Hearing Aid, Hearing Test, and Hearing Protection. Samsung’s Hearing Aid function is exactly what it sounds like, transforming your existing earbuds into hearing aids cleared for the equivalent of OTC use cases by the FDA.",
+      "url": "https://9to5google.com/2026/12/29/samsungs-latest-galaxy-buds-pro-update-introduces-hearing-aid-support",
       "source": "9to5Google",
-      "published_at": "2026-12-28T18:30:00+00:00",
+      "published_at": "2026-12-29T17:10:00+00:00",
       "category": "android",
       "tags": [
         "android",
@@ -161,25 +57,129 @@
       "article_type": "news"
     },
     {
-      "title": "JSAUX revealed the Steam Machine Chargeplate",
-      "summary": "Based on a design from the community (with full approval) JSAUX recently revealed the upcoming Steam Machine Chargeplate. This could be a useful little space-saver, especially if you have more than one controller or just like things to be all together.",
-      "url": "https://www.gamingonlinux.com/2026/12/jsaux-revealed-the-steam-machine-chargeplate",
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge.",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+      "source": "GitHub AI",
+      "published_at": "2026-12-29T16:00:00+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "developer-tools"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Pixel Watch 5 long-term review: Maybe this ain’t for me anymore [Video]",
+      "summary": "Maybe the reason I haven’t had so many problems or real love for this product is due to the reduction of time I’ve spent with the Pixel Watch 5 in recent months.",
+      "url": "https://9to5google.com/2026/12/29/pixel-watch-5-long-term-review-maybe-this-aint-for-me-anymore-video",
+      "source": "9to5Google",
+      "published_at": "2026-12-29T17:00:00+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "The latest AI news we announced in December 2026",
+      "summary": "Get sharper, faster answers in Gemini Notebook . Upgraded with our latest Gemini models, Gemini Notebook now cuts hallucinations by 93%, improves citations and calculations across big research libraries, and finishes queries up to 33% faster — even continuing in the background if you disconnect.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
+      "source": "Google AI Blog",
+      "published_at": "2026-12-29T15:00:00+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Galaxy S27 Ultra’s replacement for missing 3x telephoto camera sounds bad",
+      "summary": "Samsung’s Galaxy S27 Ultra is bringing some notable changes, but one of those is the removal of its 3x telephoto camera and the replacement, according to one leaker, sounds pretty… bad .",
+      "url": "https://9to5google.com/2026/12/29/samsung-galaxy-s27-ultra-3x-telephoto-camera-leak",
+      "source": "9to5Google",
+      "published_at": "2026-12-29T16:30:00+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+      "summary": "Anthropic has publicly apologized for secretly collecting data in its Claude apps . In a post on X, Addy Osmani, who works on Claude Code at Anthropic , said the company should have been far more open about its use of system fingerprinting, a technique that identifies a device by its technical characteristics.",
+      "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it",
+      "source": "The Decoder",
+      "published_at": "2026-12-29T14:02:07+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "PESTBOUND looks like Project Zomboid with a destructible voxel world",
+      "summary": "PESTBOUND seems like one to watch for fans of survival games like Project Zomboid, with a voxel-based destructible world I'm super keen for this one.",
+      "url": "https://www.gamingonlinux.com/2026/12/pestbound-looks-like-project-zomboid-with-a-destructible-voxel-world",
       "source": "GamingOnLinux",
-      "published_at": "2026-12-29T10:32:10+00:00",
+      "published_at": "2026-12-29T09:54:05+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "OpenMW 0.52.0 lets Morrowind modders create new skills, weather and schools of magic",
+      "summary": "OpenMW 0.52.0 is out now for the incredible open source Morrowind game engine remake, bringing even more advanced modding features. Read the full article on GamingOnLinux .",
+      "url": "https://www.gamingonlinux.com/2026/12/openmw-0-52-0-lets-morrowind-modders-create-new-skills-weather-and-schools-of-magic",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-29T09:44:54+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Brotato workshop gets disabled due to the rise of malicious mods",
+      "summary": "Oh dear, modding games is getting increasingly risky due to people adding malicious code - with the Brotato developers suspending Steam Workshop for now. They're certainly not the first this has happened to, and they won't be the last.",
+      "url": "https://www.gamingonlinux.com/2026/12/brotato-workshop-gets-disabled-due-to-the-rise-of-malicious-mods",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-29T09:34:52+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "GE-Proton 11-20 brings improvements for classic Blizzard games plus fixes for Wayland and X11",
+      "summary": "GE-Proton 11-20 released during my holiday break bringing another big set of upgrades for running more Windows games on Linux / SteamOS. Read the full article on GamingOnLinux .",
+      "url": "https://www.gamingonlinux.com/2026/12/ge-proton-11-20-brings-improvements-for-classic-blizzard-games-plus-fixes-for-wayland-and-x11",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-29T09:26:04+00:00",
       "category": "linux",
       "tags": [
         "linux-gaming",
         "games",
-        "steam"
+        "proton"
       ],
       "article_type": "news"
     },
     {
-      "title": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
-      "summary": "Mamba language models make autoregressive decoding efficient, but prefill still processes every prompt token through every layer. We propose ReBound, a training-free readout-aware boundary pruning method that runs the selected Mamba layer at full length and then removes low-impact boundary representations before downstream layers.",
-      "url": "https://arxiv.org/abs/2612.41482",
+      "title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
+      "summary": "Elicitation procedures in multi-criteria decision aid infer the parameters of a method from the answers of a decision maker to a few questions. The method is usually fixed before the elicitation starts, and the answers serve only to set its parameters.",
+      "url": "https://arxiv.org/abs/2612.45468",
       "source": "arXiv cs.AI",
-      "published_at": "2026-12-29T00:00:00-05:00",
+      "published_at": "2026-12-30T00:00:00-05:00",
       "category": "ai",
       "tags": [
         "ai",
@@ -188,63 +188,11 @@
       "article_type": "research"
     },
     {
-      "title": "Samsung takes notes from Google Pixel with AI photo history in One UI 9.5",
-      "summary": "New software leaks suggest that Samsung’s One UI 9.5 update will add a new way to identify the history of a photo, helping users to tell if AI was involved in what they’re seeing.",
-      "url": "https://9to5google.com/2026/12/28/samsung-galaxy-ai-photos-content-credentials-one-ui-9-5",
-      "source": "9to5Google",
-      "published_at": "2026-12-28T17:45:00+00:00",
-      "category": "android",
-      "tags": [
-        "android",
-        "google"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Penelope Chess: Two Paths to Victory",
-      "summary": "Penelope Chess, originally introduced as Kiss Chess on 14 February 2013, is a chess variant in which the initial positions of the queens are exchanged, the queens are non-capturing and invulnerable, and a queen's mobility depends on its distance from the opposing king.",
-      "url": "https://arxiv.org/abs/2612.41516",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-29T00:00:00-05:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "research"
-      ],
-      "article_type": "research"
-    },
-    {
-      "title": "Galaxy Buds Active leak with a more traditional over-ear design",
-      "summary": "It can’t be said that Samsung isn’t experimenting with new audio form factors, but the latest leak is hardly a new innovation. The Galaxy Buds Active take an over-ear approach for a more secure fit – a fit those who are doing hard training would need.",
-      "url": "https://9to5google.com/2026/12/28/galaxy-buds-active-leaks-over-ear-design",
-      "source": "9to5Google",
-      "published_at": "2026-12-28T17:25:53+00:00",
-      "category": "android",
-      "tags": [
-        "android",
-        "google"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "An Exact Positivstellensatz Certificate, Equality Characterization, and Lean 4 Formal Proof of a Cyclic Inequality: A Case Study of Capability-Driven Upgrades to the DMVK Verification Kernel",
-      "summary": "We present a rigorous proof of the cyclic inequality (x+y)/(4+yz) + (y+z)/(4+xz) + (x+z)/(4+xy) >= 3/2 for nonnegative reals x, y, z satisfying x^2+y^2+z^2=12. The proof uses a constrained Positivstellensatz certificate after normalizing to the first octant of the sphere.",
-      "url": "https://arxiv.org/abs/2612.41536",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-29T00:00:00-05:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "research"
-      ],
-      "article_type": "research"
-    },
-    {
-      "title": "The iOS 27 Home Screen Upgrades You Didn't Get",
-      "summary": "iOS 27 is hiding massive upgrades to Home Screen editing. Here are 10 changes Apple tested in early betas but never released: 1. A floating toolbar in Edit mode.",
-      "url": "https://www.macrumors.com/2026/12/28/ios-27-unreleased-home-screen-changes",
-      "source": "MacRumors",
-      "published_at": "2026-12-28T18:26:01+00:00",
+      "title": "iOS 27 has five new iPhone features I’ve been really loving",
+      "summary": "iOS 27 launched this fall packed with lots of upgrades for iPhone. Here are five of my favorite new features after using iOS 27 for many months.",
+      "url": "https://9to5mac.com/2026/12/29/ios-27-has-five-new-iphone-features-ive-been-really-loving",
+      "source": "9to5Mac",
+      "published_at": "2026-12-29T15:05:42+00:00",
       "category": "ios",
       "tags": [
         "apple",
@@ -253,55 +201,55 @@
       "article_type": "news"
     },
     {
-      "title": "NTFS3 Driver Sees Fixes & New Improvements With Linux 7.5",
-      "summary": "Following the merge request last week for improvements to the modern NTFS kernel driver for Linux 7.5, merged this week are improvements to the existing NTFS3 read/write kernel driver maintained by Paragon Software.",
-      "url": "https://www.phoronix.com/news/Linux-7.5-NTFS3",
-      "source": "Phoronix",
-      "published_at": "2026-12-29T08:13:40-05:00",
-      "category": "linux",
+      "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
+      "summary": "With the rapid increase in sub-agents (tools, or skills), routing at scale becomes a critical bottleneck in building effective multi-agent systems. Listing all sub-agents in the native function-calling interface or prompts fails at scale due to limited context length, attention degradation, and prohibitive latency and cost.",
+      "url": "https://arxiv.org/abs/2612.45484",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-30T00:00:00-05:00",
+      "category": "ai",
       "tags": [
-        "linux",
-        "open-source"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Linux 7.5 Speeding Up IOremap, vmalloc & vmap With Contiguous Memory",
-      "summary": "In addition to the Core MM pull last week introducing MGLRU-FG for better performance, there was another interesting memory management change also benefiting performance for Linux 7.5 that I initially had overlooked.",
-      "url": "https://www.phoronix.com/news/Linux-7.5-ioremap-vmalloc-vmap",
-      "source": "Phoronix",
-      "published_at": "2026-12-29T05:45:06-05:00",
-      "category": "linux",
-      "tags": [
-        "linux",
-        "open-source"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "USB4STREAM Improvements For Linux 7.5, LLM Bots Dig Into The \"Gadget Driver Mess\"",
-      "summary": "Along with the unusual staging pull request for Linux 7.5 given its uncertainty moving forward, Greg Kroah-Hartman also today submitted all of the USB/Thunderbolt updates for this next version of the Linux kernel.",
-      "url": "https://www.phoronix.com/news/Linux-7.5-USB",
-      "source": "Phoronix",
-      "published_at": "2026-12-28T20:47:58-05:00",
-      "category": "linux",
-      "tags": [
-        "linux",
-        "open-source",
+        "ai",
+        "research",
         "models"
       ],
+      "article_type": "research"
+    },
+    {
+      "title": "Linux Performance Very Competitive To macOS On Apple M6 With Aurora Silicon",
+      "summary": "The macOS 27.3.1 performance was evaluated for the latest version of Apple's operating system. Following that Aurora Silicon using its Fedora 45 Remix was tested for seeing the performance potential on this brand new Apple M6 Linux support in the downstream Aurora Silicon code.",
+      "url": "https://www.phoronix.com/review/apple-m6-macos-linux",
+      "source": "Phoronix",
+      "published_at": "2026-12-28T11:51:43-05:00",
+      "category": "linux",
+      "tags": [
+        "linux",
+        "open-source"
+      ],
       "article_type": "news"
     },
     {
-      "title": "Linux music widget CoverGloobus recreated as a GNOME extension",
-      "summary": "If you were using Ubuntu in the early 2010s you might remember CoverGloobus , a themeable widget that put album art, player controls and track info on the desktop.",
-      "url": "https://www.omgubuntu.co.uk/2026/12/platter-covergloobus-gnome-extension",
-      "source": "OMG! Ubuntu",
-      "published_at": "2026-12-29T01:14:12+00:00",
+      "title": "The Many Great Graphics Driver Additions In Linux 7.5 From RDNA5 To Crescent Island",
+      "summary": "The Linux 7.5 DRM changes were merged last week and as usual the Direct Rendering Manager updates for the kernel graphics drivers and AI/NPU hardware are quite heavy.",
+      "url": "https://www.phoronix.com/news/Linux-7.5-DRM-Graphics",
+      "source": "Phoronix",
+      "published_at": "2026-12-28T08:24:40-05:00",
       "category": "linux",
       "tags": [
-        "ubuntu",
-        "desktop"
+        "linux",
+        "open-source"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "AV2 Decoder Being Written In Rust With Vulkan Compute Shaders",
+      "summary": "It will still be a while before seeing native AV2 GPU-accelerated video decoding with the AV2 v1.0 specification having just been finalized earlier this year, but there is now an open-source project working on AV2 decoding using Vulkan compute shaders.",
+      "url": "https://www.phoronix.com/news/AV2-Vulkan",
+      "source": "Phoronix",
+      "published_at": "2026-12-28T06:22:35-05:00",
+      "category": "linux",
+      "tags": [
+        "linux",
+        "open-source"
       ],
       "article_type": "news"
     }
