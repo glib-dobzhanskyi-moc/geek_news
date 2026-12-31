@@ -1,15 +1,67 @@
 {
   "schema_version": 2,
-  "date": "2026-12-30",
-  "generated_at": "2026-12-30T05:52:41Z",
-  "count": 19,
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T05:54:10Z",
+  "count": 23,
   "articles": [
     {
-      "title": "Hacker steals code from two of Google's Gemini AI models",
-      "summary": "An attacker broke into one of Google's cloud testing environments and stole code for two of its Gemini AI models. According to Google , the attacker exploited a vulnerability involving an employee's credentials to gain access to a standalone testing environment on December 24 and 25, 2026.",
-      "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models",
+      "title": "Here's the most played SteamVR games of 2026",
+      "summary": "With Valve's Best of 2026 page up (but not all of the data is finalised yet), we can see what was popular for VR gamers on Steam.",
+      "url": "https://www.gamingonlinux.com/2026/12/heres-the-most-played-steamvr-games-of-2026",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-30T17:31:01+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Retro-Access SCART – SCART Coax Cables",
+      "summary": "Retro-Access has just reopened sales on very high quality SCART to SCART cables. There’s two versions available: One that has two plug ends for connecting something like a SCART switch to a scaler’s SCART input, as well as an “extension cable” styled version with one plug end and one receptacle end.",
+      "url": "https://retrorgb.com/retro-access-scart-scart-coax-cables.html",
+      "source": "RetroRGB",
+      "published_at": "2026-12-30T19:46:03+00:00",
+      "category": "retro_gaming",
+      "tags": [
+        "retro",
+        "gaming"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Gmail for Android gets big M3 Expressive settings redesign",
+      "summary": "Updates to Gmail for Android take some time to widely roll out, with this revamp slowly arriving over the past few weeks. As of Gmail 2026.12.07.x , we’re seeing full availability of the settings redesign.",
+      "url": "https://9to5google.com/2026/12/30/gmail-settings-redesign-android",
+      "source": "9to5Google",
+      "published_at": "2026-12-30T22:03:04+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "SteamVR Base Stations will live on thanks to Bigscreen",
+      "summary": "\"Today, we're excited to announce that Bigscreen is officially distributing SteamVR Base Stations globally. Since 2023, we've launched two high-end PC VR headsets, the Beyond 1 and Beyond 2, which featured micro-OLED displays, pancake optics, and SteamVR Base Station tracking.",
+      "url": "https://www.gamingonlinux.com/2026/12/steamvr-base-stations-will-live-on-thanks-to-bigscreen",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-30T16:17:13+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
+      "summary": "ByteDance is launching SeedWorld, a \"programmable world model\" that generates 4D worlds complete with physics, long-term memory, and sound. Users can control cameras, objects, and events with a mouse, keyboard, or voice commands.",
+      "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds",
       "source": "The Decoder",
-      "published_at": "2026-12-29T17:35:23+00:00",
+      "published_at": "2026-12-30T14:46:24+00:00",
       "category": "ai",
       "tags": [
         "ai",
@@ -18,11 +70,11 @@
       "article_type": "news"
     },
     {
-      "title": "Analog Robot Tracks, Gathers Light",
-      "summary": "To track the brightest light source, the tiny robot uses a 74AC240 chip which is a package with a set of inverters. In this machine they are configured as a bicore, with some of the inverter outputs driving the motor that rotates the head and another set of inverters driving the “pummer” circuit.",
-      "url": "https://hackaday.com/2026/12/29/analog-robot-tracks-gathers-light",
+      "title": "FPGA Tetris Does It All Without a CPU",
+      "summary": "Most video games exist as code running on some sort of processor, but the original Pong was implemented entirely in hardwired digital logic. [Dilshan]’s Tetris on a field-programmable gate array (FPGA) is along those lines, because the entire game state along with every pixel and sound is generated entirely in Verilog.",
+      "url": "https://hackaday.com/2026/12/30/fpga-tetris-does-it-all-without-a-cpu",
       "source": "Hackaday",
-      "published_at": "2026-12-30T03:00:12+00:00",
+      "published_at": "2026-12-31T00:00:21+00:00",
       "category": "hardware",
       "tags": [
         "hardware",
@@ -31,168 +83,24 @@
       "article_type": "news"
     },
     {
-      "title": "Bizarre AirPods Pro 3 bug may be stealing your iPhone storage",
-      "summary": "A bizarre firmware bug affecting some AirPods Pro 3 appears to be filling up iPhone storage with repeated downloads of an update that can’t be installed.",
-      "url": "https://9to5mac.com/2026/12/29/airpods-pro-3-storage-bug-iphone",
+      "title": "Google Antigravity for Android hits 1 million downloads on Play Store",
+      "summary": "The Play Store now reports over 1 million downloads for Google Antigravity with a 4.3-star rating out of nearly 2,000 reviews, while it ranks #6 on the top free productivity chart.",
+      "url": "https://9to5google.com/2026/12/30/google-antigravity-million-downloads",
+      "source": "9to5Google",
+      "published_at": "2026-12-30T19:29:33+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Apple Photos in iOS 27 has four hidden features that are easy to miss",
+      "summary": "Shared Albums in Apple Photos are my family’s favorite way to share photos and videos with each other. And in iOS 27, the feature got a variety of overdue upgrades .",
+      "url": "https://9to5mac.com/2026/12/30/apple-photos-in-ios-27-has-four-hidden-features-that-are-easy-to-miss",
       "source": "9to5Mac",
-      "published_at": "2026-12-29T23:11:35+00:00",
-      "category": "hardware",
-      "tags": [
-        "apple",
-        "devices"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Samsung’s latest Galaxy Buds Pro update introduces hearing aid support",
-      "summary": "This update adds three new tools to Galaxy Buds Pro 3 and Pro 4: Hearing Aid, Hearing Test, and Hearing Protection. Samsung’s Hearing Aid function is exactly what it sounds like, transforming your existing earbuds into hearing aids cleared for the equivalent of OTC use cases by the FDA.",
-      "url": "https://9to5google.com/2026/12/29/samsungs-latest-galaxy-buds-pro-update-introduces-hearing-aid-support",
-      "source": "9to5Google",
-      "published_at": "2026-12-29T17:10:00+00:00",
-      "category": "android",
-      "tags": [
-        "android",
-        "google"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-      "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge.",
-      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
-      "source": "GitHub AI",
-      "published_at": "2026-12-29T16:00:00+00:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "developer-tools"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Pixel Watch 5 long-term review: Maybe this ain’t for me anymore [Video]",
-      "summary": "Maybe the reason I haven’t had so many problems or real love for this product is due to the reduction of time I’ve spent with the Pixel Watch 5 in recent months.",
-      "url": "https://9to5google.com/2026/12/29/pixel-watch-5-long-term-review-maybe-this-aint-for-me-anymore-video",
-      "source": "9to5Google",
-      "published_at": "2026-12-29T17:00:00+00:00",
-      "category": "android",
-      "tags": [
-        "android",
-        "google"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "The latest AI news we announced in December 2026",
-      "summary": "Get sharper, faster answers in Gemini Notebook . Upgraded with our latest Gemini models, Gemini Notebook now cuts hallucinations by 93%, improves citations and calculations across big research libraries, and finishes queries up to 33% faster — even continuing in the background if you disconnect.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
-      "source": "Google AI Blog",
-      "published_at": "2026-12-29T15:00:00+00:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "models"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Galaxy S27 Ultra’s replacement for missing 3x telephoto camera sounds bad",
-      "summary": "Samsung’s Galaxy S27 Ultra is bringing some notable changes, but one of those is the removal of its 3x telephoto camera and the replacement, according to one leaker, sounds pretty… bad .",
-      "url": "https://9to5google.com/2026/12/29/samsung-galaxy-s27-ultra-3x-telephoto-camera-leak",
-      "source": "9to5Google",
-      "published_at": "2026-12-29T16:30:00+00:00",
-      "category": "android",
-      "tags": [
-        "android",
-        "google"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
-      "summary": "Anthropic has publicly apologized for secretly collecting data in its Claude apps . In a post on X, Addy Osmani, who works on Claude Code at Anthropic , said the company should have been far more open about its use of system fingerprinting, a technique that identifies a device by its technical characteristics.",
-      "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it",
-      "source": "The Decoder",
-      "published_at": "2026-12-29T14:02:07+00:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "models"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "PESTBOUND looks like Project Zomboid with a destructible voxel world",
-      "summary": "PESTBOUND seems like one to watch for fans of survival games like Project Zomboid, with a voxel-based destructible world I'm super keen for this one.",
-      "url": "https://www.gamingonlinux.com/2026/12/pestbound-looks-like-project-zomboid-with-a-destructible-voxel-world",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-29T09:54:05+00:00",
-      "category": "linux",
-      "tags": [
-        "linux-gaming",
-        "games"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "OpenMW 0.52.0 lets Morrowind modders create new skills, weather and schools of magic",
-      "summary": "OpenMW 0.52.0 is out now for the incredible open source Morrowind game engine remake, bringing even more advanced modding features. Read the full article on GamingOnLinux .",
-      "url": "https://www.gamingonlinux.com/2026/12/openmw-0-52-0-lets-morrowind-modders-create-new-skills-weather-and-schools-of-magic",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-29T09:44:54+00:00",
-      "category": "linux",
-      "tags": [
-        "linux-gaming",
-        "games"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Brotato workshop gets disabled due to the rise of malicious mods",
-      "summary": "Oh dear, modding games is getting increasingly risky due to people adding malicious code - with the Brotato developers suspending Steam Workshop for now. They're certainly not the first this has happened to, and they won't be the last.",
-      "url": "https://www.gamingonlinux.com/2026/12/brotato-workshop-gets-disabled-due-to-the-rise-of-malicious-mods",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-29T09:34:52+00:00",
-      "category": "linux",
-      "tags": [
-        "linux-gaming",
-        "games"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "GE-Proton 11-20 brings improvements for classic Blizzard games plus fixes for Wayland and X11",
-      "summary": "GE-Proton 11-20 released during my holiday break bringing another big set of upgrades for running more Windows games on Linux / SteamOS. Read the full article on GamingOnLinux .",
-      "url": "https://www.gamingonlinux.com/2026/12/ge-proton-11-20-brings-improvements-for-classic-blizzard-games-plus-fixes-for-wayland-and-x11",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-29T09:26:04+00:00",
-      "category": "linux",
-      "tags": [
-        "linux-gaming",
-        "games",
-        "proton"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
-      "summary": "Elicitation procedures in multi-criteria decision aid infer the parameters of a method from the answers of a decision maker to a few questions. The method is usually fixed before the elicitation starts, and the answers serve only to set its parameters.",
-      "url": "https://arxiv.org/abs/2612.45468",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-30T00:00:00-05:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "research"
-      ],
-      "article_type": "research"
-    },
-    {
-      "title": "iOS 27 has five new iPhone features I’ve been really loving",
-      "summary": "iOS 27 launched this fall packed with lots of upgrades for iPhone. Here are five of my favorite new features after using iOS 27 for many months.",
-      "url": "https://9to5mac.com/2026/12/29/ios-27-has-five-new-iphone-features-ive-been-really-loving",
-      "source": "9to5Mac",
-      "published_at": "2026-12-29T15:05:42+00:00",
+      "published_at": "2026-12-30T16:51:19+00:00",
       "category": "ios",
       "tags": [
         "apple",
@@ -201,25 +109,167 @@
       "article_type": "news"
     },
     {
-      "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
-      "summary": "With the rapid increase in sub-agents (tools, or skills), routing at scale becomes a critical bottleneck in building effective multi-agent systems. Listing all sub-agents in the native function-calling interface or prompts fails at scale due to limited context length, attention degradation, and prohibitive latency and cost.",
-      "url": "https://arxiv.org/abs/2612.45484",
-      "source": "arXiv cs.AI",
-      "published_at": "2026-12-30T00:00:00-05:00",
+      "title": "Thick As Thieves from OtherSide Entertainment goes open source",
+      "summary": "OtherSide Entertainment have release the source code for Thick As Thieves, a stealth-action heist game made in Unreal Engine. Quite an interesting decision, as the game isn't even old.",
+      "url": "https://www.gamingonlinux.com/2026/12/thick-as-thieves-from-otherside-entertainment-goes-open-source",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-30T16:06:10+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
+      "summary": "Alibaba ATH has released Qwen-Image-3.5, a new AI model for generating and editing images. The company says it can preserve details through hundreds of edits, combine up to 10 reference images, and generate files with transparent backgrounds right out of the box.",
+      "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits",
+      "source": "The Decoder",
+      "published_at": "2026-12-30T13:26:54+00:00",
       "category": "ai",
       "tags": [
         "ai",
-        "research",
         "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Galaxy Watch reading incorrect HRV for some because of a confirmed bug, fix coming",
+      "summary": "Those posts note that following an update to One UI 9, their Galaxy Watch has been reading incredibly low HRV rates in relation to their normal range.",
+      "url": "https://9to5google.com/2026/12/30/galaxy-watch-reading-incorrect-hrv-for-some-because-of-a-confirmed-bug-fix-coming",
+      "source": "9to5Google",
+      "published_at": "2026-12-30T18:12:12+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "iOS 27 adds new Messages app setting I instantly started using",
+      "summary": "iOS 27 brought several new features to the Messages app, including a setting that’s long been a popular request: the ability to customize or turn off the audio button.",
+      "url": "https://9to5mac.com/2026/12/30/ios-27-adds-new-messages-app-setting-i-instantly-started-using",
+      "source": "9to5Mac",
+      "published_at": "2026-12-30T15:45:10+00:00",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Electronic Arts and Sony both now use user data to help train AI",
+      "summary": "For those of you who care about how companies are using your data, you may want to know about what Sony and Electronic Arts are up to with AI.",
+      "url": "https://www.gamingonlinux.com/2026/12/electronic-arts-and-sony-both-now-use-user-data-to-help-train-ai",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-30T15:39:54+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+      "summary": "Until now, the policy applied only to Fable and Mythos, Anthropic's most powerful frontier models. Opus 5.5 remains exempt. For companies with Zero Data Retention (ZDR) agreements, the new rule applies whether they use Claude through the API, Claude Code, AWS Bedrock, Google Cloud, or Microsoft Foundry, according to Anthropic .",
+      "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6",
+      "source": "The Decoder",
+      "published_at": "2026-12-30T11:21:33+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Can You Imagine a More Exciting PS2 Game Than Windows NT?",
+      "summary": "We doubt the venerable PS2 is going to get a more exciting game this year. Well, except for maybe the recompiled versions of DOOM and Wolfenstein 3D you can play on this port of Windows.",
+      "url": "https://hackaday.com/2026/12/30/can-you-imagine-a-more-exciting-ps2-game-than-windows-nt",
+      "source": "Hackaday",
+      "published_at": "2026-12-30T21:00:37+00:00",
+      "category": "hardware",
+      "tags": [
+        "hardware",
+        "maker"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "iOS 27.4 hints at button change on future iPhone models",
+      "summary": "iOS 27.4 hints at a simpler Camera Control on future iPhone models: 1. iOS now checks if Camera Control is touch-sensitive before apps can add their own controls.",
+      "url": "https://9to5mac.com/2026/12/30/ios-27-4-hints-at-button-change-on-future-iphone-models",
+      "source": "9to5Mac",
+      "published_at": "2026-12-30T15:20:41+00:00",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
+      "summary": "The FBI is investigating the breach, according to the Financial Times . Alphabet also described the incident as \"material\" in a filing with the US Securities and Exchange Commission.",
+      "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too",
+      "source": "The Decoder",
+      "published_at": "2026-12-30T10:08:23+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+      "summary": "Artificial intelligence (AI) agents can now autonomously perform tasks of varying complexity, from advanced software engineering tasks to frontier mathematical problems. We assess the capabilities needed in computational condensed-matter physics and materials science, with the goal of predicting material properties from first principles and ultimately launching autonomous materials discovery campaigns.",
+      "url": "https://arxiv.org/abs/2612.47202",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-31T00:00:00-05:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "research"
       ],
       "article_type": "research"
     },
     {
-      "title": "Linux Performance Very Competitive To macOS On Apple M6 With Aurora Silicon",
-      "summary": "The macOS 27.3.1 performance was evaluated for the latest version of Apple's operating system. Following that Aurora Silicon using its Fedora 45 Remix was tested for seeing the performance potential on this brand new Apple M6 Linux support in the downstream Aurora Silicon code.",
-      "url": "https://www.phoronix.com/review/apple-m6-macos-linux",
+      "title": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
+      "summary": "How does the requirement of semantic minimality constrain the probabilistic representation of decision systems? We investigate this question using a shared-resource decision model in which different preparation procedures can have identical operational meaning.",
+      "url": "https://arxiv.org/abs/2612.47203",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-31T00:00:00-05:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "article_type": "research"
+    },
+    {
+      "title": "Flathub delivered over 1 BILLION app updates in 2026",
+      "summary": "Flathub broke the 1 billion barrier for app updates in 2026, up from 728 million the year before, according to stats in the software store’s annual year in review .",
+      "url": "https://www.omgubuntu.co.uk/2026/12/flathub-1-billion-app-updates-2026",
+      "source": "OMG! Ubuntu",
+      "published_at": "2026-12-31T01:52:54+00:00",
+      "category": "linux",
+      "tags": [
+        "ubuntu",
+        "desktop"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "EndeavourOS Triton Released With KDE Plasma Wayland Live Session, COSMIC Option",
+      "summary": "Before closing out the year, EndeavourOS is out with its new 'Triton' release that brings a variety of improvements to this Arch Linux based distribution.",
+      "url": "https://www.phoronix.com/news/EndeavourOS-Triton",
       "source": "Phoronix",
-      "published_at": "2026-12-28T11:51:43-05:00",
+      "published_at": "2026-12-30T16:08:16-05:00",
       "category": "linux",
       "tags": [
         "linux",
@@ -228,24 +278,24 @@
       "article_type": "news"
     },
     {
-      "title": "The Many Great Graphics Driver Additions In Linux 7.5 From RDNA5 To Crescent Island",
-      "summary": "The Linux 7.5 DRM changes were merged last week and as usual the Direct Rendering Manager updates for the kernel graphics drivers and AI/NPU hardware are quite heavy.",
-      "url": "https://www.phoronix.com/news/Linux-7.5-DRM-Graphics",
-      "source": "Phoronix",
-      "published_at": "2026-12-28T08:24:40-05:00",
+      "title": "Stamp, a new GTK4 e-mail client, sees its first official release",
+      "summary": "While it’s relatively new, I found Stamp worked well enough. Admittedly, I use a ‘demo’ account – too wedded to Fastmail’s clean, light and ordered web UI to switch to a desktop client – but Stamp did everything I’d expect it to, sans crashes or complaints.",
+      "url": "https://www.omgubuntu.co.uk/2026/12/stamp-mail-client-linux-flathub",
+      "source": "OMG! Ubuntu",
+      "published_at": "2026-12-30T20:11:06+00:00",
       "category": "linux",
       "tags": [
-        "linux",
-        "open-source"
+        "ubuntu",
+        "desktop"
       ],
       "article_type": "news"
     },
     {
-      "title": "AV2 Decoder Being Written In Rust With Vulkan Compute Shaders",
-      "summary": "It will still be a while before seeing native AV2 GPU-accelerated video decoding with the AV2 v1.0 specification having just been finalized earlier this year, but there is now an open-source project working on AV2 decoding using Vulkan compute shaders.",
-      "url": "https://www.phoronix.com/news/AV2-Vulkan",
+      "title": "Linux 7.5 Improves Support For 15 Year Old ASUS Transformer Tablets",
+      "summary": "For those still hanging onto ASUS Transformer tablets/hybrids from the 2011~2012 era for those Android-focused devices, the mainline Linux 7.5 kernel coming out in 2027 is finally introducing some ASUS Transformer drivers for better upstream Linux support.",
+      "url": "https://www.phoronix.com/news/Linux-7.5-ASUS-TF-Tablets",
       "source": "Phoronix",
-      "published_at": "2026-12-28T06:22:35-05:00",
+      "published_at": "2026-12-30T11:19:11-05:00",
       "category": "linux",
       "tags": [
         "linux",

@@ -1,0 +1,307 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T05:54:10Z",
+  "count": 23,
+  "articles": [
+    {
+      "title": "Here's the most played SteamVR games of 2026",
+      "summary": "With Valve's Best of 2026 page up (but not all of the data is finalised yet), we can see what was popular for VR gamers on Steam.",
+      "url": "https://www.gamingonlinux.com/2026/12/heres-the-most-played-steamvr-games-of-2026",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-30T17:31:01+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Retro-Access SCART – SCART Coax Cables",
+      "summary": "Retro-Access has just reopened sales on very high quality SCART to SCART cables. There’s two versions available: One that has two plug ends for connecting something like a SCART switch to a scaler’s SCART input, as well as an “extension cable” styled version with one plug end and one receptacle end.",
+      "url": "https://retrorgb.com/retro-access-scart-scart-coax-cables.html",
+      "source": "RetroRGB",
+      "published_at": "2026-12-30T19:46:03+00:00",
+      "category": "retro_gaming",
+      "tags": [
+        "retro",
+        "gaming"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Gmail for Android gets big M3 Expressive settings redesign",
+      "summary": "Updates to Gmail for Android take some time to widely roll out, with this revamp slowly arriving over the past few weeks. As of Gmail 2026.12.07.x , we’re seeing full availability of the settings redesign.",
+      "url": "https://9to5google.com/2026/12/30/gmail-settings-redesign-android",
+      "source": "9to5Google",
+      "published_at": "2026-12-30T22:03:04+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "SteamVR Base Stations will live on thanks to Bigscreen",
+      "summary": "\"Today, we're excited to announce that Bigscreen is officially distributing SteamVR Base Stations globally. Since 2023, we've launched two high-end PC VR headsets, the Beyond 1 and Beyond 2, which featured micro-OLED displays, pancake optics, and SteamVR Base Station tracking.",
+      "url": "https://www.gamingonlinux.com/2026/12/steamvr-base-stations-will-live-on-thanks-to-bigscreen",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-30T16:17:13+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
+      "summary": "ByteDance is launching SeedWorld, a \"programmable world model\" that generates 4D worlds complete with physics, long-term memory, and sound. Users can control cameras, objects, and events with a mouse, keyboard, or voice commands.",
+      "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds",
+      "source": "The Decoder",
+      "published_at": "2026-12-30T14:46:24+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "FPGA Tetris Does It All Without a CPU",
+      "summary": "Most video games exist as code running on some sort of processor, but the original Pong was implemented entirely in hardwired digital logic. [Dilshan]’s Tetris on a field-programmable gate array (FPGA) is along those lines, because the entire game state along with every pixel and sound is generated entirely in Verilog.",
+      "url": "https://hackaday.com/2026/12/30/fpga-tetris-does-it-all-without-a-cpu",
+      "source": "Hackaday",
+      "published_at": "2026-12-31T00:00:21+00:00",
+      "category": "hardware",
+      "tags": [
+        "hardware",
+        "maker"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Google Antigravity for Android hits 1 million downloads on Play Store",
+      "summary": "The Play Store now reports over 1 million downloads for Google Antigravity with a 4.3-star rating out of nearly 2,000 reviews, while it ranks #6 on the top free productivity chart.",
+      "url": "https://9to5google.com/2026/12/30/google-antigravity-million-downloads",
+      "source": "9to5Google",
+      "published_at": "2026-12-30T19:29:33+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Apple Photos in iOS 27 has four hidden features that are easy to miss",
+      "summary": "Shared Albums in Apple Photos are my family’s favorite way to share photos and videos with each other. And in iOS 27, the feature got a variety of overdue upgrades .",
+      "url": "https://9to5mac.com/2026/12/30/apple-photos-in-ios-27-has-four-hidden-features-that-are-easy-to-miss",
+      "source": "9to5Mac",
+      "published_at": "2026-12-30T16:51:19+00:00",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Thick As Thieves from OtherSide Entertainment goes open source",
+      "summary": "OtherSide Entertainment have release the source code for Thick As Thieves, a stealth-action heist game made in Unreal Engine. Quite an interesting decision, as the game isn't even old.",
+      "url": "https://www.gamingonlinux.com/2026/12/thick-as-thieves-from-otherside-entertainment-goes-open-source",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-30T16:06:10+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
+      "summary": "Alibaba ATH has released Qwen-Image-3.5, a new AI model for generating and editing images. The company says it can preserve details through hundreds of edits, combine up to 10 reference images, and generate files with transparent backgrounds right out of the box.",
+      "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits",
+      "source": "The Decoder",
+      "published_at": "2026-12-30T13:26:54+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Galaxy Watch reading incorrect HRV for some because of a confirmed bug, fix coming",
+      "summary": "Those posts note that following an update to One UI 9, their Galaxy Watch has been reading incredibly low HRV rates in relation to their normal range.",
+      "url": "https://9to5google.com/2026/12/30/galaxy-watch-reading-incorrect-hrv-for-some-because-of-a-confirmed-bug-fix-coming",
+      "source": "9to5Google",
+      "published_at": "2026-12-30T18:12:12+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "iOS 27 adds new Messages app setting I instantly started using",
+      "summary": "iOS 27 brought several new features to the Messages app, including a setting that’s long been a popular request: the ability to customize or turn off the audio button.",
+      "url": "https://9to5mac.com/2026/12/30/ios-27-adds-new-messages-app-setting-i-instantly-started-using",
+      "source": "9to5Mac",
+      "published_at": "2026-12-30T15:45:10+00:00",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Electronic Arts and Sony both now use user data to help train AI",
+      "summary": "For those of you who care about how companies are using your data, you may want to know about what Sony and Electronic Arts are up to with AI.",
+      "url": "https://www.gamingonlinux.com/2026/12/electronic-arts-and-sony-both-now-use-user-data-to-help-train-ai",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-30T15:39:54+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+      "summary": "Until now, the policy applied only to Fable and Mythos, Anthropic's most powerful frontier models. Opus 5.5 remains exempt. For companies with Zero Data Retention (ZDR) agreements, the new rule applies whether they use Claude through the API, Claude Code, AWS Bedrock, Google Cloud, or Microsoft Foundry, according to Anthropic .",
+      "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6",
+      "source": "The Decoder",
+      "published_at": "2026-12-30T11:21:33+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Can You Imagine a More Exciting PS2 Game Than Windows NT?",
+      "summary": "We doubt the venerable PS2 is going to get a more exciting game this year. Well, except for maybe the recompiled versions of DOOM and Wolfenstein 3D you can play on this port of Windows.",
+      "url": "https://hackaday.com/2026/12/30/can-you-imagine-a-more-exciting-ps2-game-than-windows-nt",
+      "source": "Hackaday",
+      "published_at": "2026-12-30T21:00:37+00:00",
+      "category": "hardware",
+      "tags": [
+        "hardware",
+        "maker"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "iOS 27.4 hints at button change on future iPhone models",
+      "summary": "iOS 27.4 hints at a simpler Camera Control on future iPhone models: 1. iOS now checks if Camera Control is touch-sensitive before apps can add their own controls.",
+      "url": "https://9to5mac.com/2026/12/30/ios-27-4-hints-at-button-change-on-future-iphone-models",
+      "source": "9to5Mac",
+      "published_at": "2026-12-30T15:20:41+00:00",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
+      "summary": "The FBI is investigating the breach, according to the Financial Times . Alphabet also described the incident as \"material\" in a filing with the US Securities and Exchange Commission.",
+      "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too",
+      "source": "The Decoder",
+      "published_at": "2026-12-30T10:08:23+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+      "summary": "Artificial intelligence (AI) agents can now autonomously perform tasks of varying complexity, from advanced software engineering tasks to frontier mathematical problems. We assess the capabilities needed in computational condensed-matter physics and materials science, with the goal of predicting material properties from first principles and ultimately launching autonomous materials discovery campaigns.",
+      "url": "https://arxiv.org/abs/2612.47202",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-31T00:00:00-05:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "article_type": "research"
+    },
+    {
+      "title": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
+      "summary": "How does the requirement of semantic minimality constrain the probabilistic representation of decision systems? We investigate this question using a shared-resource decision model in which different preparation procedures can have identical operational meaning.",
+      "url": "https://arxiv.org/abs/2612.47203",
+      "source": "arXiv cs.AI",
+      "published_at": "2026-12-31T00:00:00-05:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "article_type": "research"
+    },
+    {
+      "title": "Flathub delivered over 1 BILLION app updates in 2026",
+      "summary": "Flathub broke the 1 billion barrier for app updates in 2026, up from 728 million the year before, according to stats in the software store’s annual year in review .",
+      "url": "https://www.omgubuntu.co.uk/2026/12/flathub-1-billion-app-updates-2026",
+      "source": "OMG! Ubuntu",
+      "published_at": "2026-12-31T01:52:54+00:00",
+      "category": "linux",
+      "tags": [
+        "ubuntu",
+        "desktop"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "EndeavourOS Triton Released With KDE Plasma Wayland Live Session, COSMIC Option",
+      "summary": "Before closing out the year, EndeavourOS is out with its new 'Triton' release that brings a variety of improvements to this Arch Linux based distribution.",
+      "url": "https://www.phoronix.com/news/EndeavourOS-Triton",
+      "source": "Phoronix",
+      "published_at": "2026-12-30T16:08:16-05:00",
+      "category": "linux",
+      "tags": [
+        "linux",
+        "open-source"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Stamp, a new GTK4 e-mail client, sees its first official release",
+      "summary": "While it’s relatively new, I found Stamp worked well enough. Admittedly, I use a ‘demo’ account – too wedded to Fastmail’s clean, light and ordered web UI to switch to a desktop client – but Stamp did everything I’d expect it to, sans crashes or complaints.",
+      "url": "https://www.omgubuntu.co.uk/2026/12/stamp-mail-client-linux-flathub",
+      "source": "OMG! Ubuntu",
+      "published_at": "2026-12-30T20:11:06+00:00",
+      "category": "linux",
+      "tags": [
+        "ubuntu",
+        "desktop"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Linux 7.5 Improves Support For 15 Year Old ASUS Transformer Tablets",
+      "summary": "For those still hanging onto ASUS Transformer tablets/hybrids from the 2011~2012 era for those Android-focused devices, the mainline Linux 7.5 kernel coming out in 2027 is finally introducing some ASUS Transformer drivers for better upstream Linux support.",
+      "url": "https://www.phoronix.com/news/Linux-7.5-ASUS-TF-Tablets",
+      "source": "Phoronix",
+      "published_at": "2026-12-30T11:19:11-05:00",
+      "category": "linux",
+      "tags": [
+        "linux",
+        "open-source"
+      ],
+      "article_type": "news"
+    }
+  ]
+}
