@@ -1,19 +1,20 @@
 {
   "schema_version": 2,
   "date": "2026-12-31",
-  "generated_at": "2026-12-31T05:54:10Z",
+  "generated_at": "2026-12-31T12:43:44Z",
   "count": 23,
   "articles": [
     {
-      "title": "Here's the most played SteamVR games of 2026",
-      "summary": "With Valve's Best of 2026 page up (but not all of the data is finalised yet), we can see what was popular for VR gamers on Steam.",
-      "url": "https://www.gamingonlinux.com/2026/12/heres-the-most-played-steamvr-games-of-2026",
+      "title": "2012 flash game The Last Stand: The Dead Zone returns on Steam as Dead Zone Revive",
+      "summary": "With approval from the original creator, Dead Zone Revive brings back the zombie survival game The Last Stand: The Dead Zone along with Linux support.",
+      "url": "https://www.gamingonlinux.com/2026/12/2012-flash-game-the-last-stand-the-dead-zone-returns-on-steam-as-dead-zone-revive",
       "source": "GamingOnLinux",
-      "published_at": "2026-12-30T17:31:01+00:00",
+      "published_at": "2026-12-31T10:59:24+00:00",
       "category": "linux",
       "tags": [
         "linux-gaming",
-        "games"
+        "games",
+        "steam"
       ],
       "article_type": "news"
     },
@@ -44,11 +45,11 @@
       "article_type": "news"
     },
     {
-      "title": "SteamVR Base Stations will live on thanks to Bigscreen",
-      "summary": "\"Today, we're excited to announce that Bigscreen is officially distributing SteamVR Base Stations globally. Since 2023, we've launched two high-end PC VR headsets, the Beyond 1 and Beyond 2, which featured micro-OLED displays, pancake optics, and SteamVR Base Station tracking.",
-      "url": "https://www.gamingonlinux.com/2026/12/steamvr-base-stations-will-live-on-thanks-to-bigscreen",
+      "title": "Get plenty of sims in the Kalypso Tycoons: Tropico 6 Complete & Friends Bundle",
+      "summary": "The Kalypso Tycoons: Tropico 6 Complete & Friends Bundle looks like a great deal for fans of building sims, especially with many DLC packs included.",
+      "url": "https://www.gamingonlinux.com/2026/12/get-plenty-of-sims-in-the-kalypso-tycoons-tropico-6-complete-friends-bundle",
       "source": "GamingOnLinux",
-      "published_at": "2026-12-30T16:17:13+00:00",
+      "published_at": "2026-12-31T10:34:24+00:00",
       "category": "linux",
       "tags": [
         "linux-gaming",
@@ -70,11 +71,11 @@
       "article_type": "news"
     },
     {
-      "title": "FPGA Tetris Does It All Without a CPU",
-      "summary": "Most video games exist as code running on some sort of processor, but the original Pong was implemented entirely in hardwired digital logic. [Dilshan]’s Tetris on a field-programmable gate array (FPGA) is along those lines, because the entire game state along with every pixel and sound is generated entirely in Verilog.",
-      "url": "https://hackaday.com/2026/12/30/fpga-tetris-does-it-all-without-a-cpu",
+      "title": "Found on a CD: The Source For Microsoft Windows 3.1",
+      "summary": "Over Christmas, the source code for Microsoft Windows 3.1 was put up as a torrent on archive.org by a user called [cysjunk]. It’s purported to be the version shipped with IBM’s OS/2 version 2.1, which was Big Blue’s answer to Windows 95 back when such things mattered.",
+      "url": "https://hackaday.com/2026/12/31/found-on-a-cd-the-source-for-microsoft-windows-3-1",
       "source": "Hackaday",
-      "published_at": "2026-12-31T00:00:21+00:00",
+      "published_at": "2026-12-31T12:00:01+00:00",
       "category": "hardware",
       "tags": [
         "hardware",
@@ -109,11 +110,11 @@
       "article_type": "news"
     },
     {
-      "title": "Thick As Thieves from OtherSide Entertainment goes open source",
-      "summary": "OtherSide Entertainment have release the source code for Thick As Thieves, a stealth-action heist game made in Unreal Engine. Quite an interesting decision, as the game isn't even old.",
-      "url": "https://www.gamingonlinux.com/2026/12/thick-as-thieves-from-otherside-entertainment-goes-open-source",
+      "title": "Here's the most played SteamVR games of 2026",
+      "summary": "With Valve's Best of 2026 page up (but not all of the data is finalised yet), we can see what was popular for VR gamers on Steam.",
+      "url": "https://www.gamingonlinux.com/2026/12/heres-the-most-played-steamvr-games-of-2026",
       "source": "GamingOnLinux",
-      "published_at": "2026-12-30T16:06:10+00:00",
+      "published_at": "2026-12-30T17:31:01+00:00",
       "category": "linux",
       "tags": [
         "linux-gaming",
@@ -131,6 +132,19 @@
       "tags": [
         "ai",
         "models"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "The Morris Worm Source Code Surfaces",
+      "summary": "These days, a malicious piece of software isn’t earth-shattering news. But in 1988, [Robert Morris] made big news. His self-replicating “worm” was made for less-than-nefarious purposes.",
+      "url": "https://hackaday.com/2026/12/31/the-morris-worm-source-code-surfaces",
+      "source": "Hackaday",
+      "published_at": "2026-12-31T09:00:12+00:00",
+      "category": "hardware",
+      "tags": [
+        "hardware",
+        "maker"
       ],
       "article_type": "news"
     },
@@ -161,11 +175,11 @@
       "article_type": "news"
     },
     {
-      "title": "Electronic Arts and Sony both now use user data to help train AI",
-      "summary": "For those of you who care about how companies are using your data, you may want to know about what Sony and Electronic Arts are up to with AI.",
-      "url": "https://www.gamingonlinux.com/2026/12/electronic-arts-and-sony-both-now-use-user-data-to-help-train-ai",
+      "title": "SteamVR Base Stations will live on thanks to Bigscreen",
+      "summary": "\"Today, we're excited to announce that Bigscreen is officially distributing SteamVR Base Stations globally. Since 2023, we've launched two high-end PC VR headsets, the Beyond 1 and Beyond 2, which featured micro-OLED displays, pancake optics, and SteamVR Base Station tracking.",
+      "url": "https://www.gamingonlinux.com/2026/12/steamvr-base-stations-will-live-on-thanks-to-bigscreen",
       "source": "GamingOnLinux",
-      "published_at": "2026-12-30T15:39:54+00:00",
+      "published_at": "2026-12-30T16:17:13+00:00",
       "category": "linux",
       "tags": [
         "linux-gaming",
@@ -183,19 +197,6 @@
       "tags": [
         "ai",
         "models"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Can You Imagine a More Exciting PS2 Game Than Windows NT?",
-      "summary": "We doubt the venerable PS2 is going to get a more exciting game this year. Well, except for maybe the recompiled versions of DOOM and Wolfenstein 3D you can play on this port of Windows.",
-      "url": "https://hackaday.com/2026/12/30/can-you-imagine-a-more-exciting-ps2-game-than-windows-nt",
-      "source": "Hackaday",
-      "published_at": "2026-12-30T21:00:37+00:00",
-      "category": "hardware",
-      "tags": [
-        "hardware",
-        "maker"
       ],
       "article_type": "news"
     },
@@ -252,6 +253,19 @@
       "article_type": "research"
     },
     {
+      "title": "Linux 7.5 Introduces New Driver For RGB LEDs ON ASUS NVMe Enclosures",
+      "summary": "If you happen to have an ASUS ROG NVMe external enclosure like the ROG STRIX Arion, the 'asus-aura-scsi' driver was merged for Linux 7.5 to allow controlling the RGB LED lighting with the device.",
+      "url": "https://www.phoronix.com/news/ASUS-Aura-RGB-LED-Linux-7.5",
+      "source": "Phoronix",
+      "published_at": "2026-12-31T06:15:50-05:00",
+      "category": "linux",
+      "tags": [
+        "linux",
+        "open-source"
+      ],
+      "article_type": "news"
+    },
+    {
       "title": "Flathub delivered over 1 BILLION app updates in 2026",
       "summary": "Flathub broke the 1 billion barrier for app updates in 2026, up from 728 million the year before, according to stats in the software store’s annual year in review .",
       "url": "https://www.omgubuntu.co.uk/2026/12/flathub-1-billion-app-updates-2026",
@@ -287,19 +301,6 @@
       "tags": [
         "ubuntu",
         "desktop"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Linux 7.5 Improves Support For 15 Year Old ASUS Transformer Tablets",
-      "summary": "For those still hanging onto ASUS Transformer tablets/hybrids from the 2011~2012 era for those Android-focused devices, the mainline Linux 7.5 kernel coming out in 2027 is finally introducing some ASUS Transformer drivers for better upstream Linux support.",
-      "url": "https://www.phoronix.com/news/Linux-7.5-ASUS-TF-Tablets",
-      "source": "Phoronix",
-      "published_at": "2026-12-30T11:19:11-05:00",
-      "category": "linux",
-      "tags": [
-        "linux",
-        "open-source"
       ],
       "article_type": "news"
     }
