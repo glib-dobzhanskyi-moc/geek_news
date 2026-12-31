@@ -1,15 +1,15 @@
 {
   "schema_version": 2,
   "date": "2026-12-31",
-  "generated_at": "2026-12-31T12:43:44Z",
+  "generated_at": "2026-12-31T13:17:26Z",
   "count": 23,
   "articles": [
     {
-      "title": "2012 flash game The Last Stand: The Dead Zone returns on Steam as Dead Zone Revive",
-      "summary": "With approval from the original creator, Dead Zone Revive brings back the zombie survival game The Last Stand: The Dead Zone along with Linux support.",
-      "url": "https://www.gamingonlinux.com/2026/12/2012-flash-game-the-last-stand-the-dead-zone-returns-on-steam-as-dead-zone-revive",
+      "title": "Check out the most played Steam Machine games of 2026",
+      "summary": "With the Steam Best of 2026 live (although some data still not final), we can see what players have been enjoying on the new Steam Machine.",
+      "url": "https://www.gamingonlinux.com/2026/12/check-out-the-most-played-steam-machine-games-of-2026",
       "source": "GamingOnLinux",
-      "published_at": "2026-12-31T10:59:24+00:00",
+      "published_at": "2026-12-31T13:00:11+00:00",
       "category": "linux",
       "tags": [
         "linux-gaming",
@@ -45,15 +45,16 @@
       "article_type": "news"
     },
     {
-      "title": "Get plenty of sims in the Kalypso Tycoons: Tropico 6 Complete & Friends Bundle",
-      "summary": "The Kalypso Tycoons: Tropico 6 Complete & Friends Bundle looks like a great deal for fans of building sims, especially with many DLC packs included.",
-      "url": "https://www.gamingonlinux.com/2026/12/get-plenty-of-sims-in-the-kalypso-tycoons-tropico-6-complete-friends-bundle",
+      "title": "2012 flash game The Last Stand: The Dead Zone returns on Steam as Dead Zone Revive",
+      "summary": "With approval from the original creator, Dead Zone Revive brings back the zombie survival game The Last Stand: The Dead Zone along with Linux support.",
+      "url": "https://www.gamingonlinux.com/2026/12/2012-flash-game-the-last-stand-the-dead-zone-returns-on-steam-as-dead-zone-revive",
       "source": "GamingOnLinux",
-      "published_at": "2026-12-31T10:34:24+00:00",
+      "published_at": "2026-12-31T10:59:24+00:00",
       "category": "linux",
       "tags": [
         "linux-gaming",
-        "games"
+        "games",
+        "steam"
       ],
       "article_type": "news"
     },
@@ -110,11 +111,11 @@
       "article_type": "news"
     },
     {
-      "title": "Here's the most played SteamVR games of 2026",
-      "summary": "With Valve's Best of 2026 page up (but not all of the data is finalised yet), we can see what was popular for VR gamers on Steam.",
-      "url": "https://www.gamingonlinux.com/2026/12/heres-the-most-played-steamvr-games-of-2026",
+      "title": "Get plenty of sims in the Kalypso Tycoons: Tropico 6 Complete & Friends Bundle",
+      "summary": "The Kalypso Tycoons: Tropico 6 Complete & Friends Bundle looks like a great deal for fans of building sims, especially with many DLC packs included.",
+      "url": "https://www.gamingonlinux.com/2026/12/get-plenty-of-sims-in-the-kalypso-tycoons-tropico-6-complete-friends-bundle",
       "source": "GamingOnLinux",
-      "published_at": "2026-12-30T17:31:01+00:00",
+      "published_at": "2026-12-31T10:34:24+00:00",
       "category": "linux",
       "tags": [
         "linux-gaming",
@@ -175,11 +176,11 @@
       "article_type": "news"
     },
     {
-      "title": "SteamVR Base Stations will live on thanks to Bigscreen",
-      "summary": "\"Today, we're excited to announce that Bigscreen is officially distributing SteamVR Base Stations globally. Since 2023, we've launched two high-end PC VR headsets, the Beyond 1 and Beyond 2, which featured micro-OLED displays, pancake optics, and SteamVR Base Station tracking.",
-      "url": "https://www.gamingonlinux.com/2026/12/steamvr-base-stations-will-live-on-thanks-to-bigscreen",
+      "title": "Here's the most played SteamVR games of 2026",
+      "summary": "With Valve's Best of 2026 page up (but not all of the data is finalised yet), we can see what was popular for VR gamers on Steam.",
+      "url": "https://www.gamingonlinux.com/2026/12/heres-the-most-played-steamvr-games-of-2026",
       "source": "GamingOnLinux",
-      "published_at": "2026-12-30T16:17:13+00:00",
+      "published_at": "2026-12-30T17:31:01+00:00",
       "category": "linux",
       "tags": [
         "linux-gaming",
