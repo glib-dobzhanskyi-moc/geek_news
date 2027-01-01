@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "date": "2027-01-01",
-  "generated_at": "2027-01-01T06:19:57Z",
+  "generated_at": "2027-01-01T13:12:42Z",
   "count": 21,
   "articles": [
     {
@@ -19,11 +19,11 @@
       "article_type": "news"
     },
     {
-      "title": "Claude made a biology problem more complicated than it needed to be, critics say",
-      "summary": "Experts are questioning another \"Claude Conjecture,\" an AI-generated hypothesis from a $100 million research funding program. They say Claude ignored biological and spatial constraints and drew on a series of questionable analogies to build a highly speculative case.",
-      "url": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say",
+      "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+      "summary": "Anthropic says it accidentally shared page URLs and the titles of Claude chats, projects, and artifacts with fraud detection provider Sift. Most titles are summaries that Claude generates automatically, but they can also quote prompts word for word.",
+      "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift",
       "source": "The Decoder",
-      "published_at": "2026-12-31T13:31:12+00:00",
+      "published_at": "2027-01-01T08:01:11+00:00",
       "category": "ai",
       "tags": [
         "ai",
@@ -45,11 +45,11 @@
       "article_type": "news"
     },
     {
-      "title": "DIY E-Paper Clamshell Typer",
-      "summary": "What has a 4.26 inch e-paper display, ESP32-S3 brain, 40 key mechanical keyboard and a 3D printed clamshell design? This Tiny E-Ink Typer that [HVT Lab] designed and built.",
-      "url": "https://hackaday.com/2026/12/31/diy-e-paper-clamshell-typer",
+      "title": "Nanopositioner Precisely Slides to the Right, Slides to the Left",
+      "summary": "[Edwin En-Te Hwu] and collaborators noticed the growing applications that require devices with nanoscale resolution and long working distances, so they made a 3D printable, open source XYZ nanopositioner .",
+      "url": "https://hackaday.com/2027/01/01/nanopositioner-precisely-slides-to-the-right-slides-to-the-left",
       "source": "Hackaday",
-      "published_at": "2027-01-01T06:00:44+00:00",
+      "published_at": "2027-01-01T12:00:55+00:00",
       "category": "hardware",
       "tags": [
         "hardware",
@@ -80,6 +80,19 @@
       "tags": [
         "linux-gaming",
         "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Claude made a biology problem more complicated than it needed to be, critics say",
+      "summary": "Experts are questioning another \"Claude Conjecture,\" an AI-generated hypothesis from a $100 million research funding program. They say Claude ignored biological and spatial constraints and drew on a series of questionable analogies to build a highly speculative case.",
+      "url": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say",
+      "source": "The Decoder",
+      "published_at": "2026-12-31T13:31:12+00:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "models"
       ],
       "article_type": "news"
     },
@@ -162,19 +175,6 @@
       "article_type": "news"
     },
     {
-      "title": "Google removing ‘Camera Coach’ from the Pixel 10 and 11 Camera",
-      "summary": "As such, Camera Coach will no longer be available on the Pixel 10 and Pixel 11 series starting January 31. This removal allows Google “to focus on the many other Pixel Camera experiences people rely on.” Google is alerting owners of this change via email today.",
-      "url": "https://9to5google.com/2026/12/29/pixel-10-11-camera-coach",
-      "source": "9to5Google",
-      "published_at": "2026-12-29T22:00:00+00:00",
-      "category": "android",
-      "tags": [
-        "android",
-        "google"
-      ],
-      "article_type": "news"
-    },
-    {
       "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
       "summary": "Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remains constrained by memory footprint and data-movement overhead, with the vocabulary-dependent language modeling head (LM-head) constituting a substantial bottleneck.",
       "url": "https://arxiv.org/abs/2612.49216",
@@ -189,6 +189,19 @@
       "article_type": "research"
     },
     {
+      "title": "Google removing ‘Camera Coach’ from the Pixel 10 and 11 Camera",
+      "summary": "As such, Camera Coach will no longer be available on the Pixel 10 and Pixel 11 series starting January 31. This removal allows Google “to focus on the many other Pixel Camera experiences people rely on.” Google is alerting owners of this change via email today.",
+      "url": "https://9to5google.com/2026/12/29/pixel-10-11-camera-coach",
+      "source": "9to5Google",
+      "published_at": "2026-12-29T22:00:00+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
       "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
       "summary": "Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal data on request (GDPR Art.",
       "url": "https://arxiv.org/abs/2612.49247",
@@ -198,6 +211,20 @@
       "tags": [
         "ai",
         "research"
+      ],
+      "article_type": "research"
+    },
+    {
+      "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+      "summary": "When a language model cannot reproduce a fact, should it search its history or report that the user never supplied it? We formalize prior exposure as membership of an address in a context and separate it from exact recall of the associated value.",
+      "url": "https://arxiv.org/abs/2612.49257",
+      "source": "arXiv cs.AI",
+      "published_at": "2027-01-01T00:00:00-05:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "research",
+        "models"
       ],
       "article_type": "research"
     },
@@ -215,9 +242,9 @@
       "article_type": "technical_article"
     },
     {
-      "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
-      "summary": "When a language model cannot reproduce a fact, should it search its history or report that the user never supplied it? We formalize prior exposure as membership of an address in a context and separate it from exact recall of the associated value.",
-      "url": "https://arxiv.org/abs/2612.49257",
+      "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+      "summary": "Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model agents gather evidence before reaching a conclusion.",
+      "url": "https://arxiv.org/abs/2612.49295",
       "source": "arXiv cs.AI",
       "published_at": "2027-01-01T00:00:00-05:00",
       "category": "ai",
@@ -242,20 +269,6 @@
       "article_type": "news"
     },
     {
-      "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
-      "summary": "Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model agents gather evidence before reaching a conclusion.",
-      "url": "https://arxiv.org/abs/2612.49295",
-      "source": "arXiv cs.AI",
-      "published_at": "2027-01-01T00:00:00-05:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "research",
-        "models"
-      ],
-      "article_type": "research"
-    },
-    {
       "title": "Linux App Release Roundup (December 2026)",
       "summary": "The clock has just about run down on 2026, but before we all start writing the wrong year on things (no? just me?), there’s time to sweep up a few of December’s other Linux app updates.",
       "url": "https://www.omgubuntu.co.uk/2026/12/linux-app-release-roundup-december-2026",
@@ -265,19 +278,6 @@
       "tags": [
         "ubuntu",
         "desktop"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Linux 7.5 Improves Support For 15 Year Old ASUS Transformer Tablets",
-      "summary": "For those still hanging onto ASUS Transformer tablets/hybrids from the 2011~2012 era for those Android-focused devices, the mainline Linux 7.5 kernel coming out in 2027 is finally introducing some ASUS Transformer drivers for better upstream Linux support.",
-      "url": "https://www.phoronix.com/news/Linux-7.5-ASUS-TF-Tablets",
-      "source": "Phoronix",
-      "published_at": "2026-12-30T11:19:11-05:00",
-      "category": "linux",
-      "tags": [
-        "linux",
-        "open-source"
       ],
       "article_type": "news"
     }
