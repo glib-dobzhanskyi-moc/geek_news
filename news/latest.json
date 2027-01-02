@@ -1,42 +1,15 @@
 {
   "schema_version": 2,
-  "date": "2027-01-01",
-  "generated_at": "2027-01-01T13:12:42Z",
-  "count": 21,
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T05:44:21Z",
+  "count": 14,
   "articles": [
     {
-      "title": "FNA dev Ethan Lee gets a whole bunch of Linux games ready for Steam Frame",
-      "summary": "As a little holiday treat, FNA developer and game porter Ethan Lee (flibitijibibo) upgraded quite a lot of ports, and plenty with AArch64 (Arm) for Steam Frame.",
-      "url": "https://www.gamingonlinux.com/2026/12/fna-dev-ethan-lee-gets-a-whole-bunch-of-linux-games-ready-for-steam-frame",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-31T15:55:48+00:00",
-      "category": "linux",
-      "tags": [
-        "linux-gaming",
-        "games",
-        "steam"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
-      "summary": "Anthropic says it accidentally shared page URLs and the titles of Claude chats, projects, and artifacts with fraud detection provider Sift. Most titles are summaries that Claude generates automatically, but they can also quote prompts word for word.",
-      "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift",
-      "source": "The Decoder",
-      "published_at": "2027-01-01T08:01:11+00:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "models"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Xbox HD Video Upscaler",
-      "summary": "Developer CrunchBite has just released software called Xbox HD Video Upscaler, that’ll run on any revision Xbox that’s been modded to run homebrew. The software automatically upscales games to 720p with no patching or special hardware.",
-      "url": "https://retrorgb.com/xbox-hd-video-upscaler.html",
+      "title": "240p Support for PlayStation 3",
+      "summary": "Developer Gabarsolon has been working on software for jailbroken PS3’s called CRT Toolset (ps3-240p), that enables both 240p and 288p over both analog and digital outputs.",
+      "url": "https://retrorgb.com/240p-support-for-playstation-3.html",
       "source": "RetroRGB",
-      "published_at": "2026-12-31T18:34:36+00:00",
+      "published_at": "2027-01-01T15:51:51+00:00",
       "category": "retro_gaming",
       "tags": [
         "retro",
@@ -45,11 +18,24 @@
       "article_type": "news"
     },
     {
-      "title": "Nanopositioner Precisely Slides to the Right, Slides to the Left",
-      "summary": "[Edwin En-Te Hwu] and collaborators noticed the growing applications that require devices with nanoscale resolution and long working distances, so they made a 3D printable, open source XYZ nanopositioner .",
-      "url": "https://hackaday.com/2027/01/01/nanopositioner-precisely-slides-to-the-right-slides-to-the-left",
+      "title": "iOS 27 basically turns your iPhone and AirPods into an Apple Watch at the gym",
+      "summary": "With iOS 27, Apple is expanding that idea beyond Apple Watch . I tested the new GymKit on iPhone and AirPods Pro 3 ($199, reg.",
+      "url": "https://9to5mac.com/2027/01/01/ios-27-basically-turns-your-iphone-and-airpods-into-an-apple-watch-at-the-gym",
+      "source": "9to5Mac",
+      "published_at": "2027-01-02T04:32:46+00:00",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Passively Detecting Airplanes with Weather Radar",
+      "summary": "The great thing about passive radar is its versatility: it can use almost any radio signal, from television broadcasts to cell stations to GPS signals, even, as in [Alex Beal]’s case, an independent weather radar station’s transmitter.",
+      "url": "https://hackaday.com/2027/01/01/passively-detecting-airplanes-with-weather-radar",
       "source": "Hackaday",
-      "published_at": "2027-01-01T12:00:55+00:00",
+      "published_at": "2027-01-02T03:00:56+00:00",
       "category": "hardware",
       "tags": [
         "hardware",
@@ -58,11 +44,24 @@
       "article_type": "news"
     },
     {
-      "title": "Every 15-inch MacBook Pro with a Touch Bar is now obsolete",
-      "summary": "Interestingly, Apple still lists the last 15-inch MacBook Pro without a Touch Bar as vintage, having added it to its vintage products list in August 2023.",
-      "url": "https://9to5mac.com/2026/12/31/every-15-inch-macbook-pro-with-a-touch-bar-is-now-obsolete",
+      "title": "Google botched the Pixel HiLight launch, but potential remains",
+      "summary": "Support for message notifications should have launched on day one as HiLight’s main capability. Google was working on this feature ahead of the debut and emphasized on launch day that it was coming, but clearly missed the deadline.",
+      "url": "https://9to5google.com/2027/01/01/pixel-hilight-potential",
+      "source": "9to5Google",
+      "published_at": "2027-01-01T20:00:00+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "My Apple Watch tips for New Year’s Day, from setup to closing your rings",
+      "summary": "A walk outside on New Year’s Day can help Apple Watch learn your stride . That comes in handy for estimating distance and pace the next time you walk on a treadmill.",
+      "url": "https://9to5mac.com/2027/01/01/apple-watch-tips-new-years-day-2027",
       "source": "9to5Mac",
-      "published_at": "2026-12-31T21:25:30+00:00",
+      "published_at": "2027-01-01T17:38:59+00:00",
       "category": "hardware",
       "tags": [
         "apple",
@@ -71,142 +70,11 @@
       "article_type": "news"
     },
     {
-      "title": "Grab some quality picks with the Build your own New Year Bundle (2027) from Fanatical",
-      "summary": "Fanatical just launched the Build your own New Year Bundle (2027) and with it some nice savings on some great looking games. There's a bit of a random mixture in this one, but as usual from GamingOnLinux, we're here to try and make your choices simple with our clear table of ratings and compatibility.",
-      "url": "https://www.gamingonlinux.com/2026/12/grab-some-quality-picks-with-the-build-your-own-new-year-bundle-2027-from-fanatical",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-31T15:20:49+00:00",
-      "category": "linux",
-      "tags": [
-        "linux-gaming",
-        "games"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Claude made a biology problem more complicated than it needed to be, critics say",
-      "summary": "Experts are questioning another \"Claude Conjecture,\" an AI-generated hypothesis from a $100 million research funding program. They say Claude ignored biological and spatial constraints and drew on a series of questionable analogies to build a highly speculative case.",
-      "url": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say",
-      "source": "The Decoder",
-      "published_at": "2026-12-31T13:31:12+00:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "models"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "2026 Product Review Roundup",
-      "summary": "I thought it would be fun to go back and follow up on every product review I’ve done over the last year: Did any fail?",
-      "url": "https://retrorgb.com/2026-product-review-roundup.html",
-      "source": "RetroRGB",
-      "published_at": "2026-12-31T15:31:17+00:00",
-      "category": "retro_gaming",
-      "tags": [
-        "retro",
-        "gaming"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Lily Land looks like a real sweet and cozy upcoming idle farming management game",
-      "summary": "Taking inspiration from the likes of Stardew Valley but flipping the script into an idle management game, Lily Land sure looks sweet. Read the full article on GamingOnLinux .",
-      "url": "https://www.gamingonlinux.com/2026/12/lily-land-looks-like-a-real-sweet-and-cozy-upcoming-idle-farming-management-game",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-31T15:05:12+00:00",
-      "category": "linux",
-      "tags": [
-        "linux-gaming",
-        "games"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "iOS 27.4 features and later: Here’s what Apple has announced is coming",
-      "summary": "Apple has already announced several new iOS 27 features that haven’t yet launched publicly, but will soon. Here’s what we know is coming in iOS 27.4 and later updates.",
-      "url": "https://9to5mac.com/2026/12/31/ios-27-4-features-and-later-heres-what-apple-has-announced-is-coming",
-      "source": "9to5Mac",
-      "published_at": "2026-12-31T17:10:35+00:00",
-      "category": "ios",
-      "tags": [
-        "apple",
-        "devices"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Viral crazy incremental FPS 'ZOMBILLIONAIRE' set to arrive January 20, 2027",
-      "summary": "I don't think this one really needs much of an explanation does it? The developer explained it to GamingOnLinux in an email as: \"An incremental FPS game where millions of zombies rose from the dead...",
-      "url": "https://www.gamingonlinux.com/2026/12/viral-crazy-incremental-fps-zombillionaire-set-to-arrive-january-20-2027",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-31T14:50:21+00:00",
-      "category": "linux",
-      "tags": [
-        "linux-gaming",
-        "games"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "iCloud+ has new perk in iOS 27 if you pay for more storage",
-      "summary": "The tentpole feature of iCloud+ is cloud storage, but Apple keeps improving and expanding the service to include other perks too. And in iOS 27, iCloud+ has a new benefit for high-storage tiers: AI features for HomeKit cameras.",
-      "url": "https://9to5mac.com/2026/12/31/icloud-has-new-perk-in-ios-27-if-you-pay-for-more-storage",
-      "source": "9to5Mac",
-      "published_at": "2026-12-31T16:07:38+00:00",
-      "category": "ios",
-      "tags": [
-        "apple",
-        "devices"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "Samsung Galaxy S28 Ultra gets a ‘major’ telephoto camera upgrade, report",
-      "summary": "GalaxyClub reports that Samsung is planning to install a second 200MP camera sensor on the Galaxy S28 Ultra behind a telephoto lens. Yes, we’re already talking Galaxy S28.",
-      "url": "https://9to5google.com/2026/12/30/samsung-galaxy-s28-ultra-gets-a-major-telephoto-camera-upgrade-report",
-      "source": "9to5Google",
-      "published_at": "2026-12-30T16:35:00+00:00",
-      "category": "android",
-      "tags": [
-        "android",
-        "google"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
-      "summary": "Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remains constrained by memory footprint and data-movement overhead, with the vocabulary-dependent language modeling head (LM-head) constituting a substantial bottleneck.",
-      "url": "https://arxiv.org/abs/2612.49216",
+      "title": "On the reliability of introspective self-reports in language models",
+      "summary": "Language models can report on their internal states, but it is unclear whether these reports reflect internal representations, or expectations communicated via the prompt. This study evaluates the validity of these reports by comparing contrastive activation addition with norm-matched orthogonal sham interventions, and by independently manipulating textual expectations.",
+      "url": "https://arxiv.org/abs/2612.49305",
       "source": "arXiv cs.AI",
-      "published_at": "2027-01-01T00:00:00-05:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "research",
-        "models"
-      ],
-      "article_type": "research"
-    },
-    {
-      "title": "Google removing ‘Camera Coach’ from the Pixel 10 and 11 Camera",
-      "summary": "As such, Camera Coach will no longer be available on the Pixel 10 and Pixel 11 series starting January 31. This removal allows Google “to focus on the many other Pixel Camera experiences people rely on.” Google is alerting owners of this change via email today.",
-      "url": "https://9to5google.com/2026/12/29/pixel-10-11-camera-coach",
-      "source": "9to5Google",
-      "published_at": "2026-12-29T22:00:00+00:00",
-      "category": "android",
-      "tags": [
-        "android",
-        "google"
-      ],
-      "article_type": "news"
-    },
-    {
-      "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
-      "summary": "Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal data on request (GDPR Art.",
-      "url": "https://arxiv.org/abs/2612.49247",
-      "source": "arXiv cs.AI",
-      "published_at": "2027-01-01T00:00:00-05:00",
+      "published_at": "2027-01-02T00:00:00-05:00",
       "category": "ai",
       "tags": [
         "ai",
@@ -215,69 +83,108 @@
       "article_type": "research"
     },
     {
-      "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
-      "summary": "When a language model cannot reproduce a fact, should it search its history or report that the user never supplied it? We formalize prior exposure as membership of an address in a context and separate it from exact recall of the associated value.",
-      "url": "https://arxiv.org/abs/2612.49257",
-      "source": "arXiv cs.AI",
-      "published_at": "2027-01-01T00:00:00-05:00",
-      "category": "ai",
+      "title": "SteamVR Base Stations will live on thanks to Bigscreen",
+      "summary": "\"Today, we're excited to announce that Bigscreen is officially distributing SteamVR Base Stations globally. Since 2023, we've launched two high-end PC VR headsets, the Beyond 1 and Beyond 2, which featured micro-OLED displays, pancake optics, and SteamVR Base Station tracking.",
+      "url": "https://www.gamingonlinux.com/2026/12/steamvr-base-stations-will-live-on-thanks-to-bigscreen",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-30T16:17:13+00:00",
+      "category": "linux",
       "tags": [
-        "ai",
-        "research",
-        "models"
-      ],
-      "article_type": "research"
-    },
-    {
-      "title": "Securing Android's network connections for the quantum era",
-      "summary": "These updates are an important step in preparing Android's network stack for the quantum era. Looking ahead, we are working to bring MTCs to Android to enable efficient, quantum-resistant server authentication.",
-      "url": "https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era",
-      "source": "Android Developers",
-      "published_at": "2026-12-29T16:14:07+00:00",
-      "category": "android",
-      "tags": [
-        "android",
-        "developers"
-      ],
-      "article_type": "technical_article"
-    },
-    {
-      "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
-      "summary": "Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model agents gather evidence before reaching a conclusion.",
-      "url": "https://arxiv.org/abs/2612.49295",
-      "source": "arXiv cs.AI",
-      "published_at": "2027-01-01T00:00:00-05:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "research",
-        "models"
-      ],
-      "article_type": "research"
-    },
-    {
-      "title": "What macOS Would Look Like if Apple Had Bought Be Instead of NeXT",
-      "summary": "In 1996, Apple was looking for a replacement for the classic Mac OS. It compared two alternatives from companies led by former Apple executives. Steve Jobs' company, NeXT, had developed an operating system called NeXTSTEP.",
-      "url": "https://www.macrumors.com/2026/12/31/what-macos-would-look-like-if-apple-bought-be",
-      "source": "MacRumors",
-      "published_at": "2026-12-31T16:51:37+00:00",
-      "category": "macos",
-      "tags": [
-        "apple",
-        "devices"
+        "linux-gaming",
+        "games"
       ],
       "article_type": "news"
     },
     {
-      "title": "Linux App Release Roundup (December 2026)",
-      "summary": "The clock has just about run down on 2026, but before we all start writing the wrong year on things (no? just me?), there’s time to sweep up a few of December’s other Linux app updates.",
-      "url": "https://www.omgubuntu.co.uk/2026/12/linux-app-release-roundup-december-2026",
+      "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+      "summary": "Institutional documents present data in tables, charts, maps, and dashboards. In the absence of a suitable metadata schema for these data artifacts, systematic metadata extraction faces a bootstrapping problem: the descriptive fields must first be established by discovering and reconciling concepts across heterogeneous artifacts without a predefined structure to guide the process.",
+      "url": "https://arxiv.org/abs/2612.49306",
+      "source": "arXiv cs.AI",
+      "published_at": "2027-01-02T00:00:00-05:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "article_type": "research"
+    },
+    {
+      "title": "Thick As Thieves from OtherSide Entertainment goes open source",
+      "summary": "OtherSide Entertainment have release the source code for Thick As Thieves, a stealth-action heist game made in Unreal Engine. Quite an interesting decision, as the game isn't even old.",
+      "url": "https://www.gamingonlinux.com/2026/12/thick-as-thieves-from-otherside-entertainment-goes-open-source",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-30T16:06:10+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)",
+      "summary": "This proceedings contains abstracts and position papers for the work presented at the fifth Logic and Practice of Programming (LPOP) Workshop. The workshop was held in Lisbon, Portugal, on July 25, 2026, in conjunction with the Federated Logic Conference (FLOC).",
+      "url": "https://arxiv.org/abs/2612.49312",
+      "source": "arXiv cs.AI",
+      "published_at": "2027-01-02T00:00:00-05:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "article_type": "research"
+    },
+    {
+      "title": "Electronic Arts and Sony both now use user data to help train AI",
+      "summary": "For those of you who care about how companies are using your data, you may want to know about what Sony and Electronic Arts are up to with AI.",
+      "url": "https://www.gamingonlinux.com/2026/12/electronic-arts-and-sony-both-now-use-user-data-to-help-train-ai",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-30T15:39:54+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+      "summary": "Deploying a tool-using LLM agent on an edge device means lossy cuts at every layer, from control flow and prompts to weights, reasoning, model and decoder, and the losses are behavioral: an unrequested write or a wrong recipient is invisible to perplexity, throughput and often aggregate accuracy.",
+      "url": "https://arxiv.org/abs/2612.49335",
+      "source": "arXiv cs.AI",
+      "published_at": "2027-01-02T00:00:00-05:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "research",
+        "models"
+      ],
+      "article_type": "research"
+    },
+    {
+      "title": "Stonegate is an immersive, first-person sword-and-sorcery RPG in the spirit of the early 2000s classics",
+      "summary": "Missing chickens, rising undead and some good old-fashioned dungeon crawling. Stonegate looks like a lovely throwback to early 2000s RPGs. This needs to be on your wishlist for sure.",
+      "url": "https://www.gamingonlinux.com/2026/12/stonegate-is-an-immersive-first-person-sword-and-sorcery-rpg-in-the-spirit-of-the-early-2000s-classics",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-30T11:00:12+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Proton Drive’s Linux client is in testing (for a lucky few)",
+      "summary": "Proton Drive’s long-awaited Linux client, which you some have feared was an urban legend, is now being tested by a select group of users. Some subscribers to Proton Visionary, a premium plan available to the company’s most ardent supporters, can access an early version of the new Proton Drive Linux app.",
+      "url": "https://www.omgubuntu.co.uk/2027/01/proton-drive-linux-app-in-testing",
       "source": "OMG! Ubuntu",
-      "published_at": "2026-12-31T23:58:01+00:00",
+      "published_at": "2027-01-01T16:40:09+00:00",
       "category": "linux",
       "tags": [
         "ubuntu",
-        "desktop"
+        "desktop",
+        "proton"
       ],
       "article_type": "news"
     }

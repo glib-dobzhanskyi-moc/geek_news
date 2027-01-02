@@ -1,0 +1,192 @@
+{
+  "schema_version": 2,
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T05:44:21Z",
+  "count": 14,
+  "articles": [
+    {
+      "title": "240p Support for PlayStation 3",
+      "summary": "Developer Gabarsolon has been working on software for jailbroken PS3’s called CRT Toolset (ps3-240p), that enables both 240p and 288p over both analog and digital outputs.",
+      "url": "https://retrorgb.com/240p-support-for-playstation-3.html",
+      "source": "RetroRGB",
+      "published_at": "2027-01-01T15:51:51+00:00",
+      "category": "retro_gaming",
+      "tags": [
+        "retro",
+        "gaming"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "iOS 27 basically turns your iPhone and AirPods into an Apple Watch at the gym",
+      "summary": "With iOS 27, Apple is expanding that idea beyond Apple Watch . I tested the new GymKit on iPhone and AirPods Pro 3 ($199, reg.",
+      "url": "https://9to5mac.com/2027/01/01/ios-27-basically-turns-your-iphone-and-airpods-into-an-apple-watch-at-the-gym",
+      "source": "9to5Mac",
+      "published_at": "2027-01-02T04:32:46+00:00",
+      "category": "ios",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Passively Detecting Airplanes with Weather Radar",
+      "summary": "The great thing about passive radar is its versatility: it can use almost any radio signal, from television broadcasts to cell stations to GPS signals, even, as in [Alex Beal]’s case, an independent weather radar station’s transmitter.",
+      "url": "https://hackaday.com/2027/01/01/passively-detecting-airplanes-with-weather-radar",
+      "source": "Hackaday",
+      "published_at": "2027-01-02T03:00:56+00:00",
+      "category": "hardware",
+      "tags": [
+        "hardware",
+        "maker"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Google botched the Pixel HiLight launch, but potential remains",
+      "summary": "Support for message notifications should have launched on day one as HiLight’s main capability. Google was working on this feature ahead of the debut and emphasized on launch day that it was coming, but clearly missed the deadline.",
+      "url": "https://9to5google.com/2027/01/01/pixel-hilight-potential",
+      "source": "9to5Google",
+      "published_at": "2027-01-01T20:00:00+00:00",
+      "category": "android",
+      "tags": [
+        "android",
+        "google"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "My Apple Watch tips for New Year’s Day, from setup to closing your rings",
+      "summary": "A walk outside on New Year’s Day can help Apple Watch learn your stride . That comes in handy for estimating distance and pace the next time you walk on a treadmill.",
+      "url": "https://9to5mac.com/2027/01/01/apple-watch-tips-new-years-day-2027",
+      "source": "9to5Mac",
+      "published_at": "2027-01-01T17:38:59+00:00",
+      "category": "hardware",
+      "tags": [
+        "apple",
+        "devices"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "On the reliability of introspective self-reports in language models",
+      "summary": "Language models can report on their internal states, but it is unclear whether these reports reflect internal representations, or expectations communicated via the prompt. This study evaluates the validity of these reports by comparing contrastive activation addition with norm-matched orthogonal sham interventions, and by independently manipulating textual expectations.",
+      "url": "https://arxiv.org/abs/2612.49305",
+      "source": "arXiv cs.AI",
+      "published_at": "2027-01-02T00:00:00-05:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "article_type": "research"
+    },
+    {
+      "title": "SteamVR Base Stations will live on thanks to Bigscreen",
+      "summary": "\"Today, we're excited to announce that Bigscreen is officially distributing SteamVR Base Stations globally. Since 2023, we've launched two high-end PC VR headsets, the Beyond 1 and Beyond 2, which featured micro-OLED displays, pancake optics, and SteamVR Base Station tracking.",
+      "url": "https://www.gamingonlinux.com/2026/12/steamvr-base-stations-will-live-on-thanks-to-bigscreen",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-30T16:17:13+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+      "summary": "Institutional documents present data in tables, charts, maps, and dashboards. In the absence of a suitable metadata schema for these data artifacts, systematic metadata extraction faces a bootstrapping problem: the descriptive fields must first be established by discovering and reconciling concepts across heterogeneous artifacts without a predefined structure to guide the process.",
+      "url": "https://arxiv.org/abs/2612.49306",
+      "source": "arXiv cs.AI",
+      "published_at": "2027-01-02T00:00:00-05:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "article_type": "research"
+    },
+    {
+      "title": "Thick As Thieves from OtherSide Entertainment goes open source",
+      "summary": "OtherSide Entertainment have release the source code for Thick As Thieves, a stealth-action heist game made in Unreal Engine. Quite an interesting decision, as the game isn't even old.",
+      "url": "https://www.gamingonlinux.com/2026/12/thick-as-thieves-from-otherside-entertainment-goes-open-source",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-30T16:06:10+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)",
+      "summary": "This proceedings contains abstracts and position papers for the work presented at the fifth Logic and Practice of Programming (LPOP) Workshop. The workshop was held in Lisbon, Portugal, on July 25, 2026, in conjunction with the Federated Logic Conference (FLOC).",
+      "url": "https://arxiv.org/abs/2612.49312",
+      "source": "arXiv cs.AI",
+      "published_at": "2027-01-02T00:00:00-05:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "article_type": "research"
+    },
+    {
+      "title": "Electronic Arts and Sony both now use user data to help train AI",
+      "summary": "For those of you who care about how companies are using your data, you may want to know about what Sony and Electronic Arts are up to with AI.",
+      "url": "https://www.gamingonlinux.com/2026/12/electronic-arts-and-sony-both-now-use-user-data-to-help-train-ai",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-30T15:39:54+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+      "summary": "Deploying a tool-using LLM agent on an edge device means lossy cuts at every layer, from control flow and prompts to weights, reasoning, model and decoder, and the losses are behavioral: an unrequested write or a wrong recipient is invisible to perplexity, throughput and often aggregate accuracy.",
+      "url": "https://arxiv.org/abs/2612.49335",
+      "source": "arXiv cs.AI",
+      "published_at": "2027-01-02T00:00:00-05:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "research",
+        "models"
+      ],
+      "article_type": "research"
+    },
+    {
+      "title": "Stonegate is an immersive, first-person sword-and-sorcery RPG in the spirit of the early 2000s classics",
+      "summary": "Missing chickens, rising undead and some good old-fashioned dungeon crawling. Stonegate looks like a lovely throwback to early 2000s RPGs. This needs to be on your wishlist for sure.",
+      "url": "https://www.gamingonlinux.com/2026/12/stonegate-is-an-immersive-first-person-sword-and-sorcery-rpg-in-the-spirit-of-the-early-2000s-classics",
+      "source": "GamingOnLinux",
+      "published_at": "2026-12-30T11:00:12+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Proton Drive’s Linux client is in testing (for a lucky few)",
+      "summary": "Proton Drive’s long-awaited Linux client, which you some have feared was an urban legend, is now being tested by a select group of users. Some subscribers to Proton Visionary, a premium plan available to the company’s most ardent supporters, can access an early version of the new Proton Drive Linux app.",
+      "url": "https://www.omgubuntu.co.uk/2027/01/proton-drive-linux-app-in-testing",
+      "source": "OMG! Ubuntu",
+      "published_at": "2027-01-01T16:40:09+00:00",
+      "category": "linux",
+      "tags": [
+        "ubuntu",
+        "desktop",
+        "proton"
+      ],
+      "article_type": "news"
+    }
+  ]
+}
