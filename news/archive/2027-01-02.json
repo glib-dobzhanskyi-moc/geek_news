@@ -1,9 +1,23 @@
 {
   "schema_version": 2,
   "date": "2027-01-02",
-  "generated_at": "2027-01-02T05:44:21Z",
+  "generated_at": "2027-01-02T11:45:53Z",
   "count": 14,
   "articles": [
+    {
+      "title": "Steam Survey for December 2026 is out, Linux ends on 4.4%",
+      "summary": "Valve just published the results of the Steam Hardware and Software Survey for December 2026, showing the Linux user share ending the year on a nice high.",
+      "url": "https://www.gamingonlinux.com/2027/01/steam-survey-for-december-2026-is-out-linux-ends-on-4-4-percent",
+      "source": "GamingOnLinux",
+      "published_at": "2027-01-02T09:42:49+00:00",
+      "category": "linux",
+      "tags": [
+        "linux-gaming",
+        "games",
+        "steam"
+      ],
+      "article_type": "news"
+    },
     {
       "title": "240p Support for PlayStation 3",
       "summary": "Developer Gabarsolon has been working on software for jailbroken PS3’s called CRT Toolset (ps3-240p), that enables both 240p and 288p over both analog and digital outputs.",
@@ -14,6 +28,19 @@
       "tags": [
         "retro",
         "gaming"
+      ],
+      "article_type": "news"
+    },
+    {
+      "title": "Open Source DIY Smart Candle",
+      "summary": "There is no shortage of LED candle options, but what if you want to control one via your Home Assistant? [Localized Tech] set out to solve this problem .",
+      "url": "https://hackaday.com/2027/01/02/open-source-diy-smart-candle",
+      "source": "Hackaday",
+      "published_at": "2027-01-02T09:00:59+00:00",
+      "category": "hardware",
+      "tags": [
+        "hardware",
+        "maker"
       ],
       "article_type": "news"
     },
@@ -31,19 +58,6 @@
       "article_type": "news"
     },
     {
-      "title": "Passively Detecting Airplanes with Weather Radar",
-      "summary": "The great thing about passive radar is its versatility: it can use almost any radio signal, from television broadcasts to cell stations to GPS signals, even, as in [Alex Beal]’s case, an independent weather radar station’s transmitter.",
-      "url": "https://hackaday.com/2027/01/01/passively-detecting-airplanes-with-weather-radar",
-      "source": "Hackaday",
-      "published_at": "2027-01-02T03:00:56+00:00",
-      "category": "hardware",
-      "tags": [
-        "hardware",
-        "maker"
-      ],
-      "article_type": "news"
-    },
-    {
       "title": "Google botched the Pixel HiLight launch, but potential remains",
       "summary": "Support for message notifications should have launched on day one as HiLight’s main capability. Google was working on this feature ahead of the debut and emphasized on launch day that it was coming, but clearly missed the deadline.",
       "url": "https://9to5google.com/2027/01/01/pixel-hilight-potential",
@@ -57,15 +71,15 @@
       "article_type": "news"
     },
     {
-      "title": "My Apple Watch tips for New Year’s Day, from setup to closing your rings",
-      "summary": "A walk outside on New Year’s Day can help Apple Watch learn your stride . That comes in handy for estimating distance and pace the next time you walk on a treadmill.",
-      "url": "https://9to5mac.com/2027/01/01/apple-watch-tips-new-years-day-2027",
-      "source": "9to5Mac",
-      "published_at": "2027-01-01T17:38:59+00:00",
+      "title": "Eight Bits, Eight CPUs, One Mini-Mainframe",
+      "summary": "Back in the day, mainframes were, generally speaking, huge, expensive, mutli-user machines that took up whole server rooms. There’d be a processor in one cabinet, storage in another, and so on.",
+      "url": "https://hackaday.com/2027/01/01/eight-bits-eight-cpus-one-mini-mainframe",
+      "source": "Hackaday",
+      "published_at": "2027-01-02T06:00:28+00:00",
       "category": "hardware",
       "tags": [
-        "apple",
-        "devices"
+        "hardware",
+        "maker"
       ],
       "article_type": "news"
     },
@@ -73,6 +87,19 @@
       "title": "On the reliability of introspective self-reports in language models",
       "summary": "Language models can report on their internal states, but it is unclear whether these reports reflect internal representations, or expectations communicated via the prompt. This study evaluates the validity of these reports by comparing contrastive activation addition with norm-matched orthogonal sham interventions, and by independently manipulating textual expectations.",
       "url": "https://arxiv.org/abs/2612.49305",
+      "source": "arXiv cs.AI",
+      "published_at": "2027-01-02T00:00:00-05:00",
+      "category": "ai",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "article_type": "research"
+    },
+    {
+      "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+      "summary": "Institutional documents present data in tables, charts, maps, and dashboards. In the absence of a suitable metadata schema for these data artifacts, systematic metadata extraction faces a bootstrapping problem: the descriptive fields must first be established by discovering and reconciling concepts across heterogeneous artifacts without a predefined structure to guide the process.",
+      "url": "https://arxiv.org/abs/2612.49306",
       "source": "arXiv cs.AI",
       "published_at": "2027-01-02T00:00:00-05:00",
       "category": "ai",
@@ -96,9 +123,9 @@
       "article_type": "news"
     },
     {
-      "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
-      "summary": "Institutional documents present data in tables, charts, maps, and dashboards. In the absence of a suitable metadata schema for these data artifacts, systematic metadata extraction faces a bootstrapping problem: the descriptive fields must first be established by discovering and reconciling concepts across heterogeneous artifacts without a predefined structure to guide the process.",
-      "url": "https://arxiv.org/abs/2612.49306",
+      "title": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)",
+      "summary": "This proceedings contains abstracts and position papers for the work presented at the fifth Logic and Practice of Programming (LPOP) Workshop. The workshop was held in Lisbon, Portugal, on July 25, 2026, in conjunction with the Federated Logic Conference (FLOC).",
+      "url": "https://arxiv.org/abs/2612.49312",
       "source": "arXiv cs.AI",
       "published_at": "2027-01-02T00:00:00-05:00",
       "category": "ai",
@@ -122,32 +149,6 @@
       "article_type": "news"
     },
     {
-      "title": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)",
-      "summary": "This proceedings contains abstracts and position papers for the work presented at the fifth Logic and Practice of Programming (LPOP) Workshop. The workshop was held in Lisbon, Portugal, on July 25, 2026, in conjunction with the Federated Logic Conference (FLOC).",
-      "url": "https://arxiv.org/abs/2612.49312",
-      "source": "arXiv cs.AI",
-      "published_at": "2027-01-02T00:00:00-05:00",
-      "category": "ai",
-      "tags": [
-        "ai",
-        "research"
-      ],
-      "article_type": "research"
-    },
-    {
-      "title": "Electronic Arts and Sony both now use user data to help train AI",
-      "summary": "For those of you who care about how companies are using your data, you may want to know about what Sony and Electronic Arts are up to with AI.",
-      "url": "https://www.gamingonlinux.com/2026/12/electronic-arts-and-sony-both-now-use-user-data-to-help-train-ai",
-      "source": "GamingOnLinux",
-      "published_at": "2026-12-30T15:39:54+00:00",
-      "category": "linux",
-      "tags": [
-        "linux-gaming",
-        "games"
-      ],
-      "article_type": "news"
-    },
-    {
       "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
       "summary": "Deploying a tool-using LLM agent on an edge device means lossy cuts at every layer, from control flow and prompts to weights, reasoning, model and decoder, and the losses are behavioral: an unrequested write or a wrong recipient is invisible to perplexity, throughput and often aggregate accuracy.",
       "url": "https://arxiv.org/abs/2612.49335",
@@ -162,11 +163,11 @@
       "article_type": "research"
     },
     {
-      "title": "Stonegate is an immersive, first-person sword-and-sorcery RPG in the spirit of the early 2000s classics",
-      "summary": "Missing chickens, rising undead and some good old-fashioned dungeon crawling. Stonegate looks like a lovely throwback to early 2000s RPGs. This needs to be on your wishlist for sure.",
-      "url": "https://www.gamingonlinux.com/2026/12/stonegate-is-an-immersive-first-person-sword-and-sorcery-rpg-in-the-spirit-of-the-early-2000s-classics",
+      "title": "Electronic Arts and Sony both now use user data to help train AI",
+      "summary": "For those of you who care about how companies are using your data, you may want to know about what Sony and Electronic Arts are up to with AI.",
+      "url": "https://www.gamingonlinux.com/2026/12/electronic-arts-and-sony-both-now-use-user-data-to-help-train-ai",
       "source": "GamingOnLinux",
-      "published_at": "2026-12-30T11:00:12+00:00",
+      "published_at": "2026-12-30T15:39:54+00:00",
       "category": "linux",
       "tags": [
         "linux-gaming",
